@@ -25,6 +25,7 @@
 
         <nav class="sp-nav" aria-label="Primary navigation">
           <a href="#sp-stories" data-i18n="navStories">القصص</a>
+          <a href="#sp-checkout" data-i18n="navOrder">اطلب الآن</a>
           <a href="#sp-moments" data-i18n="navMoments">لحظات القراءة</a>
           <a href="#sp-about" data-i18n="navAbout">عن المشروع</a>
           <a href="#sp-donate" data-i18n="navDonate">الدعم والتبرع</a>
@@ -60,6 +61,7 @@
       <div class="sp-mobile-nav" id="sp-mobile-nav">
         <div class="sp-mobile-nav-inner">
           <a href="#sp-stories" data-i18n="navStories">القصص</a>
+          <a href="#sp-checkout" data-i18n="navOrder">اطلب الآن</a>
           <a href="#sp-moments" data-i18n="navMoments">لحظات القراءة</a>
           <a href="#sp-about" data-i18n="navAbout">عن المشروع</a>
           <a href="#sp-donate" data-i18n="navDonate">الدعم والتبرع</a>
@@ -174,6 +176,157 @@
         </div>
       </section>
 
+      <!-- Order Form (Printables COD 58 Wilayas & Digital) -->
+      <section class="sp-section sp-checkout-section" id="sp-checkout">
+        <div class="sp-container">
+          <div class="sp-section-head sp-reveal is-visible">
+            <div class="sp-eyebrow" data-i18n="checkoutEyebrow">الطلب المباشر</div>
+            <h2 data-i18n="checkoutTitle">اطلب قصصك عبر الاستمارة أو واتساب</h2>
+            <p data-i18n="checkoutLead">اختر النسخة المطبوعة مع التوصيل والدفع عند الاستلام (58 ولاية) أو النسخة الرقمية — كل طلب يُسجّل مباشرةً لدينا.</p>
+          </div>
+
+          <div class="sp-checkout-grid">
+            <div class="sp-summary-card">
+              <h3 data-i18n="sumTitle">ملخّص الطلب</h3>
+              <p class="sp-card-sub" data-i18n="sumSub">القصص المختارة تتزامن تلقائياً مع حقيبة الطلب.</p>
+
+              <div class="sp-sum-quick">
+                <span class="sp-sum-quick-label" data-i18n="quickAddLabel">إضافة سريعة للقصص (200 دج / قصة):</span>
+                <div class="sp-sum-quick-row" id="sp-quick-chips"></div>
+              </div>
+
+              <div id="sp-summary-items"></div>
+
+              <div class="sp-sum-lines">
+                <div class="sp-sum-line">
+                  <span data-i18n="subtotalLabel">مجموع القصص</span>
+                  <strong id="sp-sum-subtotal">0 دج</strong>
+                </div>
+                <div class="sp-sum-line">
+                  <span data-i18n="deliveryLabel">تكلفة التوصيل</span>
+                  <strong id="sp-sum-delivery">—</strong>
+                </div>
+                <div class="sp-sum-line is-total">
+                  <span data-i18n="cartTotal">المجموع</span>
+                  <strong id="sp-sum-total">0 دج</strong>
+                </div>
+              </div>
+
+              <div class="sp-cod-badge" id="sp-cod-badge">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                <span data-i18n="codBadge">الدفع عند الاستلام (COD) — أو تواصل مباشر عبر واتساب</span>
+              </div>
+            </div>
+
+            <div class="sp-form-card" id="sp-form-card">
+              <div id="sp-form-view">
+                <h3 data-i18n="formTitle">بيانات الطلب</h3>
+                <p class="sp-card-sub" data-i18n="formSub">املأ بياناتك وسنتواصل معك فوراً لتأكيد طلبك.</p>
+
+                <form id="sp-order-form" novalidate>
+                  <div class="sp-field">
+                    <label data-i18n="formatSelectLabel">نوع النسخة *</label>
+                    <div class="sp-format-switch">
+                      <label class="sp-format-opt is-selected" id="sp-fmt-print-lbl" for="sp-fmt-print">
+                        <input type="radio" id="sp-fmt-print" name="spFormat" value="printable" checked />
+                        <span>
+                          <strong data-i18n="fmtPrintTitle">نسخة مطبوعة</strong>
+                          <span data-i18n="fmtPrintSub">توصيل 58 ولاية</span>
+                        </span>
+                      </label>
+                      <label class="sp-format-opt" id="sp-fmt-digital-lbl" for="sp-fmt-digital">
+                        <input type="radio" id="sp-fmt-digital" name="spFormat" value="digital" />
+                        <span>
+                          <strong data-i18n="fmtDigitalTitle">نسخة رقمية (PDF)</strong>
+                          <span data-i18n="fmtDigitalSub">بدون توصيل</span>
+                        </span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="sp-form-row">
+                    <div class="sp-field">
+                      <label for="sp-f-name" data-i18n="fNameLabel">الاسم الكامل *</label>
+                      <input type="text" id="sp-f-name" autocomplete="name" />
+                      <span class="sp-field-err" id="sp-err-name"></span>
+                    </div>
+                    <div class="sp-field">
+                      <label for="sp-f-phone" data-i18n="fPhoneLabel">رقم الهاتف (واتساب) *</label>
+                      <input type="tel" id="sp-f-phone" dir="ltr" placeholder="05 / 06 / 07..." autocomplete="tel" />
+                      <span class="sp-field-err" id="sp-err-phone"></span>
+                    </div>
+                  </div>
+
+                  <div class="sp-print-fields" id="sp-print-fields">
+                    <div class="sp-form-row">
+                      <div class="sp-field">
+                        <label for="sp-f-wilaya" data-i18n="fWilayaLabel">الولاية (01 – 58) *</label>
+                        <select id="sp-f-wilaya"></select>
+                        <span class="sp-field-err" id="sp-err-wilaya"></span>
+                      </div>
+                      <div class="sp-field">
+                        <label for="sp-f-commune" id="sp-f-commune-lbl" data-i18n="fCommuneHomeLabel">البلدية / العنوان *</label>
+                        <input type="text" id="sp-f-commune" />
+                        <span class="sp-field-err" id="sp-err-commune"></span>
+                      </div>
+                    </div>
+
+                    <div class="sp-field" style="margin-top:14px;">
+                      <label data-i18n="fDeliveryLabel">طريقة التوصيل</label>
+                      <div class="sp-delivery-options">
+                        <label class="sp-deliv-opt is-selected" id="sp-deliv-home-lbl" for="sp-deliv-home">
+                          <span class="sp-deliv-opt-left">
+                            <input type="radio" id="sp-deliv-home" name="spDelivery" value="home" checked />
+                            <span>
+                              <strong data-i18n="delivHome">إلى المنزل</strong>
+                              <span data-i18n="delivHomeSub">حتى باب بيتك</span>
+                            </span>
+                          </span>
+                          <span class="sp-deliv-fee" id="sp-fee-home">—</span>
+                        </label>
+                        <label class="sp-deliv-opt" id="sp-deliv-desk-lbl" for="sp-deliv-desk">
+                          <span class="sp-deliv-opt-left">
+                            <input type="radio" id="sp-deliv-desk" name="spDelivery" value="desk" />
+                            <span>
+                              <strong data-i18n="delivDesk">مكتب التوصيل</strong>
+                              <span data-i18n="delivDeskSub">Stop Desk</span>
+                            </span>
+                          </span>
+                          <span class="sp-deliv-fee" id="sp-fee-desk">—</span>
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="sp-field" style="margin-top:14px;">
+                    <label for="sp-f-notes" data-i18n="fNotesLabel">لغة القصة أو ملاحظات (اختياري)</label>
+                    <input type="text" id="sp-f-notes" />
+                  </div>
+
+                  <div class="sp-form-actions">
+                    <button type="submit" class="sp-btn sp-btn-primary" id="sp-form-submit" data-i18n="formSubmitBtn">تأكيد الطلب</button>
+                    <button type="button" class="sp-btn sp-btn-outline" id="sp-form-wa-btn" data-i18n="orderWaBtn">اطلب عبر واتساب</button>
+                  </div>
+                </form>
+              </div>
+
+              <div class="sp-confirm-card" id="sp-confirm-view" hidden>
+                <span class="sp-confirm-icon" aria-hidden="true">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg>
+                </span>
+                <h3 data-i18n="confirmTitle">تم استلام طلبك بنجاح!</h3>
+                <p class="sp-card-sub" style="margin-bottom:0;" data-i18n="confirmLead">تم تسجيل طلبك مباشرةً. يمكنك أيضاً إرساله عبر واتساب للتأكيد الأسرع.</p>
+                <div class="sp-confirm-summary" id="sp-confirm-summary"></div>
+                <div style="display:flex; flex-wrap:wrap; gap:10px; justify-content:center;">
+                  <a href="#" id="sp-confirm-wa" class="sp-btn sp-btn-primary" target="_blank" rel="noopener noreferrer" data-i18n="confirmWaBtn">إرسال عبر واتساب</a>
+                  <button type="button" id="sp-confirm-new" class="sp-btn sp-btn-outline" data-i18n="confirmNewBtn">طلب جديد</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- Family Reading Moments -->
       <section class="sp-section sp-moments-section" id="sp-moments">
         <div class="sp-container">
@@ -272,8 +425,8 @@
 
             <div class="sp-donate-actions">
               <a href="#" id="sp-donate-wa" class="sp-btn sp-btn-gold" target="_blank" rel="noopener noreferrer" data-i18n="donateWaBtn">التبرع عبر واتساب</a>
-              <a href="#" id="sp-donate-email" class="sp-btn sp-btn-light" data-i18n="donateEmailBtn">التبرع عبر البريد الإلكتروني</a>
-              <a href="https://www.instagram.com/seerah_path/" class="sp-btn sp-btn-ghost-light" target="_blank" rel="noopener noreferrer" data-i18n="donateIgBtn">تواصل عبر إنستغرام</a>
+              <a href="https://www.instagram.com/seerah_path/" class="sp-btn sp-btn-light" target="_blank" rel="noopener noreferrer" data-i18n="donateIgBtn">تواصل عبر إنستغرام</a>
+              <a href="https://www.facebook.com/p/Seerah-Path-61572425247358/" class="sp-btn sp-btn-ghost-light" target="_blank" rel="noopener noreferrer" data-i18n="donateFbBtn">تواصل عبر فيسبوك</a>
             </div>
 
             <p class="sp-donate-note" data-i18n="donateNote">
@@ -384,9 +537,9 @@
           <span data-i18n="cartTotal">المجموع</span>
           <strong><span id="sp-cart-total">0</span> <span data-currency>دج</span></strong>
         </div>
-        <a href="#" id="sp-checkout-wa" class="sp-btn sp-btn-primary" target="_blank" rel="noopener noreferrer" data-i18n="orderWaBtn">إتمام الطلب عبر واتساب</a>
+        <a href="#sp-checkout" id="sp-go-form" class="sp-btn sp-btn-primary" data-i18n="goFormBtn">إتمام الطلب عبر الاستمارة</a>
         <div class="sp-drawer-subactions">
-          <a href="#" id="sp-checkout-email" class="sp-btn sp-btn-outline sp-btn-sm" data-i18n="orderEmailBtn">عبر البريد</a>
+          <a href="#" id="sp-checkout-wa" class="sp-btn sp-btn-outline sp-btn-sm" target="_blank" rel="noopener noreferrer" data-i18n="orderWaBtn">واتساب</a>
           <button type="button" id="sp-copy-order" class="sp-btn sp-btn-outline sp-btn-sm" data-i18n="copyOrderBtn">نسخ الطلب</button>
         </div>
       </div>

@@ -39,6 +39,67 @@
       }
     };
 
+    const SP_WILAYAS = [
+      { code: "01", ar: "أدرار", fr: "Adrar", home: 1100, desk: 750 },
+      { code: "02", ar: "الشلف", fr: "Chlef", home: 650, desk: 450 },
+      { code: "03", ar: "الأغواط", fr: "Laghouat", home: 850, desk: 550 },
+      { code: "04", ar: "أم البواقي", fr: "Oum El Bouaghi", home: 700, desk: 450 },
+      { code: "05", ar: "باتنة", fr: "Batna", home: 650, desk: 450 },
+      { code: "06", ar: "بجاية", fr: "Béjaïa", home: 650, desk: 450 },
+      { code: "07", ar: "بسكرة", fr: "Biskra", home: 750, desk: 500 },
+      { code: "08", ar: "بشار", fr: "Béchar", home: 1000, desk: 650 },
+      { code: "09", ar: "البليدة", fr: "Blida", home: 500, desk: 350 },
+      { code: "10", ar: "البويرة", fr: "Bouira", home: 600, desk: 400 },
+      { code: "11", ar: "تمنراست", fr: "Tamanrasset", home: 1400, desk: 950 },
+      { code: "12", ar: "تبسة", fr: "Tébessa", home: 750, desk: 500 },
+      { code: "13", ar: "تلمسان", fr: "Tlemcen", home: 700, desk: 450 },
+      { code: "14", ar: "تيارت", fr: "Tiaret", home: 700, desk: 450 },
+      { code: "15", ar: "تيزي وزو", fr: "Tizi Ouzou", home: 600, desk: 400 },
+      { code: "16", ar: "الجزائر العاصمة", fr: "Alger", home: 400, desk: 250 },
+      { code: "17", ar: "الجلفة", fr: "Djelfa", home: 800, desk: 500 },
+      { code: "18", ar: "جيجل", fr: "Jijel", home: 650, desk: 450 },
+      { code: "19", ar: "سطيف", fr: "Sétif", home: 650, desk: 450 },
+      { code: "20", ar: "سعيدة", fr: "Saïda", home: 750, desk: 500 },
+      { code: "21", ar: "سكيكدة", fr: "Skikda", home: 700, desk: 450 },
+      { code: "22", ar: "سيدي بلعباس", fr: "Sidi Bel Abbès", home: 700, desk: 450 },
+      { code: "23", ar: "عنابة", fr: "Annaba", home: 650, desk: 450 },
+      { code: "24", ar: "قالمة", fr: "Guelma", home: 700, desk: 450 },
+      { code: "25", ar: "قسنطينة", fr: "Constantine", home: 650, desk: 450 },
+      { code: "26", ar: "المدية", fr: "Médéa", home: 600, desk: 400 },
+      { code: "27", ar: "مستغانم", fr: "Mostaganem", home: 650, desk: 450 },
+      { code: "28", ar: "المسيلة", fr: "M'Sila", home: 700, desk: 450 },
+      { code: "29", ar: "معسكر", fr: "Mascara", home: 700, desk: 450 },
+      { code: "30", ar: "ورقلة", fr: "Ouargla", home: 900, desk: 600 },
+      { code: "31", ar: "وهران", fr: "Oran", home: 650, desk: 400 },
+      { code: "32", ar: "البيض", fr: "El Bayadh", home: 900, desk: 600 },
+      { code: "33", ar: "إليزي", fr: "Illizi", home: 1500, desk: 1000 },
+      { code: "34", ar: "برج بوعريريج", fr: "Bordj Bou Arréridj", home: 650, desk: 450 },
+      { code: "35", ar: "بومرداس", fr: "Boumerdès", home: 500, desk: 350 },
+      { code: "36", ar: "الطارف", fr: "El Tarf", home: 750, desk: 500 },
+      { code: "37", ar: "تندوف", fr: "Tindouf", home: 1500, desk: 1000 },
+      { code: "38", ar: "تيسمسيلت", fr: "Tissemsilt", home: 700, desk: 450 },
+      { code: "39", ar: "الوادي", fr: "El Oued", home: 850, desk: 550 },
+      { code: "40", ar: "خنشلة", fr: "Khenchela", home: 750, desk: 500 },
+      { code: "41", ar: "سوق أهراس", fr: "Souk Ahras", home: 750, desk: 500 },
+      { code: "42", ar: "تيبازة", fr: "Tipaza", home: 500, desk: 350 },
+      { code: "43", ar: "ميلة", fr: "Mila", home: 700, desk: 450 },
+      { code: "44", ar: "عين الدفلى", fr: "Aïn Defla", home: 650, desk: 400 },
+      { code: "45", ar: "النعامة", fr: "Naâma", home: 900, desk: 600 },
+      { code: "46", ar: "عين تموشنت", fr: "Aïn Témouchent", home: 700, desk: 450 },
+      { code: "47", ar: "غرداية", fr: "Ghardaïa", home: 900, desk: 600 },
+      { code: "48", ar: "غليزان", fr: "Relizane", home: 700, desk: 450 },
+      { code: "49", ar: "تيميمون", fr: "Timimoun", home: 1200, desk: 800 },
+      { code: "50", ar: "برج باجي مختار", fr: "Bordj Badji Mokhtar", home: 1500, desk: 1000 },
+      { code: "51", ar: "أولاد جلال", fr: "Ouled Djellal", home: 850, desk: 550 },
+      { code: "52", ar: "بني عباس", fr: "Béni Abbès", home: 1100, desk: 750 },
+      { code: "53", ar: "عين صالح", fr: "In Salah", home: 1300, desk: 900 },
+      { code: "54", ar: "عين قزام", fr: "In Guezzam", home: 1500, desk: 1000 },
+      { code: "55", ar: "تقرت", fr: "Touggourt", home: 850, desk: 550 },
+      { code: "56", ar: "جانت", fr: "Djanet", home: 1500, desk: 1000 },
+      { code: "57", ar: "المغير", fr: "El M'Ghair", home: 850, desk: 550 },
+      { code: "58", ar: "المنيعة", fr: "El Meniaa", home: 1050, desk: 700 }
+    ];
+
     const SP_STORIES = [
       {
         id: 'story-1',
@@ -171,6 +232,51 @@
         metaDesc: 'Seerah Path — قصص السيرة النبوية بأسلوب تربوي دافئ وراقٍ للأطفال والناشئة من عمر 2 إلى 20 سنة. 200 دج للقصة الواحدة.',
         announcement: 'قصص السيرة النبوية للأطفال والناشئة (من 2 إلى 20 سنة) — <span>200 دج</span> فقط للقصة الواحدة',
         brandSub: 'خطى في درب السيرة',
+        navOrder: 'اطلب الآن',
+        checkoutEyebrow: 'الطلب المباشر',
+        checkoutTitle: 'اطلب قصصك عبر الاستمارة أو واتساب',
+        checkoutLead: 'اختر النسخة المطبوعة مع التوصيل والدفع عند الاستلام (58 ولاية) أو النسخة الرقمية — كل طلب يُسجّل مباشرةً لدينا.',
+        sumTitle: 'ملخّص الطلب',
+        sumSub: 'القصص المختارة تتزامن تلقائياً مع حقيبة الطلب.',
+        quickAddLabel: 'إضافة سريعة للقصص (200 دج / قصة):',
+        pickAllPrompt: 'لم تختر أي قصة بعد. اختر من الأعلى أو أضف المجموعة الكاملة.',
+        subtotalLabel: 'مجموع القصص',
+        deliveryLabel: 'تكلفة التوصيل',
+        selectWilayaPrompt: 'اختر الولاية',
+        freeDigital: '0 دج (رقمي)',
+        codBadge: 'الدفع عند الاستلام (COD) — أو تواصل مباشر عبر واتساب',
+        formTitle: 'بيانات الطلب',
+        formSub: 'املأ بياناتك وسنتواصل معك فوراً لتأكيد طلبك.',
+        formatSelectLabel: 'نوع النسخة *',
+        fmtPrintTitle: 'نسخة مطبوعة',
+        fmtPrintSub: 'توصيل 58 ولاية',
+        fmtDigitalTitle: 'نسخة رقمية (PDF)',
+        fmtDigitalSub: 'بدون توصيل',
+        fNameLabel: 'الاسم الكامل *',
+        fPhoneLabel: 'رقم الهاتف (واتساب) *',
+        fWilayaLabel: 'الولاية (01 – 58) *',
+        fCommuneHomeLabel: 'البلدية / العنوان *',
+        fCommuneDeskLabel: 'البلدية / المكتب (اختياري)',
+        fDeliveryLabel: 'طريقة التوصيل',
+        delivHome: 'إلى المنزل',
+        delivHomeSub: 'حتى باب بيتك',
+        delivDesk: 'مكتب التوصيل',
+        delivDeskSub: 'Stop Desk',
+        fNotesLabel: 'لغة القصة أو ملاحظات (اختياري)',
+        formSubmitBtn: 'تأكيد الطلب',
+        goFormBtn: 'إتمام الطلب عبر الاستمارة',
+        donateFbBtn: 'تواصل عبر فيسبوك',
+        confirmTitle: 'تم استلام طلبك بنجاح!',
+        confirmLead: 'تم تسجيل طلبك مباشرةً. يمكنك أيضاً إرساله عبر واتساب للتأكيد الأسرع.',
+        confirmWaBtn: 'إرسال عبر واتساب',
+        confirmNewBtn: 'طلب جديد',
+        errName: 'يرجى إدخال الاسم الكامل',
+        errPhone: 'يرجى إدخال رقم هاتف جزائري صحيح (05 / 06 / 07)',
+        errWilaya: 'يرجى اختيار الولاية',
+        errCommune: 'يرجى إدخال البلدية أو العنوان',
+        errEmptyStories: 'يرجى اختيار قصة واحدة على الأقل',
+        chooseWilayaOpt: '— اختر ولايتك —',
+        toastOrderSent: 'تم تسجيل طلبك بنجاح!',
         navStories: 'القصص',
         navMoments: 'لحظات القراءة',
         navAbout: 'عن المشروع',
@@ -196,7 +302,7 @@
         prom3Desc: '200 دج فقط للقصة الواحدة لتكون السيرة النبوية في متناول كل أسرة.',
         storiesEyebrow: 'مكتبة القصص',
         storiesTitle: 'مجموعة قصص السيرة النبوية',
-        storiesLead: 'اختر القصة التي تود قراءتها مع أطفالك، وأضفها إلى حقيبة الطلب لإتمامها مباشرة عبر واتساب أو البريد الإلكتروني.',
+        storiesLead: 'اختر القصة التي تود قراءتها مع أطفالك، وأتمم طلبك مباشرةً عبر الاستمارة أو واتساب.',
         ageTag: '2–20 سنة',
         formatLabel: 'رقمي / قابل للطباعة',
         addToBag: 'أضف للحقيبة',
@@ -231,7 +337,7 @@
         donateWaBtn: 'التبرع عبر واتساب',
         donateEmailBtn: 'التبرع عبر البريد الإلكتروني',
         donateIgBtn: 'تواصل عبر إنستغرام',
-        donateNote: 'يتم التنسيق لجميع التبرعات والمساهمات مباشرةً عبر قنوات التواصل الرسمية (seerahpath@gmail.com أو واتساب).',
+        donateNote: 'يتم التنسيق لجميع التبرعات والمساهمات مباشرةً عبر واتساب، إنستغرام أو فيسبوك.',
         faqEyebrow: 'الأسئلة الشائعة',
         faqTitle: 'إجابات واضحة للأهل والقراء',
         contactEyebrow: 'تواصل معنا',
@@ -268,7 +374,7 @@
           },
           {
             q: 'كم سعر القصة الواحدة وكيف أطلبها؟',
-            a: 'سعر كل قصة هو 200 دج فقط (أو 600 دج للمجموعة الكاملة المكوّنة من 3 قصص). يمكنك إضافتها إلى الحقيبة وإرسال طلبك مباشرةً عبر واتساب أو البريد الإلكتروني seerahpath@gmail.com.'
+            a: 'سعر كل قصة هو 200 دج فقط (600 دج للقصص الثلاث). اطلب النسخة المطبوعة (مع التوصيل إلى 58 ولاية والدفع عند الاستلام) أو الرقمية مباشرةً عبر الاستمارة أو واتساب.'
           },
           {
             q: 'هل يمكن قراءة القصص على الهاتف والتابلت أم طباعتها؟',
@@ -285,6 +391,51 @@
         metaDesc: 'Seerah Path — Histoires de la Sîra du Prophète Muhammad (PBSL) pour enfants et jeunes de 2 à 20 ans. 200 DA par histoire.',
         announcement: 'Histoires de la Sîra pour enfants et jeunes (2 à 20 ans) — <span>200 DA</span> seulement par histoire',
         brandSub: 'Sur le chemin de la Sîra',
+        navOrder: 'Commander',
+        checkoutEyebrow: 'Commande directe',
+        checkoutTitle: 'Commandez par formulaire ou WhatsApp',
+        checkoutLead: 'Choisissez la version imprimée avec paiement à la livraison (58 wilayas) ou la version numérique PDF — chaque commande est enregistrée directement.',
+        sumTitle: 'Récapitulatif',
+        sumSub: 'Vos histoires sélectionnées sont synchronisées avec le panier.',
+        quickAddLabel: 'Ajout rapide (200 DA / histoire) :',
+        pickAllPrompt: 'Aucune histoire sélectionnée. Choisissez ci-dessus ou ajoutez les 3.',
+        subtotalLabel: 'Sous-total',
+        deliveryLabel: 'Livraison',
+        selectWilayaPrompt: 'Choisir la wilaya',
+        freeDigital: '0 DA (PDF)',
+        codBadge: 'Paiement à la livraison (COD) ou commande via WhatsApp',
+        formTitle: 'Vos coordonnées',
+        formSub: 'Remplissez le formulaire et nous confirmons votre commande rapidement.',
+        formatSelectLabel: 'Format *',
+        fmtPrintTitle: 'Version imprimée',
+        fmtPrintSub: 'Livraison 58 wilayas',
+        fmtDigitalTitle: 'Version PDF',
+        fmtDigitalSub: 'Sans livraison',
+        fNameLabel: 'Nom complet *',
+        fPhoneLabel: 'Téléphone (WhatsApp) *',
+        fWilayaLabel: 'Wilaya (01 – 58) *',
+        fCommuneHomeLabel: 'Commune / Adresse *',
+        fCommuneDeskLabel: 'Commune / Bureau (optionnel)',
+        fDeliveryLabel: 'Mode de livraison',
+        delivHome: 'À domicile',
+        delivHomeSub: 'Jusqu’à votre porte',
+        delivDesk: 'Stop Desk',
+        delivDeskSub: 'Point relais',
+        fNotesLabel: 'Langue souhaitée / note (optionnel)',
+        formSubmitBtn: 'Confirmer la commande',
+        goFormBtn: 'Passer par le formulaire',
+        donateFbBtn: 'Écrire sur Facebook',
+        confirmTitle: 'Votre commande est enregistrée !',
+        confirmLead: 'Nous avons bien reçu votre commande. Vous pouvez aussi la confirmer sur WhatsApp.',
+        confirmWaBtn: 'Envoyer sur WhatsApp',
+        confirmNewBtn: 'Nouvelle commande',
+        errName: 'Veuillez entrer votre nom complet',
+        errPhone: 'Numéro algérien invalide (05 / 06 / 07)',
+        errWilaya: 'Veuillez choisir une wilaya',
+        errCommune: 'Veuillez indiquer la commune / adresse',
+        errEmptyStories: 'Sélectionnez au moins une histoire',
+        chooseWilayaOpt: '— Choisir la wilaya —',
+        toastOrderSent: 'Commande enregistrée avec succès !',
         navStories: 'Histoires',
         navMoments: 'Moments de lecture',
         navAbout: 'À propos',
@@ -310,7 +461,7 @@
         prom3Desc: '200 DA seulement par histoire pour entrer dans chaque foyer.',
         storiesEyebrow: 'Bibliothèque',
         storiesTitle: 'Notre collection de la Sîra',
-        storiesLead: 'Choisissez les histoires à partager avec vos enfants et finalisez votre commande directement par WhatsApp ou e-mail.',
+        storiesLead: 'Choisissez les histoires à partager avec vos enfants et commandez directement par formulaire ou WhatsApp.',
         ageTag: '2–20 ans',
         formatLabel: 'Numérique / Imprimable',
         addToBag: 'Ajouter au panier',
@@ -345,7 +496,7 @@
         donateWaBtn: 'Soutenir via WhatsApp',
         donateEmailBtn: 'Soutenir par e-mail',
         donateIgBtn: 'Écrire sur Instagram',
-        donateNote: 'Tous les dons sont organisés directement via nos contacts officiels (seerahpath@gmail.com ou WhatsApp).',
+        donateNote: 'Tous les dons sont coordonnés directement via WhatsApp, Instagram ou Facebook.',
         faqEyebrow: 'Questions fréquentes',
         faqTitle: 'Tout savoir avant de commander',
         contactEyebrow: 'Contact',
@@ -382,7 +533,7 @@
           },
           {
             q: 'Quel est le prix et comment commander ?',
-            a: 'Chaque histoire coûte 200 DA (600 DA pour les 3 histoires). Ajoutez-les au panier puis envoyez votre commande en un clic via WhatsApp ou par e-mail (seerahpath@gmail.com).'
+            a: 'Chaque histoire coûte 200 DA (600 DA les 3). Commandez votre exemplaire imprimé (livraison 58 wilayas, paiement à la livraison) ou numérique via le formulaire ou WhatsApp.'
           },
           {
             q: 'Peut-on lire sur téléphone, tablette ou imprimer ?',
@@ -399,6 +550,51 @@
         metaDesc: 'Seerah Path — Warm, classy stories about Prophet Muhammad (PBUH) for children and youth aged 2 to 20. 200 DA per story.',
         announcement: 'Seerah stories for kids & youth (ages 2 to 20) • Only <span>200 DA</span> per story',
         brandSub: 'Walking the Seerah',
+        navOrder: 'Order Now',
+        checkoutEyebrow: 'Direct Order',
+        checkoutTitle: 'Order via Form or WhatsApp',
+        checkoutLead: 'Choose printable copies with Cash on Delivery (58 wilayas) or digital PDF — every order logs directly to our sheet.',
+        sumTitle: 'Order Summary',
+        sumSub: 'Selected stories stay synced with your bag.',
+        quickAddLabel: 'Quick add (200 DA / story):',
+        pickAllPrompt: 'No story selected yet. Pick above or add all 3 stories.',
+        subtotalLabel: 'Subtotal',
+        deliveryLabel: 'Delivery',
+        selectWilayaPrompt: 'Select wilaya',
+        freeDigital: '0 DA (PDF)',
+        codBadge: 'Cash on Delivery (COD) — or order directly on WhatsApp',
+        formTitle: 'Order Details',
+        formSub: 'Fill in your details and we will confirm your order promptly.',
+        formatSelectLabel: 'Format *',
+        fmtPrintTitle: 'Printable copy',
+        fmtPrintSub: '58 wilayas COD',
+        fmtDigitalTitle: 'Digital PDF',
+        fmtDigitalSub: 'No shipping fee',
+        fNameLabel: 'Full Name *',
+        fPhoneLabel: 'Phone (WhatsApp) *',
+        fWilayaLabel: 'Wilaya (01 – 58) *',
+        fCommuneHomeLabel: 'Commune / Address *',
+        fCommuneDeskLabel: 'Commune / Desk (optional)',
+        fDeliveryLabel: 'Delivery option',
+        delivHome: 'Home delivery',
+        delivHomeSub: 'To your doorstep',
+        delivDesk: 'Stop Desk',
+        delivDeskSub: 'Pickup point',
+        fNotesLabel: 'Preferred language / notes (optional)',
+        formSubmitBtn: 'Confirm Order',
+        goFormBtn: 'Complete Order Form',
+        donateFbBtn: 'Message on Facebook',
+        confirmTitle: 'Your order is confirmed!',
+        confirmLead: 'Your order has been logged directly. You can also send it on WhatsApp for faster confirmation.',
+        confirmWaBtn: 'Send on WhatsApp',
+        confirmNewBtn: 'Place another order',
+        errName: 'Please enter your full name',
+        errPhone: 'Please enter a valid Algerian phone (05 / 06 / 07)',
+        errWilaya: 'Please select a wilaya',
+        errCommune: 'Please enter your commune / address',
+        errEmptyStories: 'Please select at least one story',
+        chooseWilayaOpt: '— Select wilaya —',
+        toastOrderSent: 'Order saved successfully!',
         navStories: 'Stories',
         navMoments: 'Reading Moments',
         navAbout: 'About',
@@ -424,7 +620,7 @@
         prom3Desc: 'Just 200 DA per story so every family can share the Seerah.',
         storiesEyebrow: 'Story Library',
         storiesTitle: 'The Seerah Story Collection',
-        storiesLead: 'Choose the stories you would like to share with your children and complete your order directly via WhatsApp or email.',
+        storiesLead: 'Choose the stories you would like to share with your children and order directly via the form or WhatsApp.',
         ageTag: 'Ages 2–20',
         formatLabel: 'Digital / Printable',
         addToBag: 'Add to Bag',
@@ -459,7 +655,7 @@
         donateWaBtn: 'Donate via WhatsApp',
         donateEmailBtn: 'Donate via Email',
         donateIgBtn: 'Message on Instagram',
-        donateNote: 'All donations are arranged directly through our official contacts (seerahpath@gmail.com or WhatsApp).',
+        donateNote: 'All donations are arranged directly via WhatsApp, Instagram, or Facebook.',
         faqEyebrow: 'FAQ',
         faqTitle: 'Helpful answers for parents & readers',
         contactEyebrow: 'Contact',
@@ -496,7 +692,7 @@
           },
           {
             q: 'How much is each story and how do I order?',
-            a: 'Each story is 200 DA (600 DA for all 3 stories). Simply add your picks to the bag and send your order directly via WhatsApp or email (seerahpath@gmail.com).'
+            a: 'Each story is 200 DA (600 DA for all 3). Order printable copies (58 wilayas COD) or digital PDF directly via the form or WhatsApp.'
           },
           {
             q: 'Can we read on a phone, tablet, or printed copy?',
@@ -530,7 +726,9 @@
       story1Cover: 'ar',
       activeModalStory: null,
       openFaq: 0,
-      activeOrderRef: ''
+      activeOrderRef: '',
+      orderFormat: 'printable',
+      deliveryType: 'home'
     };
 
     const $ = (sel) => document.querySelector(sel);
@@ -819,22 +1017,198 @@
       });
     }
 
+    function getSelectedWilaya() {
+      const sel = $('#sp-f-wilaya');
+      const code = sel ? sel.value : '';
+      return SP_WILAYAS.find((w) => w.code === code) || null;
+    }
+
+    function getDeliveryFee() {
+      if (state.orderFormat === 'digital') return 0;
+      const w = getSelectedWilaya();
+      if (!w) return null;
+      return state.deliveryType === 'desk' ? w.desk : w.home;
+    }
+
+    function populateWilayas() {
+      const sel = $('#sp-f-wilaya');
+      if (!sel) return;
+      const prev = sel.value;
+      const opts = [`<option value="">${t('chooseWilayaOpt')}</option>`].concat(
+        SP_WILAYAS.map((w) => {
+          const label = state.lang === 'ar' ? `${w.code} — ${w.ar}` : `${w.code} — ${w.fr}`;
+          return `<option value="${w.code}">${label}</option>`;
+        })
+      );
+      sel.innerHTML = opts.join('');
+      if (prev) sel.value = prev;
+    }
+
+    function renderCheckoutSummary() {
+      const cur = t('currency');
+      const quickEl = $('#sp-quick-chips');
+      if (quickEl) {
+        quickEl.innerHTML = SP_STORIES.map((s) => {
+          const shortTitle = state.lang === 'ar' ? s.num.ar : s.num[state.lang];
+          return `<button type="button" class="sp-quick-chip" data-quick-add="${s.id}">+ ${shortTitle}</button>`;
+        }).join('') + `<button type="button" class="sp-quick-chip" id="sp-quick-all">+ ${t('bundleCta')}</button>`;
+        quickEl.querySelectorAll('[data-quick-add]').forEach((b) => {
+          b.addEventListener('click', () => addToCart(b.getAttribute('data-quick-add')));
+        });
+        const allBtn = $('#sp-quick-all');
+        if (allBtn) allBtn.addEventListener('click', () => {
+          SP_STORIES.forEach((s) => {
+            if (!state.cart.find((i) => i.id === s.id)) state.cart.push({ id: s.id, qty: 1 });
+          });
+          saveCart();
+          renderCart();
+          bumpBadge();
+          showToast(t('toastBundleAdded'));
+        });
+      }
+
+      const itemsEl = $('#sp-summary-items');
+      if (itemsEl) {
+        if (!state.cart.length) {
+          itemsEl.innerHTML = `<div class="sp-sum-pick-all"><span>${t('pickAllPrompt')}</span><button type="button" class="sp-btn sp-btn-gold sp-btn-sm" id="sp-sum-add-all">${t('bundleCta')} — 600 ${cur}</button></div>`;
+          const b = $('#sp-sum-add-all');
+          if (b) b.addEventListener('click', () => {
+            SP_STORIES.forEach((s) => state.cart.push({ id: s.id, qty: 1 }));
+            saveCart();
+            renderCart();
+            bumpBadge();
+          });
+        } else {
+          itemsEl.innerHTML = `<div class="sp-summary-items">` + state.cart.map((item) => {
+            const s = SP_STORIES.find((x) => x.id === item.id);
+            if (!s) return '';
+            const imgKey = s.hasLangCoverToggle && state.story1Cover === 'en' ? s.coverByLang.en : s.coverByLang.ar;
+            return `
+              <div class="sp-sum-item">
+                <img src="${imgSrc(imgKey)}" alt="${s.title[state.lang].replace(/<[^>]+>/g,'')}" />
+                <div>
+                  <span class="sp-sum-item-title">${s.title[state.lang]}</span>
+                  <div class="sp-qty">
+                    <button type="button" data-sum-dec="${s.id}" aria-label="Decrease">−</button>
+                    <span>${item.qty}</span>
+                    <button type="button" data-sum-inc="${s.id}" aria-label="Increase">+</button>
+                  </div>
+                </div>
+                <span class="sp-sum-item-price">${s.price * item.qty} ${cur}</span>
+              </div>
+            `;
+          }).join('') + `</div>`;
+
+          itemsEl.querySelectorAll('[data-sum-inc]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              const item = state.cart.find((i) => i.id === btn.getAttribute('data-sum-inc'));
+              if (item) { item.qty += 1; saveCart(); renderCart(); }
+            });
+          });
+          itemsEl.querySelectorAll('[data-sum-dec]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              const id = btn.getAttribute('data-sum-dec');
+              const item = state.cart.find((i) => i.id === id);
+              if (!item) return;
+              if (item.qty > 1) item.qty -= 1;
+              else state.cart = state.cart.filter((i) => i.id !== id);
+              saveCart();
+              renderCart();
+            });
+          });
+        }
+      }
+
+      const sub = getCartTotal();
+      const fee = getDeliveryFee();
+      const w = getSelectedWilaya();
+      const isPrint = state.orderFormat === 'printable';
+
+      const subEl = $('#sp-sum-subtotal');
+      const delEl = $('#sp-sum-delivery');
+      const totEl = $('#sp-sum-total');
+      const fh = $('#sp-fee-home');
+      const fd = $('#sp-fee-desk');
+
+      if (subEl) subEl.textContent = `${sub} ${cur}`;
+      if (fh) fh.textContent = w ? `${w.home} ${cur}` : '—';
+      if (fd) fd.textContent = w ? `${w.desk} ${cur}` : '—';
+      if (delEl) {
+        if (!isPrint) delEl.textContent = t('freeDigital');
+        else if (fee !== null) delEl.textContent = `${fee} ${cur}`;
+        else delEl.textContent = t('selectWilayaPrompt');
+      }
+      if (totEl) {
+        const finalTot = sub + (fee || 0);
+        totEl.textContent = `${finalTot} ${cur}`;
+      }
+
+      const printFields = $('#sp-print-fields');
+      if (printFields) printFields.classList.toggle('is-hidden', !isPrint);
+      const fmtPrintLbl = $('#sp-fmt-print-lbl');
+      const fmtDigLbl = $('#sp-fmt-digital-lbl');
+      if (fmtPrintLbl) fmtPrintLbl.classList.toggle('is-selected', isPrint);
+      if (fmtDigLbl) fmtDigLbl.classList.toggle('is-selected', !isPrint);
+      const dhLbl = $('#sp-deliv-home-lbl');
+      const ddLbl = $('#sp-deliv-desk-lbl');
+      if (dhLbl) dhLbl.classList.toggle('is-selected', state.deliveryType === 'home');
+      if (ddLbl) ddLbl.classList.toggle('is-selected', state.deliveryType === 'desk');
+      const commLbl = $('#sp-f-commune-lbl');
+      if (commLbl) commLbl.textContent = state.deliveryType === 'desk' ? t('fCommuneDeskLabel') : t('fCommuneHomeLabel');
+    }
+
+    function clearFormErrors() {
+      ['name', 'phone', 'wilaya', 'commune'].forEach((k) => {
+        const err = $(`#sp-err-${k}`);
+        const inp = $(`#sp-f-${k}`);
+        if (err) err.textContent = '';
+        if (inp) inp.classList.remove('is-error');
+      });
+    }
+
+    function buildFormOrderText(ref, nameVal, phoneVal, w, commVal, notesVal, fee) {
+      const cur = t('currency');
+      const sub = getCartTotal();
+      const total = sub + (fee || 0);
+      const lines = state.cart.map((item) => {
+        const s = SP_STORIES.find((x) => x.id === item.id);
+        return s ? `• ${s.title[state.lang]} × ${item.qty} = ${s.price * item.qty} ${cur}` : '';
+      }).filter(Boolean);
+      const fmtLabel = state.orderFormat === 'digital' ? t('fmtDigitalTitle') : t('fmtPrintTitle');
+      const header = {
+        ar: 'السلام عليكم، أود تأكيد طلب قصص Seerah Path:',
+        fr: 'Bonjour, je souhaite confirmer ma commande Seerah Path :',
+        en: 'Hello, I would like to confirm my Seerah Path order:'
+      }[state.lang];
+      const parts = [
+        header,
+        `Ref: ${ref}`,
+        `${t('formatSelectLabel').replace(' *', '')}: ${fmtLabel}`,
+        ...lines
+      ];
+      if (nameVal) parts.push(`${t('fNameLabel').replace(' *', '')}: ${nameVal}`);
+      if (phoneVal) parts.push(`${t('fPhoneLabel').replace(' *', '')}: ${phoneVal}`);
+      if (state.orderFormat === 'printable' && w) {
+        const wName = state.lang === 'ar' ? w.ar : w.fr;
+        const dLabel = state.deliveryType === 'desk' ? t('delivDesk') : t('delivHome');
+        parts.push(`${t('fWilayaLabel').replace(' *', '')}: ${w.code} — ${wName} (${dLabel})`);
+        if (commVal) parts.push(`${t('fCommuneHomeLabel').replace(' *', '')}: ${commVal}`);
+        parts.push(`${t('deliveryLabel')}: ${fee} ${cur}`);
+      }
+      if (notesVal) parts.push(`${t('fNotesLabel').replace(/\s*\(.*\)/, '')}: ${notesVal}`);
+      parts.push(`${t('cartTotal')}: ${total} ${cur}`);
+      return parts.join('\n');
+    }
+
     function syncCheckoutLinks() {
       const waBtn = $('#sp-checkout-wa');
-      const emBtn = $('#sp-checkout-email');
-      const msg = buildOrderSummary();
-      const hasItems = state.cart.length > 0;
-      waBtn.href = hasItems
-        ? `https://wa.me/${window.SEERAH_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`
-        : '#';
-      const subj = {
-        ar: 'طلب قصص Seerah Path',
-        fr: 'Commande Seerah Path',
-        en: 'Seerah Path Story Order'
-      }[state.lang];
-      emBtn.href = hasItems
-        ? `mailto:${window.SEERAH_CONFIG.email}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(msg)}`
-        : '#';
+      if (waBtn) {
+        const msg = buildOrderSummary();
+        waBtn.href = state.cart.length
+          ? `https://wa.me/${window.SEERAH_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`
+          : '#';
+      }
+      renderCheckoutSummary();
     }
 
     function renderCart() {
@@ -946,8 +1320,8 @@
         fr: 'Don pour soutenir Seerah Path',
         en: 'Donation to support Seerah Path'
       }[state.lang];
-      $('#sp-donate-wa').href = `https://wa.me/${window.SEERAH_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`;
-      $('#sp-donate-email').href = `mailto:${window.SEERAH_CONFIG.email}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(msg)}`;
+      const dw = $('#sp-donate-wa');
+      if (dw) dw.href = `https://wa.me/${window.SEERAH_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`;
     }
 
     /* Drawers & Modals */
@@ -1061,6 +1435,7 @@
         btn.setAttribute('aria-pressed', active ? 'true' : 'false');
       });
 
+      populateWilayas();
       renderStories();
       renderMoments();
       renderFaq();
@@ -1120,14 +1495,168 @@
         }
       });
 
+      const goFormBtn = $('#sp-go-form');
+      if (goFormBtn) {
+        goFormBtn.addEventListener('click', () => {
+          closeAllOverlays();
+        });
+      }
       $('#sp-checkout-wa').addEventListener('click', (e) => {
         if (!state.cart.length) { e.preventDefault(); showToast(t('toastEmptyCart')); return; }
         logToSheet('WhatsApp');
       });
-      $('#sp-checkout-email').addEventListener('click', (e) => {
-        if (!state.cart.length) { e.preventDefault(); showToast(t('toastEmptyCart')); return; }
-        logToSheet('Email');
+
+      // Inline order form listeners
+      $$('input[name="spFormat"]').forEach((r) => {
+        r.addEventListener('change', () => {
+          state.orderFormat = r.value;
+          clearFormErrors();
+          renderCheckoutSummary();
+        });
       });
+      $$('input[name="spDelivery"]').forEach((r) => {
+        r.addEventListener('change', () => {
+          state.deliveryType = r.value;
+          clearFormErrors();
+          renderCheckoutSummary();
+        });
+      });
+      const wSel = $('#sp-f-wilaya');
+      if (wSel) wSel.addEventListener('change', () => { clearFormErrors(); renderCheckoutSummary(); });
+
+      const formEl = $('#sp-order-form');
+      if (formEl) {
+        formEl.addEventListener('submit', (e) => {
+          e.preventDefault();
+          clearFormErrors();
+          if (!state.cart.length) {
+            showToast(t('errEmptyStories'));
+            return;
+          }
+          const nameVal = $('#sp-f-name').value.trim();
+          const phoneVal = $('#sp-f-phone').value.replace(/\s+/g, '');
+          const w = getSelectedWilaya();
+          const commVal = $('#sp-f-commune').value.trim();
+          const notesVal = $('#sp-f-notes').value.trim();
+
+          let valid = true;
+          if (nameVal.length < 2) {
+            $('#sp-err-name').textContent = t('errName');
+            $('#sp-f-name').classList.add('is-error');
+            valid = false;
+          }
+          if (!/^(?:\+?213|0)[567]\d{8}$/.test(phoneVal)) {
+            $('#sp-err-phone').textContent = t('errPhone');
+            $('#sp-f-phone').classList.add('is-error');
+            valid = false;
+          }
+          if (state.orderFormat === 'printable') {
+            if (!w) {
+              $('#sp-err-wilaya').textContent = t('errWilaya');
+              $('#sp-f-wilaya').classList.add('is-error');
+              valid = false;
+            }
+            if (state.deliveryType === 'home' && commVal.length < 2) {
+              $('#sp-err-commune').textContent = t('errCommune');
+              $('#sp-f-commune').classList.add('is-error');
+              valid = false;
+            }
+          }
+          if (!valid) return;
+
+          const fee = getDeliveryFee() || 0;
+          const total = getCartTotal() + fee;
+          const ref = getOrderRef();
+          const storiesText = state.cart.map((item) => {
+            const s = SP_STORIES.find((x) => x.id === item.id);
+            return s ? `${s.title.en} x${item.qty}` : '';
+          }).filter(Boolean).join(' | ');
+          const extraNotes = [
+            state.orderFormat === 'digital' ? 'Digital PDF' : 'Printable COD',
+            w ? `${w.code} ${w.fr} (${state.deliveryType === 'desk' ? 'Stop Desk' : 'Home'}, fee ${fee} DA)` : '',
+            commVal,
+            notesVal
+          ].filter(Boolean).join(' | ');
+
+          sendWebhook({
+            type: 'order',
+            ref: ref,
+            name: nameVal,
+            contact: phoneVal,
+            stories: storiesText,
+            qty: getCartCount(),
+            total: total,
+            prefLang: state.lang.toUpperCase(),
+            notes: extraNotes,
+            channel: 'Form',
+            status: 'New'
+          });
+
+          const summaryText = buildFormOrderText(ref, nameVal, phoneVal, w, commVal, notesVal, fee);
+          $('#sp-confirm-summary').textContent = summaryText;
+          $('#sp-confirm-wa').href = `https://wa.me/${window.SEERAH_CONFIG.whatsappNumber}?text=${encodeURIComponent(summaryText)}`;
+          $('#sp-form-view').hidden = true;
+          $('#sp-confirm-view').hidden = false;
+          showToast(t('toastOrderSent'));
+
+          state.cart = [];
+          state.activeOrderRef = '';
+          saveCart();
+          renderCart();
+        });
+      }
+
+      const formWaBtn = $('#sp-form-wa-btn');
+      if (formWaBtn) {
+        formWaBtn.addEventListener('click', () => {
+          if (!state.cart.length) { showToast(t('errEmptyStories')); return; }
+          const nameVal = $('#sp-f-name').value.trim();
+          const phoneVal = $('#sp-f-phone').value.trim();
+          const w = getSelectedWilaya();
+          const commVal = $('#sp-f-commune').value.trim();
+          const notesVal = $('#sp-f-notes').value.trim();
+          const fee = getDeliveryFee() || 0;
+          const ref = getOrderRef();
+          const storiesText = state.cart.map((item) => {
+            const s = SP_STORIES.find((x) => x.id === item.id);
+            return s ? `${s.title.en} x${item.qty}` : '';
+          }).filter(Boolean).join(' | ');
+          const extraNotes = [
+            state.orderFormat === 'digital' ? 'Digital PDF' : 'Printable COD',
+            w ? `${w.code} ${w.fr} (${state.deliveryType === 'desk' ? 'Stop Desk' : 'Home'}, fee ${fee} DA)` : '',
+            commVal,
+            notesVal
+          ].filter(Boolean).join(' | ');
+
+          sendWebhook({
+            type: 'order',
+            ref: ref,
+            name: nameVal,
+            contact: phoneVal,
+            stories: storiesText,
+            qty: getCartCount(),
+            total: getCartTotal() + fee,
+            prefLang: state.lang.toUpperCase(),
+            notes: extraNotes,
+            channel: 'WhatsApp',
+            status: 'New'
+          });
+          const msg = buildFormOrderText(ref, nameVal, phoneVal, w, commVal, notesVal, fee);
+          window.open(`https://wa.me/${window.SEERAH_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+        });
+      }
+
+      const confirmNew = $('#sp-confirm-new');
+      if (confirmNew) {
+        confirmNew.addEventListener('click', () => {
+          $('#sp-order-form').reset();
+          state.orderFormat = 'printable';
+          state.deliveryType = 'home';
+          $('#sp-form-view').hidden = false;
+          $('#sp-confirm-view').hidden = true;
+          renderCheckoutSummary();
+        });
+      }
       $('#sp-copy-order').addEventListener('click', () => {
         if (!state.cart.length) { showToast(t('toastEmptyCart')); return; }
         logToSheet('Copy');

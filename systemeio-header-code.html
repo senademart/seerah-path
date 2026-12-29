@@ -1006,6 +1006,407 @@
       font-weight: 600;
     }
 
+
+    /* =====================================================================
+       CHECKOUT FORM (#sp-checkout) — Printables (COD 58 Wilayas) & Digital
+       ===================================================================== */
+    .sp-checkout-section {
+      background: var(--sp-cream-alt);
+      border-top: 1px solid var(--sp-border);
+      border-bottom: 1px solid var(--sp-border);
+    }
+
+    .sp-checkout-grid {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .sp-summary-card,
+    .sp-form-card {
+      background: var(--sp-white);
+      border: 1px solid var(--sp-border);
+      border-radius: var(--sp-radius-lg);
+      padding: 28px 26px;
+      box-shadow: var(--sp-shadow-sm);
+    }
+
+    .sp-summary-card h3,
+    .sp-form-card h3 {
+      font-size: 1.45rem;
+      color: var(--sp-emerald-deep);
+      margin-bottom: 6px;
+    }
+
+    .sp-card-sub {
+      font-size: 0.9rem;
+      color: var(--sp-muted);
+      margin-bottom: 20px;
+    }
+
+    .sp-summary-items {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .sp-sum-item {
+      display: grid;
+      grid-template-columns: 54px 1fr auto;
+      gap: 12px;
+      align-items: center;
+      padding: 10px;
+      border: 1px solid var(--sp-border);
+      border-radius: 14px;
+      background: var(--sp-cream);
+    }
+
+    .sp-sum-item img {
+      width: 54px;
+      height: 68px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .sp-sum-item-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--sp-emerald-deep);
+      line-height: 1.35;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .sp-sum-item-price {
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: var(--sp-emerald);
+      white-space: nowrap;
+    }
+
+    .sp-sum-pick-all {
+      text-align: center;
+      padding: 24px 16px;
+      border: 1.5px dashed var(--sp-border-strong);
+      border-radius: 16px;
+      background: var(--sp-cream);
+      color: var(--sp-muted);
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+      display: grid;
+      gap: 12px;
+      justify-items: center;
+    }
+
+    .sp-sum-quick {
+      margin-bottom: 18px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--sp-border);
+    }
+
+    .sp-sum-quick-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--sp-subtle);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .sp-sum-quick-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .sp-quick-chip {
+      border: 1px solid var(--sp-border-strong);
+      background: var(--sp-cream);
+      color: var(--sp-emerald-deep);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: var(--sp-radius-pill);
+      transition: all 0.2s var(--sp-ease);
+    }
+
+    .sp-quick-chip:hover {
+      background: var(--sp-emerald-tint);
+      border-color: var(--sp-emerald);
+    }
+
+    .sp-sum-lines {
+      display: grid;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--sp-border);
+      font-size: 0.94rem;
+    }
+
+    .sp-sum-line {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--sp-muted);
+    }
+
+    .sp-sum-line strong {
+      color: var(--sp-ink);
+      font-weight: 700;
+    }
+
+    .sp-sum-line.is-total {
+      padding-top: 12px;
+      border-top: 1.5px solid var(--sp-border-strong);
+      color: var(--sp-emerald-deep);
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+
+    .sp-sum-line.is-total strong {
+      font-size: 1.48rem;
+      color: var(--sp-emerald-deep);
+    }
+
+    .sp-cod-badge {
+      margin-top: 16px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      background: var(--sp-emerald-tint);
+      color: var(--sp-emerald-deep);
+      font-size: 0.83rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    /* Form Controls */
+    .sp-format-switch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .sp-format-opt {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 14px;
+      border: 1.5px solid var(--sp-border-strong);
+      border-radius: 14px;
+      background: var(--sp-cream);
+      cursor: pointer;
+      transition: all 0.2s var(--sp-ease);
+    }
+
+    .sp-format-opt input {
+      accent-color: var(--sp-emerald);
+      width: 16px;
+      height: 16px;
+      margin: 0;
+      flex-shrink: 0;
+    }
+
+    .sp-format-opt.is-selected {
+      border-color: var(--sp-emerald);
+      background: var(--sp-emerald-tint);
+      box-shadow: 0 4px 12px rgba(19, 78, 74, 0.08);
+    }
+
+    .sp-format-opt strong {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--sp-emerald-deep);
+      line-height: 1.25;
+    }
+
+    .sp-format-opt span {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--sp-muted);
+      margin-top: 2px;
+    }
+
+    .sp-form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .sp-field {
+      margin-bottom: 14px;
+    }
+
+    .sp-form-row .sp-field {
+      margin-bottom: 0;
+    }
+
+    .sp-field label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--sp-emerald-deep);
+      margin-bottom: 6px;
+    }
+
+    .sp-field input,
+    .sp-field select,
+    .sp-field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--sp-border-strong);
+      background: var(--sp-white);
+      color: var(--sp-ink);
+      font-size: 0.94rem;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .sp-field input:focus,
+    .sp-field select:focus,
+    .sp-field textarea:focus {
+      outline: none;
+      border-color: var(--sp-emerald);
+      box-shadow: 0 0 0 3px rgba(19, 78, 74, 0.12);
+    }
+
+    .sp-field input.is-error,
+    .sp-field select.is-error {
+      border-color: #B42318;
+    }
+
+    .sp-field-err {
+      display: block;
+      font-size: 0.78rem;
+      color: #B42318;
+      font-weight: 600;
+      margin-top: 4px;
+      min-height: 0;
+    }
+
+    .sp-delivery-options {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .sp-deliv-opt {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 12px 14px;
+      border: 1.5px solid var(--sp-border-strong);
+      border-radius: 12px;
+      background: var(--sp-white);
+      cursor: pointer;
+      transition: all 0.2s var(--sp-ease);
+    }
+
+    .sp-deliv-opt.is-selected {
+      border-color: var(--sp-emerald);
+      background: var(--sp-emerald-tint);
+    }
+
+    .sp-deliv-opt-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sp-deliv-opt input {
+      accent-color: var(--sp-emerald);
+      width: 15px;
+      height: 15px;
+      margin: 0;
+    }
+
+    .sp-deliv-opt strong {
+      display: block;
+      font-size: 0.86rem;
+      color: var(--sp-emerald-deep);
+      line-height: 1.2;
+    }
+
+    .sp-deliv-opt span {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--sp-muted);
+    }
+
+    .sp-deliv-fee {
+      font-weight: 800;
+      font-size: 0.84rem;
+      color: var(--sp-emerald);
+      white-space: nowrap;
+    }
+
+    .sp-print-fields.is-hidden {
+      display: none;
+    }
+
+    .sp-form-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .sp-confirm-card {
+      text-align: center;
+      padding: 20px 10px;
+      display: grid;
+      gap: 14px;
+      justify-items: center;
+    }
+
+    .sp-confirm-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: var(--sp-emerald-tint);
+      color: var(--sp-emerald);
+      display: grid;
+      place-items: center;
+    }
+
+    .sp-confirm-summary {
+      width: 100%;
+      text-align: start;
+      background: var(--sp-cream);
+      border: 1px solid var(--sp-border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 0.88rem;
+      color: var(--sp-ink);
+      white-space: pre-line;
+      line-height: 1.7;
+    }
+
+    @media (max-width: 960px) {
+      .sp-checkout-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .sp-form-row,
+      .sp-format-switch,
+      .sp-delivery-options,
+      .sp-form-actions {
+        grid-template-columns: 1fr;
+      }
+      .sp-summary-card,
+      .sp-form-card {
+        padding: 22px 18px;
+      }
+    }
+
     /* =====================================================================
        FAMILY READING MOMENTS (#moments)
        ===================================================================== */

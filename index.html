@@ -1016,6 +1016,407 @@
       font-weight: 600;
     }
 
+
+    /* =====================================================================
+       CHECKOUT FORM (#sp-checkout) — Printables (COD 58 Wilayas) & Digital
+       ===================================================================== */
+    .sp-checkout-section {
+      background: var(--sp-cream-alt);
+      border-top: 1px solid var(--sp-border);
+      border-bottom: 1px solid var(--sp-border);
+    }
+
+    .sp-checkout-grid {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .sp-summary-card,
+    .sp-form-card {
+      background: var(--sp-white);
+      border: 1px solid var(--sp-border);
+      border-radius: var(--sp-radius-lg);
+      padding: 28px 26px;
+      box-shadow: var(--sp-shadow-sm);
+    }
+
+    .sp-summary-card h3,
+    .sp-form-card h3 {
+      font-size: 1.45rem;
+      color: var(--sp-emerald-deep);
+      margin-bottom: 6px;
+    }
+
+    .sp-card-sub {
+      font-size: 0.9rem;
+      color: var(--sp-muted);
+      margin-bottom: 20px;
+    }
+
+    .sp-summary-items {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .sp-sum-item {
+      display: grid;
+      grid-template-columns: 54px 1fr auto;
+      gap: 12px;
+      align-items: center;
+      padding: 10px;
+      border: 1px solid var(--sp-border);
+      border-radius: 14px;
+      background: var(--sp-cream);
+    }
+
+    .sp-sum-item img {
+      width: 54px;
+      height: 68px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .sp-sum-item-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--sp-emerald-deep);
+      line-height: 1.35;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .sp-sum-item-price {
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: var(--sp-emerald);
+      white-space: nowrap;
+    }
+
+    .sp-sum-pick-all {
+      text-align: center;
+      padding: 24px 16px;
+      border: 1.5px dashed var(--sp-border-strong);
+      border-radius: 16px;
+      background: var(--sp-cream);
+      color: var(--sp-muted);
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+      display: grid;
+      gap: 12px;
+      justify-items: center;
+    }
+
+    .sp-sum-quick {
+      margin-bottom: 18px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--sp-border);
+    }
+
+    .sp-sum-quick-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--sp-subtle);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .sp-sum-quick-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .sp-quick-chip {
+      border: 1px solid var(--sp-border-strong);
+      background: var(--sp-cream);
+      color: var(--sp-emerald-deep);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: var(--sp-radius-pill);
+      transition: all 0.2s var(--sp-ease);
+    }
+
+    .sp-quick-chip:hover {
+      background: var(--sp-emerald-tint);
+      border-color: var(--sp-emerald);
+    }
+
+    .sp-sum-lines {
+      display: grid;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--sp-border);
+      font-size: 0.94rem;
+    }
+
+    .sp-sum-line {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--sp-muted);
+    }
+
+    .sp-sum-line strong {
+      color: var(--sp-ink);
+      font-weight: 700;
+    }
+
+    .sp-sum-line.is-total {
+      padding-top: 12px;
+      border-top: 1.5px solid var(--sp-border-strong);
+      color: var(--sp-emerald-deep);
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+
+    .sp-sum-line.is-total strong {
+      font-size: 1.48rem;
+      color: var(--sp-emerald-deep);
+    }
+
+    .sp-cod-badge {
+      margin-top: 16px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      background: var(--sp-emerald-tint);
+      color: var(--sp-emerald-deep);
+      font-size: 0.83rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    /* Form Controls */
+    .sp-format-switch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .sp-format-opt {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 14px;
+      border: 1.5px solid var(--sp-border-strong);
+      border-radius: 14px;
+      background: var(--sp-cream);
+      cursor: pointer;
+      transition: all 0.2s var(--sp-ease);
+    }
+
+    .sp-format-opt input {
+      accent-color: var(--sp-emerald);
+      width: 16px;
+      height: 16px;
+      margin: 0;
+      flex-shrink: 0;
+    }
+
+    .sp-format-opt.is-selected {
+      border-color: var(--sp-emerald);
+      background: var(--sp-emerald-tint);
+      box-shadow: 0 4px 12px rgba(19, 78, 74, 0.08);
+    }
+
+    .sp-format-opt strong {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--sp-emerald-deep);
+      line-height: 1.25;
+    }
+
+    .sp-format-opt span {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--sp-muted);
+      margin-top: 2px;
+    }
+
+    .sp-form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .sp-field {
+      margin-bottom: 14px;
+    }
+
+    .sp-form-row .sp-field {
+      margin-bottom: 0;
+    }
+
+    .sp-field label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--sp-emerald-deep);
+      margin-bottom: 6px;
+    }
+
+    .sp-field input,
+    .sp-field select,
+    .sp-field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--sp-border-strong);
+      background: var(--sp-white);
+      color: var(--sp-ink);
+      font-size: 0.94rem;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .sp-field input:focus,
+    .sp-field select:focus,
+    .sp-field textarea:focus {
+      outline: none;
+      border-color: var(--sp-emerald);
+      box-shadow: 0 0 0 3px rgba(19, 78, 74, 0.12);
+    }
+
+    .sp-field input.is-error,
+    .sp-field select.is-error {
+      border-color: #B42318;
+    }
+
+    .sp-field-err {
+      display: block;
+      font-size: 0.78rem;
+      color: #B42318;
+      font-weight: 600;
+      margin-top: 4px;
+      min-height: 0;
+    }
+
+    .sp-delivery-options {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .sp-deliv-opt {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 12px 14px;
+      border: 1.5px solid var(--sp-border-strong);
+      border-radius: 12px;
+      background: var(--sp-white);
+      cursor: pointer;
+      transition: all 0.2s var(--sp-ease);
+    }
+
+    .sp-deliv-opt.is-selected {
+      border-color: var(--sp-emerald);
+      background: var(--sp-emerald-tint);
+    }
+
+    .sp-deliv-opt-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sp-deliv-opt input {
+      accent-color: var(--sp-emerald);
+      width: 15px;
+      height: 15px;
+      margin: 0;
+    }
+
+    .sp-deliv-opt strong {
+      display: block;
+      font-size: 0.86rem;
+      color: var(--sp-emerald-deep);
+      line-height: 1.2;
+    }
+
+    .sp-deliv-opt span {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--sp-muted);
+    }
+
+    .sp-deliv-fee {
+      font-weight: 800;
+      font-size: 0.84rem;
+      color: var(--sp-emerald);
+      white-space: nowrap;
+    }
+
+    .sp-print-fields.is-hidden {
+      display: none;
+    }
+
+    .sp-form-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .sp-confirm-card {
+      text-align: center;
+      padding: 20px 10px;
+      display: grid;
+      gap: 14px;
+      justify-items: center;
+    }
+
+    .sp-confirm-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: var(--sp-emerald-tint);
+      color: var(--sp-emerald);
+      display: grid;
+      place-items: center;
+    }
+
+    .sp-confirm-summary {
+      width: 100%;
+      text-align: start;
+      background: var(--sp-cream);
+      border: 1px solid var(--sp-border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 0.88rem;
+      color: var(--sp-ink);
+      white-space: pre-line;
+      line-height: 1.7;
+    }
+
+    @media (max-width: 960px) {
+      .sp-checkout-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .sp-form-row,
+      .sp-format-switch,
+      .sp-delivery-options,
+      .sp-form-actions {
+        grid-template-columns: 1fr;
+      }
+      .sp-summary-card,
+      .sp-form-card {
+        padding: 22px 18px;
+      }
+    }
+
     /* =====================================================================
        FAMILY READING MOMENTS (#moments)
        ===================================================================== */
@@ -2094,6 +2495,7 @@
 
         <nav class="sp-nav" aria-label="Primary navigation">
           <a href="#sp-stories" data-i18n="navStories">القصص</a>
+          <a href="#sp-checkout" data-i18n="navOrder">اطلب الآن</a>
           <a href="#sp-moments" data-i18n="navMoments">لحظات القراءة</a>
           <a href="#sp-about" data-i18n="navAbout">عن المشروع</a>
           <a href="#sp-donate" data-i18n="navDonate">الدعم والتبرع</a>
@@ -2129,6 +2531,7 @@
       <div class="sp-mobile-nav" id="sp-mobile-nav">
         <div class="sp-mobile-nav-inner">
           <a href="#sp-stories" data-i18n="navStories">القصص</a>
+          <a href="#sp-checkout" data-i18n="navOrder">اطلب الآن</a>
           <a href="#sp-moments" data-i18n="navMoments">لحظات القراءة</a>
           <a href="#sp-about" data-i18n="navAbout">عن المشروع</a>
           <a href="#sp-donate" data-i18n="navDonate">الدعم والتبرع</a>
@@ -2243,6 +2646,157 @@
         </div>
       </section>
 
+      <!-- Order Form (Printables COD 58 Wilayas & Digital) -->
+      <section class="sp-section sp-checkout-section" id="sp-checkout">
+        <div class="sp-container">
+          <div class="sp-section-head sp-reveal is-visible">
+            <div class="sp-eyebrow" data-i18n="checkoutEyebrow">الطلب المباشر</div>
+            <h2 data-i18n="checkoutTitle">اطلب قصصك عبر الاستمارة أو واتساب</h2>
+            <p data-i18n="checkoutLead">اختر النسخة المطبوعة مع التوصيل والدفع عند الاستلام (58 ولاية) أو النسخة الرقمية — كل طلب يُسجّل مباشرةً لدينا.</p>
+          </div>
+
+          <div class="sp-checkout-grid">
+            <div class="sp-summary-card">
+              <h3 data-i18n="sumTitle">ملخّص الطلب</h3>
+              <p class="sp-card-sub" data-i18n="sumSub">القصص المختارة تتزامن تلقائياً مع حقيبة الطلب.</p>
+
+              <div class="sp-sum-quick">
+                <span class="sp-sum-quick-label" data-i18n="quickAddLabel">إضافة سريعة للقصص (200 دج / قصة):</span>
+                <div class="sp-sum-quick-row" id="sp-quick-chips"></div>
+              </div>
+
+              <div id="sp-summary-items"></div>
+
+              <div class="sp-sum-lines">
+                <div class="sp-sum-line">
+                  <span data-i18n="subtotalLabel">مجموع القصص</span>
+                  <strong id="sp-sum-subtotal">0 دج</strong>
+                </div>
+                <div class="sp-sum-line">
+                  <span data-i18n="deliveryLabel">تكلفة التوصيل</span>
+                  <strong id="sp-sum-delivery">—</strong>
+                </div>
+                <div class="sp-sum-line is-total">
+                  <span data-i18n="cartTotal">المجموع</span>
+                  <strong id="sp-sum-total">0 دج</strong>
+                </div>
+              </div>
+
+              <div class="sp-cod-badge" id="sp-cod-badge">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                <span data-i18n="codBadge">الدفع عند الاستلام (COD) — أو تواصل مباشر عبر واتساب</span>
+              </div>
+            </div>
+
+            <div class="sp-form-card" id="sp-form-card">
+              <div id="sp-form-view">
+                <h3 data-i18n="formTitle">بيانات الطلب</h3>
+                <p class="sp-card-sub" data-i18n="formSub">املأ بياناتك وسنتواصل معك فوراً لتأكيد طلبك.</p>
+
+                <form id="sp-order-form" novalidate>
+                  <div class="sp-field">
+                    <label data-i18n="formatSelectLabel">نوع النسخة *</label>
+                    <div class="sp-format-switch">
+                      <label class="sp-format-opt is-selected" id="sp-fmt-print-lbl" for="sp-fmt-print">
+                        <input type="radio" id="sp-fmt-print" name="spFormat" value="printable" checked />
+                        <span>
+                          <strong data-i18n="fmtPrintTitle">نسخة مطبوعة</strong>
+                          <span data-i18n="fmtPrintSub">توصيل 58 ولاية</span>
+                        </span>
+                      </label>
+                      <label class="sp-format-opt" id="sp-fmt-digital-lbl" for="sp-fmt-digital">
+                        <input type="radio" id="sp-fmt-digital" name="spFormat" value="digital" />
+                        <span>
+                          <strong data-i18n="fmtDigitalTitle">نسخة رقمية (PDF)</strong>
+                          <span data-i18n="fmtDigitalSub">بدون توصيل</span>
+                        </span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="sp-form-row">
+                    <div class="sp-field">
+                      <label for="sp-f-name" data-i18n="fNameLabel">الاسم الكامل *</label>
+                      <input type="text" id="sp-f-name" autocomplete="name" />
+                      <span class="sp-field-err" id="sp-err-name"></span>
+                    </div>
+                    <div class="sp-field">
+                      <label for="sp-f-phone" data-i18n="fPhoneLabel">رقم الهاتف (واتساب) *</label>
+                      <input type="tel" id="sp-f-phone" dir="ltr" placeholder="05 / 06 / 07..." autocomplete="tel" />
+                      <span class="sp-field-err" id="sp-err-phone"></span>
+                    </div>
+                  </div>
+
+                  <div class="sp-print-fields" id="sp-print-fields">
+                    <div class="sp-form-row">
+                      <div class="sp-field">
+                        <label for="sp-f-wilaya" data-i18n="fWilayaLabel">الولاية (01 – 58) *</label>
+                        <select id="sp-f-wilaya"></select>
+                        <span class="sp-field-err" id="sp-err-wilaya"></span>
+                      </div>
+                      <div class="sp-field">
+                        <label for="sp-f-commune" id="sp-f-commune-lbl" data-i18n="fCommuneHomeLabel">البلدية / العنوان *</label>
+                        <input type="text" id="sp-f-commune" />
+                        <span class="sp-field-err" id="sp-err-commune"></span>
+                      </div>
+                    </div>
+
+                    <div class="sp-field" style="margin-top:14px;">
+                      <label data-i18n="fDeliveryLabel">طريقة التوصيل</label>
+                      <div class="sp-delivery-options">
+                        <label class="sp-deliv-opt is-selected" id="sp-deliv-home-lbl" for="sp-deliv-home">
+                          <span class="sp-deliv-opt-left">
+                            <input type="radio" id="sp-deliv-home" name="spDelivery" value="home" checked />
+                            <span>
+                              <strong data-i18n="delivHome">إلى المنزل</strong>
+                              <span data-i18n="delivHomeSub">حتى باب بيتك</span>
+                            </span>
+                          </span>
+                          <span class="sp-deliv-fee" id="sp-fee-home">—</span>
+                        </label>
+                        <label class="sp-deliv-opt" id="sp-deliv-desk-lbl" for="sp-deliv-desk">
+                          <span class="sp-deliv-opt-left">
+                            <input type="radio" id="sp-deliv-desk" name="spDelivery" value="desk" />
+                            <span>
+                              <strong data-i18n="delivDesk">مكتب التوصيل</strong>
+                              <span data-i18n="delivDeskSub">Stop Desk</span>
+                            </span>
+                          </span>
+                          <span class="sp-deliv-fee" id="sp-fee-desk">—</span>
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="sp-field" style="margin-top:14px;">
+                    <label for="sp-f-notes" data-i18n="fNotesLabel">لغة القصة أو ملاحظات (اختياري)</label>
+                    <input type="text" id="sp-f-notes" />
+                  </div>
+
+                  <div class="sp-form-actions">
+                    <button type="submit" class="sp-btn sp-btn-primary" id="sp-form-submit" data-i18n="formSubmitBtn">تأكيد الطلب</button>
+                    <button type="button" class="sp-btn sp-btn-outline" id="sp-form-wa-btn" data-i18n="orderWaBtn">اطلب عبر واتساب</button>
+                  </div>
+                </form>
+              </div>
+
+              <div class="sp-confirm-card" id="sp-confirm-view" hidden>
+                <span class="sp-confirm-icon" aria-hidden="true">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg>
+                </span>
+                <h3 data-i18n="confirmTitle">تم استلام طلبك بنجاح!</h3>
+                <p class="sp-card-sub" style="margin-bottom:0;" data-i18n="confirmLead">تم تسجيل طلبك مباشرةً. يمكنك أيضاً إرساله عبر واتساب للتأكيد الأسرع.</p>
+                <div class="sp-confirm-summary" id="sp-confirm-summary"></div>
+                <div style="display:flex; flex-wrap:wrap; gap:10px; justify-content:center;">
+                  <a href="#" id="sp-confirm-wa" class="sp-btn sp-btn-primary" target="_blank" rel="noopener noreferrer" data-i18n="confirmWaBtn">إرسال عبر واتساب</a>
+                  <button type="button" id="sp-confirm-new" class="sp-btn sp-btn-outline" data-i18n="confirmNewBtn">طلب جديد</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- Family Reading Moments -->
       <section class="sp-section sp-moments-section" id="sp-moments">
         <div class="sp-container">
@@ -2341,8 +2895,8 @@
 
             <div class="sp-donate-actions">
               <a href="#" id="sp-donate-wa" class="sp-btn sp-btn-gold" target="_blank" rel="noopener noreferrer" data-i18n="donateWaBtn">التبرع عبر واتساب</a>
-              <a href="#" id="sp-donate-email" class="sp-btn sp-btn-light" data-i18n="donateEmailBtn">التبرع عبر البريد الإلكتروني</a>
-              <a href="https://www.instagram.com/seerah_path/" class="sp-btn sp-btn-ghost-light" target="_blank" rel="noopener noreferrer" data-i18n="donateIgBtn">تواصل عبر إنستغرام</a>
+              <a href="https://www.instagram.com/seerah_path/" class="sp-btn sp-btn-light" target="_blank" rel="noopener noreferrer" data-i18n="donateIgBtn">تواصل عبر إنستغرام</a>
+              <a href="https://www.facebook.com/p/Seerah-Path-61572425247358/" class="sp-btn sp-btn-ghost-light" target="_blank" rel="noopener noreferrer" data-i18n="donateFbBtn">تواصل عبر فيسبوك</a>
             </div>
 
             <p class="sp-donate-note" data-i18n="donateNote">
@@ -2453,9 +3007,9 @@
           <span data-i18n="cartTotal">المجموع</span>
           <strong><span id="sp-cart-total">0</span> <span data-currency>دج</span></strong>
         </div>
-        <a href="#" id="sp-checkout-wa" class="sp-btn sp-btn-primary" target="_blank" rel="noopener noreferrer" data-i18n="orderWaBtn">إتمام الطلب عبر واتساب</a>
+        <a href="#sp-checkout" id="sp-go-form" class="sp-btn sp-btn-primary" data-i18n="goFormBtn">إتمام الطلب عبر الاستمارة</a>
         <div class="sp-drawer-subactions">
-          <a href="#" id="sp-checkout-email" class="sp-btn sp-btn-outline sp-btn-sm" data-i18n="orderEmailBtn">عبر البريد</a>
+          <a href="#" id="sp-checkout-wa" class="sp-btn sp-btn-outline sp-btn-sm" target="_blank" rel="noopener noreferrer" data-i18n="orderWaBtn">واتساب</a>
           <button type="button" id="sp-copy-order" class="sp-btn sp-btn-outline sp-btn-sm" data-i18n="copyOrderBtn">نسخ الطلب</button>
         </div>
       </div>
@@ -2533,6 +3087,67 @@
         momentBoysTablet: 'https://raw.githubusercontent.com/senademart/seerah-path/main/assets/moment-boys-tablet.jpg'
       }
     };
+
+    const SP_WILAYAS = [
+      { code: "01", ar: "أدرار", fr: "Adrar", home: 1100, desk: 750 },
+      { code: "02", ar: "الشلف", fr: "Chlef", home: 650, desk: 450 },
+      { code: "03", ar: "الأغواط", fr: "Laghouat", home: 850, desk: 550 },
+      { code: "04", ar: "أم البواقي", fr: "Oum El Bouaghi", home: 700, desk: 450 },
+      { code: "05", ar: "باتنة", fr: "Batna", home: 650, desk: 450 },
+      { code: "06", ar: "بجاية", fr: "Béjaïa", home: 650, desk: 450 },
+      { code: "07", ar: "بسكرة", fr: "Biskra", home: 750, desk: 500 },
+      { code: "08", ar: "بشار", fr: "Béchar", home: 1000, desk: 650 },
+      { code: "09", ar: "البليدة", fr: "Blida", home: 500, desk: 350 },
+      { code: "10", ar: "البويرة", fr: "Bouira", home: 600, desk: 400 },
+      { code: "11", ar: "تمنراست", fr: "Tamanrasset", home: 1400, desk: 950 },
+      { code: "12", ar: "تبسة", fr: "Tébessa", home: 750, desk: 500 },
+      { code: "13", ar: "تلمسان", fr: "Tlemcen", home: 700, desk: 450 },
+      { code: "14", ar: "تيارت", fr: "Tiaret", home: 700, desk: 450 },
+      { code: "15", ar: "تيزي وزو", fr: "Tizi Ouzou", home: 600, desk: 400 },
+      { code: "16", ar: "الجزائر العاصمة", fr: "Alger", home: 400, desk: 250 },
+      { code: "17", ar: "الجلفة", fr: "Djelfa", home: 800, desk: 500 },
+      { code: "18", ar: "جيجل", fr: "Jijel", home: 650, desk: 450 },
+      { code: "19", ar: "سطيف", fr: "Sétif", home: 650, desk: 450 },
+      { code: "20", ar: "سعيدة", fr: "Saïda", home: 750, desk: 500 },
+      { code: "21", ar: "سكيكدة", fr: "Skikda", home: 700, desk: 450 },
+      { code: "22", ar: "سيدي بلعباس", fr: "Sidi Bel Abbès", home: 700, desk: 450 },
+      { code: "23", ar: "عنابة", fr: "Annaba", home: 650, desk: 450 },
+      { code: "24", ar: "قالمة", fr: "Guelma", home: 700, desk: 450 },
+      { code: "25", ar: "قسنطينة", fr: "Constantine", home: 650, desk: 450 },
+      { code: "26", ar: "المدية", fr: "Médéa", home: 600, desk: 400 },
+      { code: "27", ar: "مستغانم", fr: "Mostaganem", home: 650, desk: 450 },
+      { code: "28", ar: "المسيلة", fr: "M'Sila", home: 700, desk: 450 },
+      { code: "29", ar: "معسكر", fr: "Mascara", home: 700, desk: 450 },
+      { code: "30", ar: "ورقلة", fr: "Ouargla", home: 900, desk: 600 },
+      { code: "31", ar: "وهران", fr: "Oran", home: 650, desk: 400 },
+      { code: "32", ar: "البيض", fr: "El Bayadh", home: 900, desk: 600 },
+      { code: "33", ar: "إليزي", fr: "Illizi", home: 1500, desk: 1000 },
+      { code: "34", ar: "برج بوعريريج", fr: "Bordj Bou Arréridj", home: 650, desk: 450 },
+      { code: "35", ar: "بومرداس", fr: "Boumerdès", home: 500, desk: 350 },
+      { code: "36", ar: "الطارف", fr: "El Tarf", home: 750, desk: 500 },
+      { code: "37", ar: "تندوف", fr: "Tindouf", home: 1500, desk: 1000 },
+      { code: "38", ar: "تيسمسيلت", fr: "Tissemsilt", home: 700, desk: 450 },
+      { code: "39", ar: "الوادي", fr: "El Oued", home: 850, desk: 550 },
+      { code: "40", ar: "خنشلة", fr: "Khenchela", home: 750, desk: 500 },
+      { code: "41", ar: "سوق أهراس", fr: "Souk Ahras", home: 750, desk: 500 },
+      { code: "42", ar: "تيبازة", fr: "Tipaza", home: 500, desk: 350 },
+      { code: "43", ar: "ميلة", fr: "Mila", home: 700, desk: 450 },
+      { code: "44", ar: "عين الدفلى", fr: "Aïn Defla", home: 650, desk: 400 },
+      { code: "45", ar: "النعامة", fr: "Naâma", home: 900, desk: 600 },
+      { code: "46", ar: "عين تموشنت", fr: "Aïn Témouchent", home: 700, desk: 450 },
+      { code: "47", ar: "غرداية", fr: "Ghardaïa", home: 900, desk: 600 },
+      { code: "48", ar: "غليزان", fr: "Relizane", home: 700, desk: 450 },
+      { code: "49", ar: "تيميمون", fr: "Timimoun", home: 1200, desk: 800 },
+      { code: "50", ar: "برج باجي مختار", fr: "Bordj Badji Mokhtar", home: 1500, desk: 1000 },
+      { code: "51", ar: "أولاد جلال", fr: "Ouled Djellal", home: 850, desk: 550 },
+      { code: "52", ar: "بني عباس", fr: "Béni Abbès", home: 1100, desk: 750 },
+      { code: "53", ar: "عين صالح", fr: "In Salah", home: 1300, desk: 900 },
+      { code: "54", ar: "عين قزام", fr: "In Guezzam", home: 1500, desk: 1000 },
+      { code: "55", ar: "تقرت", fr: "Touggourt", home: 850, desk: 550 },
+      { code: "56", ar: "جانت", fr: "Djanet", home: 1500, desk: 1000 },
+      { code: "57", ar: "المغير", fr: "El M'Ghair", home: 850, desk: 550 },
+      { code: "58", ar: "المنيعة", fr: "El Meniaa", home: 1050, desk: 700 }
+    ];
 
     const SP_STORIES = [
       {
@@ -2666,6 +3281,51 @@
         metaDesc: 'Seerah Path — قصص السيرة النبوية بأسلوب تربوي دافئ وراقٍ للأطفال والناشئة من عمر 2 إلى 20 سنة. 200 دج للقصة الواحدة.',
         announcement: 'قصص السيرة النبوية للأطفال والناشئة (من 2 إلى 20 سنة) — <span>200 دج</span> فقط للقصة الواحدة',
         brandSub: 'خطى في درب السيرة',
+        navOrder: 'اطلب الآن',
+        checkoutEyebrow: 'الطلب المباشر',
+        checkoutTitle: 'اطلب قصصك عبر الاستمارة أو واتساب',
+        checkoutLead: 'اختر النسخة المطبوعة مع التوصيل والدفع عند الاستلام (58 ولاية) أو النسخة الرقمية — كل طلب يُسجّل مباشرةً لدينا.',
+        sumTitle: 'ملخّص الطلب',
+        sumSub: 'القصص المختارة تتزامن تلقائياً مع حقيبة الطلب.',
+        quickAddLabel: 'إضافة سريعة للقصص (200 دج / قصة):',
+        pickAllPrompt: 'لم تختر أي قصة بعد. اختر من الأعلى أو أضف المجموعة الكاملة.',
+        subtotalLabel: 'مجموع القصص',
+        deliveryLabel: 'تكلفة التوصيل',
+        selectWilayaPrompt: 'اختر الولاية',
+        freeDigital: '0 دج (رقمي)',
+        codBadge: 'الدفع عند الاستلام (COD) — أو تواصل مباشر عبر واتساب',
+        formTitle: 'بيانات الطلب',
+        formSub: 'املأ بياناتك وسنتواصل معك فوراً لتأكيد طلبك.',
+        formatSelectLabel: 'نوع النسخة *',
+        fmtPrintTitle: 'نسخة مطبوعة',
+        fmtPrintSub: 'توصيل 58 ولاية',
+        fmtDigitalTitle: 'نسخة رقمية (PDF)',
+        fmtDigitalSub: 'بدون توصيل',
+        fNameLabel: 'الاسم الكامل *',
+        fPhoneLabel: 'رقم الهاتف (واتساب) *',
+        fWilayaLabel: 'الولاية (01 – 58) *',
+        fCommuneHomeLabel: 'البلدية / العنوان *',
+        fCommuneDeskLabel: 'البلدية / المكتب (اختياري)',
+        fDeliveryLabel: 'طريقة التوصيل',
+        delivHome: 'إلى المنزل',
+        delivHomeSub: 'حتى باب بيتك',
+        delivDesk: 'مكتب التوصيل',
+        delivDeskSub: 'Stop Desk',
+        fNotesLabel: 'لغة القصة أو ملاحظات (اختياري)',
+        formSubmitBtn: 'تأكيد الطلب',
+        goFormBtn: 'إتمام الطلب عبر الاستمارة',
+        donateFbBtn: 'تواصل عبر فيسبوك',
+        confirmTitle: 'تم استلام طلبك بنجاح!',
+        confirmLead: 'تم تسجيل طلبك مباشرةً. يمكنك أيضاً إرساله عبر واتساب للتأكيد الأسرع.',
+        confirmWaBtn: 'إرسال عبر واتساب',
+        confirmNewBtn: 'طلب جديد',
+        errName: 'يرجى إدخال الاسم الكامل',
+        errPhone: 'يرجى إدخال رقم هاتف جزائري صحيح (05 / 06 / 07)',
+        errWilaya: 'يرجى اختيار الولاية',
+        errCommune: 'يرجى إدخال البلدية أو العنوان',
+        errEmptyStories: 'يرجى اختيار قصة واحدة على الأقل',
+        chooseWilayaOpt: '— اختر ولايتك —',
+        toastOrderSent: 'تم تسجيل طلبك بنجاح!',
         navStories: 'القصص',
         navMoments: 'لحظات القراءة',
         navAbout: 'عن المشروع',
@@ -2691,7 +3351,7 @@
         prom3Desc: '200 دج فقط للقصة الواحدة لتكون السيرة النبوية في متناول كل أسرة.',
         storiesEyebrow: 'مكتبة القصص',
         storiesTitle: 'مجموعة قصص السيرة النبوية',
-        storiesLead: 'اختر القصة التي تود قراءتها مع أطفالك، وأضفها إلى حقيبة الطلب لإتمامها مباشرة عبر واتساب أو البريد الإلكتروني.',
+        storiesLead: 'اختر القصة التي تود قراءتها مع أطفالك، وأتمم طلبك مباشرةً عبر الاستمارة أو واتساب.',
         ageTag: '2–20 سنة',
         formatLabel: 'رقمي / قابل للطباعة',
         addToBag: 'أضف للحقيبة',
@@ -2726,7 +3386,7 @@
         donateWaBtn: 'التبرع عبر واتساب',
         donateEmailBtn: 'التبرع عبر البريد الإلكتروني',
         donateIgBtn: 'تواصل عبر إنستغرام',
-        donateNote: 'يتم التنسيق لجميع التبرعات والمساهمات مباشرةً عبر قنوات التواصل الرسمية (seerahpath@gmail.com أو واتساب).',
+        donateNote: 'يتم التنسيق لجميع التبرعات والمساهمات مباشرةً عبر واتساب، إنستغرام أو فيسبوك.',
         faqEyebrow: 'الأسئلة الشائعة',
         faqTitle: 'إجابات واضحة للأهل والقراء',
         contactEyebrow: 'تواصل معنا',
@@ -2763,7 +3423,7 @@
           },
           {
             q: 'كم سعر القصة الواحدة وكيف أطلبها؟',
-            a: 'سعر كل قصة هو 200 دج فقط (أو 600 دج للمجموعة الكاملة المكوّنة من 3 قصص). يمكنك إضافتها إلى الحقيبة وإرسال طلبك مباشرةً عبر واتساب أو البريد الإلكتروني seerahpath@gmail.com.'
+            a: 'سعر كل قصة هو 200 دج فقط (600 دج للقصص الثلاث). اطلب النسخة المطبوعة (مع التوصيل إلى 58 ولاية والدفع عند الاستلام) أو الرقمية مباشرةً عبر الاستمارة أو واتساب.'
           },
           {
             q: 'هل يمكن قراءة القصص على الهاتف والتابلت أم طباعتها؟',
@@ -2780,6 +3440,51 @@
         metaDesc: 'Seerah Path — Histoires de la Sîra du Prophète Muhammad (PBSL) pour enfants et jeunes de 2 à 20 ans. 200 DA par histoire.',
         announcement: 'Histoires de la Sîra pour enfants et jeunes (2 à 20 ans) — <span>200 DA</span> seulement par histoire',
         brandSub: 'Sur le chemin de la Sîra',
+        navOrder: 'Commander',
+        checkoutEyebrow: 'Commande directe',
+        checkoutTitle: 'Commandez par formulaire ou WhatsApp',
+        checkoutLead: 'Choisissez la version imprimée avec paiement à la livraison (58 wilayas) ou la version numérique PDF — chaque commande est enregistrée directement.',
+        sumTitle: 'Récapitulatif',
+        sumSub: 'Vos histoires sélectionnées sont synchronisées avec le panier.',
+        quickAddLabel: 'Ajout rapide (200 DA / histoire) :',
+        pickAllPrompt: 'Aucune histoire sélectionnée. Choisissez ci-dessus ou ajoutez les 3.',
+        subtotalLabel: 'Sous-total',
+        deliveryLabel: 'Livraison',
+        selectWilayaPrompt: 'Choisir la wilaya',
+        freeDigital: '0 DA (PDF)',
+        codBadge: 'Paiement à la livraison (COD) ou commande via WhatsApp',
+        formTitle: 'Vos coordonnées',
+        formSub: 'Remplissez le formulaire et nous confirmons votre commande rapidement.',
+        formatSelectLabel: 'Format *',
+        fmtPrintTitle: 'Version imprimée',
+        fmtPrintSub: 'Livraison 58 wilayas',
+        fmtDigitalTitle: 'Version PDF',
+        fmtDigitalSub: 'Sans livraison',
+        fNameLabel: 'Nom complet *',
+        fPhoneLabel: 'Téléphone (WhatsApp) *',
+        fWilayaLabel: 'Wilaya (01 – 58) *',
+        fCommuneHomeLabel: 'Commune / Adresse *',
+        fCommuneDeskLabel: 'Commune / Bureau (optionnel)',
+        fDeliveryLabel: 'Mode de livraison',
+        delivHome: 'À domicile',
+        delivHomeSub: 'Jusqu’à votre porte',
+        delivDesk: 'Stop Desk',
+        delivDeskSub: 'Point relais',
+        fNotesLabel: 'Langue souhaitée / note (optionnel)',
+        formSubmitBtn: 'Confirmer la commande',
+        goFormBtn: 'Passer par le formulaire',
+        donateFbBtn: 'Écrire sur Facebook',
+        confirmTitle: 'Votre commande est enregistrée !',
+        confirmLead: 'Nous avons bien reçu votre commande. Vous pouvez aussi la confirmer sur WhatsApp.',
+        confirmWaBtn: 'Envoyer sur WhatsApp',
+        confirmNewBtn: 'Nouvelle commande',
+        errName: 'Veuillez entrer votre nom complet',
+        errPhone: 'Numéro algérien invalide (05 / 06 / 07)',
+        errWilaya: 'Veuillez choisir une wilaya',
+        errCommune: 'Veuillez indiquer la commune / adresse',
+        errEmptyStories: 'Sélectionnez au moins une histoire',
+        chooseWilayaOpt: '— Choisir la wilaya —',
+        toastOrderSent: 'Commande enregistrée avec succès !',
         navStories: 'Histoires',
         navMoments: 'Moments de lecture',
         navAbout: 'À propos',
@@ -2805,7 +3510,7 @@
         prom3Desc: '200 DA seulement par histoire pour entrer dans chaque foyer.',
         storiesEyebrow: 'Bibliothèque',
         storiesTitle: 'Notre collection de la Sîra',
-        storiesLead: 'Choisissez les histoires à partager avec vos enfants et finalisez votre commande directement par WhatsApp ou e-mail.',
+        storiesLead: 'Choisissez les histoires à partager avec vos enfants et commandez directement par formulaire ou WhatsApp.',
         ageTag: '2–20 ans',
         formatLabel: 'Numérique / Imprimable',
         addToBag: 'Ajouter au panier',
@@ -2840,7 +3545,7 @@
         donateWaBtn: 'Soutenir via WhatsApp',
         donateEmailBtn: 'Soutenir par e-mail',
         donateIgBtn: 'Écrire sur Instagram',
-        donateNote: 'Tous les dons sont organisés directement via nos contacts officiels (seerahpath@gmail.com ou WhatsApp).',
+        donateNote: 'Tous les dons sont coordonnés directement via WhatsApp, Instagram ou Facebook.',
         faqEyebrow: 'Questions fréquentes',
         faqTitle: 'Tout savoir avant de commander',
         contactEyebrow: 'Contact',
@@ -2877,7 +3582,7 @@
           },
           {
             q: 'Quel est le prix et comment commander ?',
-            a: 'Chaque histoire coûte 200 DA (600 DA pour les 3 histoires). Ajoutez-les au panier puis envoyez votre commande en un clic via WhatsApp ou par e-mail (seerahpath@gmail.com).'
+            a: 'Chaque histoire coûte 200 DA (600 DA les 3). Commandez votre exemplaire imprimé (livraison 58 wilayas, paiement à la livraison) ou numérique via le formulaire ou WhatsApp.'
           },
           {
             q: 'Peut-on lire sur téléphone, tablette ou imprimer ?',
@@ -2894,6 +3599,51 @@
         metaDesc: 'Seerah Path — Warm, classy stories about Prophet Muhammad (PBUH) for children and youth aged 2 to 20. 200 DA per story.',
         announcement: 'Seerah stories for kids & youth (ages 2 to 20) • Only <span>200 DA</span> per story',
         brandSub: 'Walking the Seerah',
+        navOrder: 'Order Now',
+        checkoutEyebrow: 'Direct Order',
+        checkoutTitle: 'Order via Form or WhatsApp',
+        checkoutLead: 'Choose printable copies with Cash on Delivery (58 wilayas) or digital PDF — every order logs directly to our sheet.',
+        sumTitle: 'Order Summary',
+        sumSub: 'Selected stories stay synced with your bag.',
+        quickAddLabel: 'Quick add (200 DA / story):',
+        pickAllPrompt: 'No story selected yet. Pick above or add all 3 stories.',
+        subtotalLabel: 'Subtotal',
+        deliveryLabel: 'Delivery',
+        selectWilayaPrompt: 'Select wilaya',
+        freeDigital: '0 DA (PDF)',
+        codBadge: 'Cash on Delivery (COD) — or order directly on WhatsApp',
+        formTitle: 'Order Details',
+        formSub: 'Fill in your details and we will confirm your order promptly.',
+        formatSelectLabel: 'Format *',
+        fmtPrintTitle: 'Printable copy',
+        fmtPrintSub: '58 wilayas COD',
+        fmtDigitalTitle: 'Digital PDF',
+        fmtDigitalSub: 'No shipping fee',
+        fNameLabel: 'Full Name *',
+        fPhoneLabel: 'Phone (WhatsApp) *',
+        fWilayaLabel: 'Wilaya (01 – 58) *',
+        fCommuneHomeLabel: 'Commune / Address *',
+        fCommuneDeskLabel: 'Commune / Desk (optional)',
+        fDeliveryLabel: 'Delivery option',
+        delivHome: 'Home delivery',
+        delivHomeSub: 'To your doorstep',
+        delivDesk: 'Stop Desk',
+        delivDeskSub: 'Pickup point',
+        fNotesLabel: 'Preferred language / notes (optional)',
+        formSubmitBtn: 'Confirm Order',
+        goFormBtn: 'Complete Order Form',
+        donateFbBtn: 'Message on Facebook',
+        confirmTitle: 'Your order is confirmed!',
+        confirmLead: 'Your order has been logged directly. You can also send it on WhatsApp for faster confirmation.',
+        confirmWaBtn: 'Send on WhatsApp',
+        confirmNewBtn: 'Place another order',
+        errName: 'Please enter your full name',
+        errPhone: 'Please enter a valid Algerian phone (05 / 06 / 07)',
+        errWilaya: 'Please select a wilaya',
+        errCommune: 'Please enter your commune / address',
+        errEmptyStories: 'Please select at least one story',
+        chooseWilayaOpt: '— Select wilaya —',
+        toastOrderSent: 'Order saved successfully!',
         navStories: 'Stories',
         navMoments: 'Reading Moments',
         navAbout: 'About',
@@ -2919,7 +3669,7 @@
         prom3Desc: 'Just 200 DA per story so every family can share the Seerah.',
         storiesEyebrow: 'Story Library',
         storiesTitle: 'The Seerah Story Collection',
-        storiesLead: 'Choose the stories you would like to share with your children and complete your order directly via WhatsApp or email.',
+        storiesLead: 'Choose the stories you would like to share with your children and order directly via the form or WhatsApp.',
         ageTag: 'Ages 2–20',
         formatLabel: 'Digital / Printable',
         addToBag: 'Add to Bag',
@@ -2954,7 +3704,7 @@
         donateWaBtn: 'Donate via WhatsApp',
         donateEmailBtn: 'Donate via Email',
         donateIgBtn: 'Message on Instagram',
-        donateNote: 'All donations are arranged directly through our official contacts (seerahpath@gmail.com or WhatsApp).',
+        donateNote: 'All donations are arranged directly via WhatsApp, Instagram, or Facebook.',
         faqEyebrow: 'FAQ',
         faqTitle: 'Helpful answers for parents & readers',
         contactEyebrow: 'Contact',
@@ -2991,7 +3741,7 @@
           },
           {
             q: 'How much is each story and how do I order?',
-            a: 'Each story is 200 DA (600 DA for all 3 stories). Simply add your picks to the bag and send your order directly via WhatsApp or email (seerahpath@gmail.com).'
+            a: 'Each story is 200 DA (600 DA for all 3). Order printable copies (58 wilayas COD) or digital PDF directly via the form or WhatsApp.'
           },
           {
             q: 'Can we read on a phone, tablet, or printed copy?',
@@ -3025,7 +3775,9 @@
       story1Cover: 'ar',
       activeModalStory: null,
       openFaq: 0,
-      activeOrderRef: ''
+      activeOrderRef: '',
+      orderFormat: 'printable',
+      deliveryType: 'home'
     };
 
     const $ = (sel) => document.querySelector(sel);
@@ -3314,22 +4066,198 @@
       });
     }
 
+    function getSelectedWilaya() {
+      const sel = $('#sp-f-wilaya');
+      const code = sel ? sel.value : '';
+      return SP_WILAYAS.find((w) => w.code === code) || null;
+    }
+
+    function getDeliveryFee() {
+      if (state.orderFormat === 'digital') return 0;
+      const w = getSelectedWilaya();
+      if (!w) return null;
+      return state.deliveryType === 'desk' ? w.desk : w.home;
+    }
+
+    function populateWilayas() {
+      const sel = $('#sp-f-wilaya');
+      if (!sel) return;
+      const prev = sel.value;
+      const opts = [`<option value="">${t('chooseWilayaOpt')}</option>`].concat(
+        SP_WILAYAS.map((w) => {
+          const label = state.lang === 'ar' ? `${w.code} — ${w.ar}` : `${w.code} — ${w.fr}`;
+          return `<option value="${w.code}">${label}</option>`;
+        })
+      );
+      sel.innerHTML = opts.join('');
+      if (prev) sel.value = prev;
+    }
+
+    function renderCheckoutSummary() {
+      const cur = t('currency');
+      const quickEl = $('#sp-quick-chips');
+      if (quickEl) {
+        quickEl.innerHTML = SP_STORIES.map((s) => {
+          const shortTitle = state.lang === 'ar' ? s.num.ar : s.num[state.lang];
+          return `<button type="button" class="sp-quick-chip" data-quick-add="${s.id}">+ ${shortTitle}</button>`;
+        }).join('') + `<button type="button" class="sp-quick-chip" id="sp-quick-all">+ ${t('bundleCta')}</button>`;
+        quickEl.querySelectorAll('[data-quick-add]').forEach((b) => {
+          b.addEventListener('click', () => addToCart(b.getAttribute('data-quick-add')));
+        });
+        const allBtn = $('#sp-quick-all');
+        if (allBtn) allBtn.addEventListener('click', () => {
+          SP_STORIES.forEach((s) => {
+            if (!state.cart.find((i) => i.id === s.id)) state.cart.push({ id: s.id, qty: 1 });
+          });
+          saveCart();
+          renderCart();
+          bumpBadge();
+          showToast(t('toastBundleAdded'));
+        });
+      }
+
+      const itemsEl = $('#sp-summary-items');
+      if (itemsEl) {
+        if (!state.cart.length) {
+          itemsEl.innerHTML = `<div class="sp-sum-pick-all"><span>${t('pickAllPrompt')}</span><button type="button" class="sp-btn sp-btn-gold sp-btn-sm" id="sp-sum-add-all">${t('bundleCta')} — 600 ${cur}</button></div>`;
+          const b = $('#sp-sum-add-all');
+          if (b) b.addEventListener('click', () => {
+            SP_STORIES.forEach((s) => state.cart.push({ id: s.id, qty: 1 }));
+            saveCart();
+            renderCart();
+            bumpBadge();
+          });
+        } else {
+          itemsEl.innerHTML = `<div class="sp-summary-items">` + state.cart.map((item) => {
+            const s = SP_STORIES.find((x) => x.id === item.id);
+            if (!s) return '';
+            const imgKey = s.hasLangCoverToggle && state.story1Cover === 'en' ? s.coverByLang.en : s.coverByLang.ar;
+            return `
+              <div class="sp-sum-item">
+                <img src="${imgSrc(imgKey)}" alt="${s.title[state.lang].replace(/<[^>]+>/g,'')}" />
+                <div>
+                  <span class="sp-sum-item-title">${s.title[state.lang]}</span>
+                  <div class="sp-qty">
+                    <button type="button" data-sum-dec="${s.id}" aria-label="Decrease">−</button>
+                    <span>${item.qty}</span>
+                    <button type="button" data-sum-inc="${s.id}" aria-label="Increase">+</button>
+                  </div>
+                </div>
+                <span class="sp-sum-item-price">${s.price * item.qty} ${cur}</span>
+              </div>
+            `;
+          }).join('') + `</div>`;
+
+          itemsEl.querySelectorAll('[data-sum-inc]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              const item = state.cart.find((i) => i.id === btn.getAttribute('data-sum-inc'));
+              if (item) { item.qty += 1; saveCart(); renderCart(); }
+            });
+          });
+          itemsEl.querySelectorAll('[data-sum-dec]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              const id = btn.getAttribute('data-sum-dec');
+              const item = state.cart.find((i) => i.id === id);
+              if (!item) return;
+              if (item.qty > 1) item.qty -= 1;
+              else state.cart = state.cart.filter((i) => i.id !== id);
+              saveCart();
+              renderCart();
+            });
+          });
+        }
+      }
+
+      const sub = getCartTotal();
+      const fee = getDeliveryFee();
+      const w = getSelectedWilaya();
+      const isPrint = state.orderFormat === 'printable';
+
+      const subEl = $('#sp-sum-subtotal');
+      const delEl = $('#sp-sum-delivery');
+      const totEl = $('#sp-sum-total');
+      const fh = $('#sp-fee-home');
+      const fd = $('#sp-fee-desk');
+
+      if (subEl) subEl.textContent = `${sub} ${cur}`;
+      if (fh) fh.textContent = w ? `${w.home} ${cur}` : '—';
+      if (fd) fd.textContent = w ? `${w.desk} ${cur}` : '—';
+      if (delEl) {
+        if (!isPrint) delEl.textContent = t('freeDigital');
+        else if (fee !== null) delEl.textContent = `${fee} ${cur}`;
+        else delEl.textContent = t('selectWilayaPrompt');
+      }
+      if (totEl) {
+        const finalTot = sub + (fee || 0);
+        totEl.textContent = `${finalTot} ${cur}`;
+      }
+
+      const printFields = $('#sp-print-fields');
+      if (printFields) printFields.classList.toggle('is-hidden', !isPrint);
+      const fmtPrintLbl = $('#sp-fmt-print-lbl');
+      const fmtDigLbl = $('#sp-fmt-digital-lbl');
+      if (fmtPrintLbl) fmtPrintLbl.classList.toggle('is-selected', isPrint);
+      if (fmtDigLbl) fmtDigLbl.classList.toggle('is-selected', !isPrint);
+      const dhLbl = $('#sp-deliv-home-lbl');
+      const ddLbl = $('#sp-deliv-desk-lbl');
+      if (dhLbl) dhLbl.classList.toggle('is-selected', state.deliveryType === 'home');
+      if (ddLbl) ddLbl.classList.toggle('is-selected', state.deliveryType === 'desk');
+      const commLbl = $('#sp-f-commune-lbl');
+      if (commLbl) commLbl.textContent = state.deliveryType === 'desk' ? t('fCommuneDeskLabel') : t('fCommuneHomeLabel');
+    }
+
+    function clearFormErrors() {
+      ['name', 'phone', 'wilaya', 'commune'].forEach((k) => {
+        const err = $(`#sp-err-${k}`);
+        const inp = $(`#sp-f-${k}`);
+        if (err) err.textContent = '';
+        if (inp) inp.classList.remove('is-error');
+      });
+    }
+
+    function buildFormOrderText(ref, nameVal, phoneVal, w, commVal, notesVal, fee) {
+      const cur = t('currency');
+      const sub = getCartTotal();
+      const total = sub + (fee || 0);
+      const lines = state.cart.map((item) => {
+        const s = SP_STORIES.find((x) => x.id === item.id);
+        return s ? `• ${s.title[state.lang]} × ${item.qty} = ${s.price * item.qty} ${cur}` : '';
+      }).filter(Boolean);
+      const fmtLabel = state.orderFormat === 'digital' ? t('fmtDigitalTitle') : t('fmtPrintTitle');
+      const header = {
+        ar: 'السلام عليكم، أود تأكيد طلب قصص Seerah Path:',
+        fr: 'Bonjour, je souhaite confirmer ma commande Seerah Path :',
+        en: 'Hello, I would like to confirm my Seerah Path order:'
+      }[state.lang];
+      const parts = [
+        header,
+        `Ref: ${ref}`,
+        `${t('formatSelectLabel').replace(' *', '')}: ${fmtLabel}`,
+        ...lines
+      ];
+      if (nameVal) parts.push(`${t('fNameLabel').replace(' *', '')}: ${nameVal}`);
+      if (phoneVal) parts.push(`${t('fPhoneLabel').replace(' *', '')}: ${phoneVal}`);
+      if (state.orderFormat === 'printable' && w) {
+        const wName = state.lang === 'ar' ? w.ar : w.fr;
+        const dLabel = state.deliveryType === 'desk' ? t('delivDesk') : t('delivHome');
+        parts.push(`${t('fWilayaLabel').replace(' *', '')}: ${w.code} — ${wName} (${dLabel})`);
+        if (commVal) parts.push(`${t('fCommuneHomeLabel').replace(' *', '')}: ${commVal}`);
+        parts.push(`${t('deliveryLabel')}: ${fee} ${cur}`);
+      }
+      if (notesVal) parts.push(`${t('fNotesLabel').replace(/\s*\(.*\)/, '')}: ${notesVal}`);
+      parts.push(`${t('cartTotal')}: ${total} ${cur}`);
+      return parts.join('\n');
+    }
+
     function syncCheckoutLinks() {
       const waBtn = $('#sp-checkout-wa');
-      const emBtn = $('#sp-checkout-email');
-      const msg = buildOrderSummary();
-      const hasItems = state.cart.length > 0;
-      waBtn.href = hasItems
-        ? `https://wa.me/${window.SEERAH_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`
-        : '#';
-      const subj = {
-        ar: 'طلب قصص Seerah Path',
-        fr: 'Commande Seerah Path',
-        en: 'Seerah Path Story Order'
-      }[state.lang];
-      emBtn.href = hasItems
-        ? `mailto:${window.SEERAH_CONFIG.email}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(msg)}`
-        : '#';
+      if (waBtn) {
+        const msg = buildOrderSummary();
+        waBtn.href = state.cart.length
+          ? `https://wa.me/${window.SEERAH_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`
+          : '#';
+      }
+      renderCheckoutSummary();
     }
 
     function renderCart() {
@@ -3441,8 +4369,8 @@
         fr: 'Don pour soutenir Seerah Path',
         en: 'Donation to support Seerah Path'
       }[state.lang];
-      $('#sp-donate-wa').href = `https://wa.me/${window.SEERAH_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`;
-      $('#sp-donate-email').href = `mailto:${window.SEERAH_CONFIG.email}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(msg)}`;
+      const dw = $('#sp-donate-wa');
+      if (dw) dw.href = `https://wa.me/${window.SEERAH_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`;
     }
 
     /* Drawers & Modals */
@@ -3556,6 +4484,7 @@
         btn.setAttribute('aria-pressed', active ? 'true' : 'false');
       });
 
+      populateWilayas();
       renderStories();
       renderMoments();
       renderFaq();
@@ -3615,14 +4544,168 @@
         }
       });
 
+      const goFormBtn = $('#sp-go-form');
+      if (goFormBtn) {
+        goFormBtn.addEventListener('click', () => {
+          closeAllOverlays();
+        });
+      }
       $('#sp-checkout-wa').addEventListener('click', (e) => {
         if (!state.cart.length) { e.preventDefault(); showToast(t('toastEmptyCart')); return; }
         logToSheet('WhatsApp');
       });
-      $('#sp-checkout-email').addEventListener('click', (e) => {
-        if (!state.cart.length) { e.preventDefault(); showToast(t('toastEmptyCart')); return; }
-        logToSheet('Email');
+
+      // Inline order form listeners
+      $$('input[name="spFormat"]').forEach((r) => {
+        r.addEventListener('change', () => {
+          state.orderFormat = r.value;
+          clearFormErrors();
+          renderCheckoutSummary();
+        });
       });
+      $$('input[name="spDelivery"]').forEach((r) => {
+        r.addEventListener('change', () => {
+          state.deliveryType = r.value;
+          clearFormErrors();
+          renderCheckoutSummary();
+        });
+      });
+      const wSel = $('#sp-f-wilaya');
+      if (wSel) wSel.addEventListener('change', () => { clearFormErrors(); renderCheckoutSummary(); });
+
+      const formEl = $('#sp-order-form');
+      if (formEl) {
+        formEl.addEventListener('submit', (e) => {
+          e.preventDefault();
+          clearFormErrors();
+          if (!state.cart.length) {
+            showToast(t('errEmptyStories'));
+            return;
+          }
+          const nameVal = $('#sp-f-name').value.trim();
+          const phoneVal = $('#sp-f-phone').value.replace(/\s+/g, '');
+          const w = getSelectedWilaya();
+          const commVal = $('#sp-f-commune').value.trim();
+          const notesVal = $('#sp-f-notes').value.trim();
+
+          let valid = true;
+          if (nameVal.length < 2) {
+            $('#sp-err-name').textContent = t('errName');
+            $('#sp-f-name').classList.add('is-error');
+            valid = false;
+          }
+          if (!/^(?:\+?213|0)[567]\d{8}$/.test(phoneVal)) {
+            $('#sp-err-phone').textContent = t('errPhone');
+            $('#sp-f-phone').classList.add('is-error');
+            valid = false;
+          }
+          if (state.orderFormat === 'printable') {
+            if (!w) {
+              $('#sp-err-wilaya').textContent = t('errWilaya');
+              $('#sp-f-wilaya').classList.add('is-error');
+              valid = false;
+            }
+            if (state.deliveryType === 'home' && commVal.length < 2) {
+              $('#sp-err-commune').textContent = t('errCommune');
+              $('#sp-f-commune').classList.add('is-error');
+              valid = false;
+            }
+          }
+          if (!valid) return;
+
+          const fee = getDeliveryFee() || 0;
+          const total = getCartTotal() + fee;
+          const ref = getOrderRef();
+          const storiesText = state.cart.map((item) => {
+            const s = SP_STORIES.find((x) => x.id === item.id);
+            return s ? `${s.title.en} x${item.qty}` : '';
+          }).filter(Boolean).join(' | ');
+          const extraNotes = [
+            state.orderFormat === 'digital' ? 'Digital PDF' : 'Printable COD',
+            w ? `${w.code} ${w.fr} (${state.deliveryType === 'desk' ? 'Stop Desk' : 'Home'}, fee ${fee} DA)` : '',
+            commVal,
+            notesVal
+          ].filter(Boolean).join(' | ');
+
+          sendWebhook({
+            type: 'order',
+            ref: ref,
+            name: nameVal,
+            contact: phoneVal,
+            stories: storiesText,
+            qty: getCartCount(),
+            total: total,
+            prefLang: state.lang.toUpperCase(),
+            notes: extraNotes,
+            channel: 'Form',
+            status: 'New'
+          });
+
+          const summaryText = buildFormOrderText(ref, nameVal, phoneVal, w, commVal, notesVal, fee);
+          $('#sp-confirm-summary').textContent = summaryText;
+          $('#sp-confirm-wa').href = `https://wa.me/${window.SEERAH_CONFIG.whatsappNumber}?text=${encodeURIComponent(summaryText)}`;
+          $('#sp-form-view').hidden = true;
+          $('#sp-confirm-view').hidden = false;
+          showToast(t('toastOrderSent'));
+
+          state.cart = [];
+          state.activeOrderRef = '';
+          saveCart();
+          renderCart();
+        });
+      }
+
+      const formWaBtn = $('#sp-form-wa-btn');
+      if (formWaBtn) {
+        formWaBtn.addEventListener('click', () => {
+          if (!state.cart.length) { showToast(t('errEmptyStories')); return; }
+          const nameVal = $('#sp-f-name').value.trim();
+          const phoneVal = $('#sp-f-phone').value.trim();
+          const w = getSelectedWilaya();
+          const commVal = $('#sp-f-commune').value.trim();
+          const notesVal = $('#sp-f-notes').value.trim();
+          const fee = getDeliveryFee() || 0;
+          const ref = getOrderRef();
+          const storiesText = state.cart.map((item) => {
+            const s = SP_STORIES.find((x) => x.id === item.id);
+            return s ? `${s.title.en} x${item.qty}` : '';
+          }).filter(Boolean).join(' | ');
+          const extraNotes = [
+            state.orderFormat === 'digital' ? 'Digital PDF' : 'Printable COD',
+            w ? `${w.code} ${w.fr} (${state.deliveryType === 'desk' ? 'Stop Desk' : 'Home'}, fee ${fee} DA)` : '',
+            commVal,
+            notesVal
+          ].filter(Boolean).join(' | ');
+
+          sendWebhook({
+            type: 'order',
+            ref: ref,
+            name: nameVal,
+            contact: phoneVal,
+            stories: storiesText,
+            qty: getCartCount(),
+            total: getCartTotal() + fee,
+            prefLang: state.lang.toUpperCase(),
+            notes: extraNotes,
+            channel: 'WhatsApp',
+            status: 'New'
+          });
+          const msg = buildFormOrderText(ref, nameVal, phoneVal, w, commVal, notesVal, fee);
+          window.open(`https://wa.me/${window.SEERAH_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+        });
+      }
+
+      const confirmNew = $('#sp-confirm-new');
+      if (confirmNew) {
+        confirmNew.addEventListener('click', () => {
+          $('#sp-order-form').reset();
+          state.orderFormat = 'printable';
+          state.deliveryType = 'home';
+          $('#sp-form-view').hidden = false;
+          $('#sp-confirm-view').hidden = true;
+          renderCheckoutSummary();
+        });
+      }
       $('#sp-copy-order').addEventListener('click', () => {
         if (!state.cart.length) { showToast(t('toastEmptyCart')); return; }
         logToSheet('Copy');

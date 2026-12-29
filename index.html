@@ -2747,6 +2747,8 @@
         directWaBtn: 'اطلب عبر واتساب',
         noteNameLabel: 'الاسم (اختياري)',
         noteNamePh: 'مثال: أم آدم',
+        noteContactLabel: 'واتساب / البريد للتواصل (اختياري)',
+        noteContactPh: 'مثال: 0550... أو email@gmail.com',
         notePrefLabel: 'اللغة / الملاحظات (اختياري)',
         notePrefPh: 'عربي / إنجليزي / استفسار...',
         removeLabel: 'حذف',
@@ -2859,6 +2861,8 @@
         directWaBtn: 'Commander sur WhatsApp',
         noteNameLabel: 'Votre nom (optionnel)',
         noteNamePh: 'Ex. : Oum Adam',
+        noteContactLabel: 'WhatsApp / E-mail (optionnel)',
+        noteContactPh: 'Ex. : 0550... ou email@gmail.com',
         notePrefLabel: 'Langue / note (optionnel)',
         notePrefPh: 'Arabe / Anglais / question...',
         removeLabel: 'Retirer',
@@ -2971,6 +2975,8 @@
         directWaBtn: 'Order on WhatsApp',
         noteNameLabel: 'Your name (optional)',
         noteNamePh: 'e.g. Umm Adam',
+        noteContactLabel: 'WhatsApp / Email (optional)',
+        noteContactPh: 'e.g. 0550... or email@gmail.com',
         notePrefLabel: 'Language / note (optional)',
         notePrefPh: 'Arabic / English / question...',
         removeLabel: 'Remove',
@@ -3018,7 +3024,8 @@
       })(),
       story1Cover: 'ar',
       activeModalStory: null,
-      openFaq: 0
+      openFaq: 0,
+      activeOrderRef: ''
     };
 
     const $ = (sel) => document.querySelector(sel);
@@ -3219,15 +3226,24 @@
       openDrawer();
     }
 
+    function getOrderRef() {
+      if (!state.activeOrderRef) {
+        state.activeOrderRef = 'SP-' + Date.now().toString(36).toUpperCase();
+      }
+      return state.activeOrderRef;
+    }
+
     function buildOrderSummary() {
       const cur = t('currency');
       const nameVal = ($('#sp-note-name') && $('#sp-note-name').value.trim()) || '';
+      const contactVal = ($('#sp-note-contact') && $('#sp-note-contact').value.trim()) || '';
       const prefVal = ($('#sp-note-pref') && $('#sp-note-pref').value.trim()) || '';
       const lines = state.cart.map((item) => {
         const s = SP_STORIES.find((x) => x.id === item.id);
         return s ? `• ${s.title[state.lang]} × ${item.qty} = ${s.price * item.qty} ${cur}` : '';
       }).filter(Boolean);
       const total = getCartTotal();
+      const ref = getOrderRef();
 
       const header = {
         ar: 'السلام عليكم، أود طلب قصص Seerah Path:',
@@ -3236,26 +3252,41 @@
       }[state.lang];
 
       const totalLine = `${t('cartTotal')}: ${total} ${cur}`;
-      let msg = `${header}\n${lines.join('\n')}\n\n${totalLine}`;
+      let msg = `${header}\nRef: ${ref}\n${lines.join('\n')}\n\n${totalLine}`;
       if (nameVal) msg += `\n${t('noteNameLabel').replace(/\s*\(.*\)/, '')}: ${nameVal}`;
+      if (contactVal) msg += `\n${t('noteContactLabel').replace(/\s*\(.*\)/, '')}: ${contactVal}`;
       if (prefVal) msg += `\n${t('notePrefLabel').replace(/\s*\(.*\)/, '')}: ${prefVal}`;
       return msg;
     }
 
-    function logToSheet(channel) {
+    function sendWebhook(payload) {
       const url = (window.SEERAH_CONFIG && window.SEERAH_CONFIG.orderWebhookUrl || '').trim();
-      if (!url || !state.cart.length) return;
+      if (!url) return;
+      try {
+        fetch(url, {
+          method: 'POST',
+          mode: 'no-cors',
+          keepalive: true,
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        }).catch(() => {});
+      } catch (e) {}
+    }
+
+    function logToSheet(channel) {
+      if (!state.cart.length) return;
       const nameVal = ($('#sp-note-name') && $('#sp-note-name').value.trim()) || '';
+      const contactVal = ($('#sp-note-contact') && $('#sp-note-contact').value.trim()) || '';
       const prefVal = ($('#sp-note-pref') && $('#sp-note-pref').value.trim()) || '';
       const storiesText = state.cart.map((item) => {
         const s = SP_STORIES.find((x) => x.id === item.id);
         return s ? `${s.title.en} x${item.qty}` : '';
       }).filter(Boolean).join(' | ');
-      const payload = {
+      sendWebhook({
         type: 'order',
-        ref: 'SP-' + Date.now().toString(36).toUpperCase(),
+        ref: getOrderRef(),
         name: nameVal,
-        contact: '',
+        contact: contactVal,
         stories: storiesText,
         qty: getCartCount(),
         total: getCartTotal(),
@@ -3263,15 +3294,24 @@
         notes: prefVal,
         channel: channel,
         status: 'New'
-      };
-      try {
-        fetch(url, {
-          method: 'POST',
-          mode: 'no-cors',
-          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-          body: JSON.stringify(payload)
-        }).catch(() => {});
-      } catch (e) {}
+      });
+    }
+
+    function logDirectStoryOrder(story) {
+      if (!story) return;
+      sendWebhook({
+        type: 'order',
+        ref: 'SP-' + Date.now().toString(36).toUpperCase(),
+        name: '',
+        contact: '',
+        stories: `${story.title.en} x1`,
+        qty: 1,
+        total: story.price,
+        prefLang: state.lang.toUpperCase(),
+        notes: 'Direct story modal order',
+        channel: 'WhatsApp',
+        status: 'New'
+      });
     }
 
     function syncCheckoutLinks() {
@@ -3299,6 +3339,7 @@
       const cur = t('currency');
 
       if (!state.cart.length) {
+        state.activeOrderRef = '';
         body.innerHTML = `
           <div class="sp-empty-cart">
             <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
@@ -3309,6 +3350,7 @@
       }
 
       const prevName = $('#sp-note-name') ? $('#sp-note-name').value : '';
+      const prevContact = $('#sp-note-contact') ? $('#sp-note-contact').value : '';
       const prevPref = $('#sp-note-pref') ? $('#sp-note-pref').value : '';
 
       const itemsHtml = state.cart.map((item) => {
@@ -3343,6 +3385,10 @@
             <input type="text" id="sp-note-name" placeholder="${t('noteNamePh')}" value="${prevName.replace(/"/g, '&quot;')}" />
           </div>
           <div>
+            <label for="sp-note-contact">${t('noteContactLabel')}</label>
+            <input type="text" id="sp-note-contact" placeholder="${t('noteContactPh')}" value="${prevContact.replace(/"/g, '&quot;')}" />
+          </div>
+          <div>
             <label for="sp-note-pref">${t('notePrefLabel')}</label>
             <input type="text" id="sp-note-pref" placeholder="${t('notePrefPh')}" value="${prevPref.replace(/"/g, '&quot;')}" />
           </div>
@@ -3375,8 +3421,10 @@
       });
 
       const nInput = $('#sp-note-name');
+      const cInput = $('#sp-note-contact');
       const pInput = $('#sp-note-pref');
       if (nInput) nInput.addEventListener('input', syncCheckoutLinks);
+      if (cInput) cInput.addEventListener('input', syncCheckoutLinks);
       if (pInput) pInput.addEventListener('input', syncCheckoutLinks);
       syncCheckoutLinks();
     }
@@ -3558,6 +3606,12 @@
           addToCart(state.activeModalStory.id);
           closeAllOverlays();
           openDrawer();
+        }
+      });
+
+      $('#sp-modal-wa').addEventListener('click', () => {
+        if (state.activeModalStory) {
+          logDirectStoryOrder(state.activeModalStory);
         }
       });
 

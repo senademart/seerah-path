@@ -1,0 +1,3611 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="sp-page-title">Seerah Path | قصص السيرة النبوية للأطفال والناشئة</title>
+  <meta name="description" id="sp-meta-desc" content="Seerah Path — قصص السيرة النبوية بأسلوب تربوي دافئ وراقٍ للأطفال والناشئة من عمر 2 إلى 20 سنة. 200 دج للقصة الواحدة." />
+  <meta name="theme-color" content="#134E4A" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23134E4A'/%3E%3Cpath d='M23.5 23.5A11.5 11.5 0 1 1 20.4 5.4a9.2 9.2 0 1 0 3.1 18.1Z' fill='%23E7BE78'/%3E%3Cpath d='M9.5 24.5h13v-4.2c0-3.2-2.7-5.5-6.5-8.1-3.8 2.6-6.5 4.9-6.5 8.1v4.2Z' fill='%23FAF6EF'/%3E%3Ccircle cx='16' cy='9.5' r='1.4' fill='%23FAF6EF'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =====================================================================
+       SEERAH PATH — Design System (Scoped for Systeme.io Compatibility)
+       Palette: Warm Parchment · Deep Emerald · Honey Gold · Soft Sky
+       ===================================================================== */
+    :root {
+      --sp-emerald: #134E4A;
+      --sp-emerald-deep: #0E3B38;
+      --sp-emerald-soft: #1F6E68;
+      --sp-emerald-tint: #E8F2F0;
+      --sp-gold: #C9943E;
+      --sp-gold-hover: #B6822E;
+      --sp-gold-tint: #F7ECDA;
+      --sp-cream: #FAF6EF;
+      --sp-cream-alt: #F3EDE1;
+      --sp-sky-tint: #EEF6F7;
+      --sp-white: #FFFFFF;
+      --sp-ink: #102A28;
+      --sp-muted: #50615E;
+      --sp-subtle: #6E7E7B;
+      --sp-border: #E6DDD0;
+      --sp-border-strong: #D7CBB8;
+
+      --sp-shadow-xs: 0 1px 2px rgba(16, 42, 40, 0.05);
+      --sp-shadow-sm: 0 6px 20px rgba(16, 42, 40, 0.06);
+      --sp-shadow-md: 0 16px 40px rgba(16, 42, 40, 0.10);
+      --sp-shadow-lg: 0 28px 64px rgba(16, 42, 40, 0.16);
+
+      --sp-radius-sm: 12px;
+      --sp-radius-md: 20px;
+      --sp-radius-lg: 28px;
+      --sp-radius-pill: 999px;
+
+      --sp-font-serif-ar: 'Amiri', Georgia, serif;
+      --sp-font-sans-ar: 'Tajawal', -apple-system, BlinkMacSystemFont, sans-serif;
+      --sp-font-serif-lat: 'Fraunces', Georgia, serif;
+      --sp-font-sans-lat: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      --sp-ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --sp-header-h: 76px;
+    }
+
+    /* Reset scoped to page body & .sp-root */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--sp-cream);
+      color: var(--sp-ink);
+      font-family: var(--sp-font-sans-ar);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    html[lang="fr"] body,
+    html[lang="en"] body {
+      font-family: var(--sp-font-sans-lat);
+    }
+
+    .sp-root {
+      background: var(--sp-cream);
+      color: var(--sp-ink);
+      position: relative;
+      overflow-x: clip;
+    }
+
+    .sp-root h1,
+    .sp-root h2,
+    .sp-root h3,
+    .sp-font-display {
+      font-family: var(--sp-font-serif-ar);
+      font-weight: 700;
+      line-height: 1.24;
+      color: var(--sp-ink);
+      margin: 0;
+    }
+
+    html[lang="fr"] .sp-root h1,
+    html[lang="fr"] .sp-root h2,
+    html[lang="fr"] .sp-root h3,
+    html[lang="en"] .sp-root h1,
+    html[lang="en"] .sp-root h2,
+    html[lang="en"] .sp-root h3,
+    html[lang="fr"] .sp-font-display,
+    html[lang="en"] .sp-font-display {
+      font-family: var(--sp-font-serif-lat);
+      font-weight: 600;
+      letter-spacing: -0.018em;
+      line-height: 1.15;
+    }
+
+    .sp-root p {
+      margin: 0;
+    }
+
+    .sp-root img {
+      display: block;
+      max-width: 100%;
+    }
+
+    :where(.sp-root) a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .sp-saws {
+      font-family: 'Amiri', Georgia, serif !important;
+      font-weight: 400;
+      font-size: 1.12em;
+      line-height: 1;
+      display: inline-block;
+      margin-inline-start: 2px;
+      vertical-align: -0.05em;
+    }
+
+    .sp-root button,
+    .sp-root input,
+    .sp-root select,
+    .sp-root textarea {
+      font-family: inherit;
+    }
+
+    .sp-root button {
+      cursor: pointer;
+    }
+
+    .sp-root :focus-visible {
+      outline: 2px solid var(--sp-gold);
+      outline-offset: 3px;
+    }
+
+    .sp-container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Subtle geometric star divider */
+    .sp-ornament {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--sp-gold);
+    }
+
+    .sp-ornament::before,
+    .sp-ornament::after {
+      content: "";
+      width: 36px;
+      height: 1px;
+      background: currentColor;
+      opacity: 0.55;
+    }
+
+    .sp-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--sp-emerald-soft);
+      margin-bottom: 12px;
+    }
+
+    html[lang="ar"] .sp-eyebrow {
+      letter-spacing: 0;
+      font-size: 0.92rem;
+    }
+
+    .sp-section {
+      padding: 92px 0;
+      position: relative;
+    }
+
+    .sp-section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 54px;
+    }
+
+    .sp-section-head h2 {
+      font-size: clamp(2rem, 4vw, 2.85rem);
+      margin-bottom: 16px;
+    }
+
+    .sp-section-head p {
+      color: var(--sp-muted);
+      font-size: 1.05rem;
+      line-height: 1.75;
+    }
+
+    /* Buttons */
+    .sp-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 26px;
+      border-radius: var(--sp-radius-pill);
+      border: 1.5px solid transparent;
+      font-size: 0.95rem;
+      font-weight: 700;
+      line-height: 1;
+      white-space: nowrap;
+      transition: transform 0.22s var(--sp-ease), background-color 0.22s var(--sp-ease), color 0.22s var(--sp-ease), border-color 0.22s var(--sp-ease), box-shadow 0.22s var(--sp-ease);
+    }
+
+    .sp-btn:active {
+      transform: translateY(0) scale(0.985);
+    }
+
+    .sp-root .sp-btn-primary,
+    .sp-root a.sp-btn-primary {
+      background: var(--sp-emerald);
+      color: var(--sp-white);
+      box-shadow: 0 8px 20px rgba(19, 78, 74, 0.20);
+    }
+
+    .sp-root .sp-btn-primary:hover,
+    .sp-root a.sp-btn-primary:hover {
+      background: var(--sp-emerald-deep);
+      color: var(--sp-white);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(19, 78, 74, 0.26);
+    }
+
+    .sp-root .sp-btn-gold,
+    .sp-root a.sp-btn-gold {
+      background: var(--sp-gold);
+      color: var(--sp-white);
+      box-shadow: 0 8px 20px rgba(201, 148, 62, 0.25);
+    }
+
+    .sp-root .sp-btn-gold:hover,
+    .sp-root a.sp-btn-gold:hover {
+      background: var(--sp-gold-hover);
+      color: var(--sp-white);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(201, 148, 62, 0.34);
+    }
+
+    .sp-root .sp-btn-outline,
+    .sp-root a.sp-btn-outline {
+      background: transparent;
+      color: var(--sp-emerald);
+      border-color: var(--sp-border-strong);
+    }
+
+    .sp-root .sp-btn-outline:hover,
+    .sp-root a.sp-btn-outline:hover {
+      background: var(--sp-emerald-tint);
+      color: var(--sp-emerald-deep);
+      border-color: var(--sp-emerald);
+      transform: translateY(-2px);
+    }
+
+    .sp-root .sp-btn-light,
+    .sp-root a.sp-btn-light {
+      background: var(--sp-white);
+      color: var(--sp-emerald-deep);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.14);
+    }
+
+    .sp-root .sp-btn-light:hover,
+    .sp-root a.sp-btn-light:hover {
+      background: var(--sp-gold-tint);
+      color: var(--sp-emerald-deep);
+      transform: translateY(-2px);
+    }
+
+    .sp-root .sp-btn-ghost-light,
+    .sp-root a.sp-btn-ghost-light {
+      background: rgba(255, 255, 255, 0.14);
+      color: var(--sp-white);
+      border-color: rgba(255, 255, 255, 0.42);
+    }
+
+    .sp-root .sp-btn-ghost-light:hover,
+    .sp-root a.sp-btn-ghost-light:hover {
+      background: rgba(255, 255, 255, 0.24);
+      color: var(--sp-white);
+      border-color: rgba(255, 255, 255, 0.72);
+      transform: translateY(-2px);
+    }
+
+    .sp-btn-sm {
+      padding: 11px 18px;
+      font-size: 0.88rem;
+    }
+
+    /* =====================================================================
+       ANNOUNCEMENT BAR & HEADER
+       ===================================================================== */
+    .sp-announcement {
+      background: var(--sp-emerald-deep);
+      color: #F6EFE2;
+      text-align: center;
+      font-size: 0.86rem;
+      font-weight: 500;
+      padding: 10px 16px;
+      letter-spacing: 0.01em;
+    }
+
+    .sp-announcement span {
+      color: #E7BE78;
+      font-weight: 700;
+    }
+
+    .sp-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      height: var(--sp-header-h);
+      background: rgba(250, 246, 239, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(230, 221, 208, 0.72);
+      transition: box-shadow 0.25s var(--sp-ease), background-color 0.25s var(--sp-ease);
+    }
+
+    .sp-header.is-scrolled {
+      background: rgba(250, 246, 239, 0.96);
+      box-shadow: var(--sp-shadow-sm);
+    }
+
+    .sp-header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .sp-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .sp-brand-mark {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--sp-emerald);
+      box-shadow: 0 4px 12px rgba(19, 78, 74, 0.18);
+      flex-shrink: 0;
+    }
+
+    .sp-brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .sp-brand-name {
+      font-family: var(--sp-font-serif-lat);
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--sp-emerald-deep);
+      letter-spacing: -0.01em;
+    }
+
+    .sp-brand-sub {
+      font-size: 0.73rem;
+      color: var(--sp-subtle);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .sp-nav {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+
+    .sp-nav a {
+      font-size: 0.93rem;
+      font-weight: 600;
+      color: var(--sp-muted);
+      position: relative;
+      padding: 6px 0;
+      transition: color 0.2s var(--sp-ease);
+    }
+
+    .sp-nav a::after {
+      content: "";
+      position: absolute;
+      inset-inline-start: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--sp-gold);
+      transition: width 0.25s var(--sp-ease);
+    }
+
+    .sp-nav a:hover {
+      color: var(--sp-emerald-deep);
+    }
+
+    .sp-nav a:hover::after {
+      width: 100%;
+    }
+
+    .sp-header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .sp-lang-switch {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px;
+      background: var(--sp-cream-alt);
+      border: 1px solid var(--sp-border);
+      border-radius: var(--sp-radius-pill);
+      gap: 2px;
+    }
+
+    .sp-lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--sp-muted);
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 6px 10px;
+      border-radius: var(--sp-radius-pill);
+      transition: background-color 0.2s var(--sp-ease), color 0.2s var(--sp-ease);
+      line-height: 1;
+    }
+
+    .sp-lang-btn.is-active {
+      background: var(--sp-emerald);
+      color: var(--sp-white);
+      box-shadow: var(--sp-shadow-xs);
+    }
+
+    .sp-cart-btn {
+      position: relative;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid var(--sp-border);
+      background: var(--sp-white);
+      color: var(--sp-emerald-deep);
+      display: grid;
+      place-items: center;
+      transition: border-color 0.2s var(--sp-ease), background-color 0.2s var(--sp-ease), transform 0.2s var(--sp-ease);
+    }
+
+    .sp-cart-btn:hover {
+      border-color: var(--sp-emerald);
+      background: var(--sp-emerald-tint);
+      transform: translateY(-1px);
+    }
+
+    .sp-cart-badge {
+      position: absolute;
+      top: -4px;
+      inset-inline-end: -4px;
+      min-width: 20px;
+      height: 20px;
+      padding: 0 5px;
+      border-radius: 999px;
+      background: var(--sp-gold);
+      color: var(--sp-white);
+      font-size: 0.72rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--sp-cream);
+      transition: transform 0.22s var(--sp-ease);
+    }
+
+    .sp-cart-badge.is-bump {
+      transform: scale(1.26);
+    }
+
+    .sp-menu-btn {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid var(--sp-border);
+      background: var(--sp-white);
+      color: var(--sp-emerald-deep);
+      place-items: center;
+    }
+
+    .sp-mobile-nav {
+      display: none;
+      background: var(--sp-white);
+      border-bottom: 1px solid var(--sp-border);
+      box-shadow: var(--sp-shadow-sm);
+    }
+
+    .sp-mobile-nav.is-open {
+      display: block;
+    }
+
+    .sp-mobile-nav-inner {
+      display: flex;
+      flex-direction: column;
+      padding: 16px 24px 22px;
+      gap: 4px;
+    }
+
+    .sp-mobile-nav a {
+      padding: 12px 10px;
+      border-radius: var(--sp-radius-sm);
+      font-weight: 700;
+      color: var(--sp-ink);
+    }
+
+    .sp-mobile-nav a:hover {
+      background: var(--sp-cream);
+      color: var(--sp-emerald);
+    }
+
+    /* =====================================================================
+       HERO SECTION — Classy Storybook Editorial
+       ===================================================================== */
+    .sp-hero {
+      padding: 46px 0 64px;
+      position: relative;
+      background:
+        radial-gradient(circle at 12% 18%, rgba(201, 148, 62, 0.11), transparent 42%),
+        radial-gradient(circle at 88% 82%, rgba(19, 78, 74, 0.08), transparent 44%),
+        var(--sp-cream);
+    }
+
+    .sp-hero-grid {
+      display: grid;
+      grid-template-columns: 1.02fr 1.18fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .sp-hero-copy {
+      max-width: 540px;
+    }
+
+    .sp-hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--sp-gold-hover);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    html[lang="ar"] .sp-hero-eyebrow {
+      letter-spacing: 0;
+      font-size: 0.96rem;
+    }
+
+    .sp-hero-eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 1.5px;
+      background: var(--sp-gold);
+    }
+
+    .sp-hero-title {
+      font-size: clamp(2.35rem, 4.8vw, 3.65rem);
+      color: var(--sp-emerald-deep);
+      margin-bottom: 20px;
+      line-height: 1.18;
+    }
+
+    html[lang="fr"] .sp-hero-title,
+    html[lang="en"] .sp-hero-title {
+      font-size: clamp(2.25rem, 4.4vw, 3.35rem);
+      line-height: 1.1;
+    }
+
+    .sp-hero-lead {
+      font-size: 1.08rem;
+      color: var(--sp-muted);
+      line-height: 1.8;
+      margin-bottom: 30px;
+    }
+
+    .sp-hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+
+    .sp-hero-facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 24px;
+      padding-top: 22px;
+      border-top: 1px solid var(--sp-border);
+      font-size: 0.9rem;
+      color: var(--sp-muted);
+      font-weight: 600;
+    }
+
+    .sp-hero-fact {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sp-hero-fact svg {
+      color: var(--sp-gold);
+      flex-shrink: 0;
+    }
+
+    .sp-hero-visual {
+      position: relative;
+    }
+
+    .sp-hero-frame {
+      position: relative;
+      border-radius: 32px;
+      overflow: hidden;
+      background: #E8DEC9;
+      box-shadow: var(--sp-shadow-lg);
+      aspect-ratio: 16 / 10;
+      border: 6px solid var(--sp-white);
+    }
+
+    .sp-hero-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 40%;
+      transition: transform 0.9s var(--sp-ease);
+    }
+
+    .sp-hero-frame:hover img {
+      transform: scale(1.03);
+    }
+
+    .sp-hero-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 58%, rgba(14, 59, 56, 0.42) 100%);
+      pointer-events: none;
+    }
+
+    .sp-hero-caption {
+      position: absolute;
+      inset-inline-start: 22px;
+      inset-inline-end: 22px;
+      bottom: 20px;
+      z-index: 2;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--sp-white);
+    }
+
+    .sp-hero-caption-text {
+      font-size: 0.88rem;
+      font-weight: 600;
+      opacity: 0.96;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .sp-hero-price-tag {
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--sp-emerald-deep);
+      border-radius: 16px;
+      padding: 8px 14px;
+      text-align: center;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.16);
+      flex-shrink: 0;
+      line-height: 1.15;
+    }
+
+    .sp-hero-price-tag strong {
+      display: block;
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--sp-emerald);
+    }
+
+    .sp-hero-price-tag span {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--sp-subtle);
+    }
+
+    /* Promise Hairline Strip */
+    .sp-promise-strip {
+      background: var(--sp-white);
+      border-top: 1px solid var(--sp-border);
+      border-bottom: 1px solid var(--sp-border);
+      padding: 28px 0;
+    }
+
+    .sp-promise-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .sp-promise-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .sp-promise-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      background: var(--sp-emerald-tint);
+      color: var(--sp-emerald);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .sp-promise-item h3 {
+      font-family: inherit;
+      font-size: 0.98rem;
+      font-weight: 800;
+      margin-bottom: 3px;
+      color: var(--sp-ink);
+    }
+
+    .sp-promise-item p {
+      font-size: 0.87rem;
+      color: var(--sp-muted);
+      line-height: 1.5;
+    }
+
+    /* =====================================================================
+       STORIES CATALOG (#stories)
+       ===================================================================== */
+    .sp-stories-section {
+      background: var(--sp-cream);
+    }
+
+    .sp-stories-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .sp-story-card {
+      background: var(--sp-white);
+      border: 1px solid var(--sp-border);
+      border-radius: var(--sp-radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--sp-shadow-sm);
+      transition: transform 0.35s var(--sp-ease), box-shadow 0.35s var(--sp-ease), border-color 0.35s var(--sp-ease);
+    }
+
+    .sp-story-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--sp-shadow-md);
+      border-color: var(--sp-border-strong);
+    }
+
+    .sp-story-media {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      background: var(--sp-sky-tint);
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .sp-story-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.55s var(--sp-ease), opacity 0.3s var(--sp-ease);
+    }
+
+    .sp-story-card:hover .sp-story-media img {
+      transform: scale(1.035);
+    }
+
+    .sp-story-num {
+      position: absolute;
+      top: 14px;
+      inset-inline-start: 14px;
+      background: rgba(19, 78, 74, 0.90);
+      backdrop-filter: blur(6px);
+      color: var(--sp-white);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 13px;
+      border-radius: var(--sp-radius-pill);
+      z-index: 2;
+    }
+
+    .sp-cover-toggle {
+      position: absolute;
+      bottom: 12px;
+      inset-inline-end: 12px;
+      z-index: 3;
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      border-radius: var(--sp-radius-pill);
+      padding: 3px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+      gap: 2px;
+    }
+
+    .sp-cover-toggle button {
+      border: 0;
+      background: transparent;
+      color: var(--sp-muted);
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 5px 10px;
+      border-radius: var(--sp-radius-pill);
+      line-height: 1;
+      transition: background-color 0.2s, color 0.2s;
+    }
+
+    .sp-cover-toggle button.is-active {
+      background: var(--sp-emerald);
+      color: var(--sp-white);
+    }
+
+    .sp-story-body {
+      padding: 24px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .sp-story-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--sp-subtle);
+    }
+
+    .sp-story-lang-tag {
+      color: var(--sp-emerald-soft);
+      background: var(--sp-emerald-tint);
+      padding: 3px 10px;
+      border-radius: var(--sp-radius-pill);
+      font-size: 0.74rem;
+    }
+
+    .sp-story-title {
+      font-size: 1.38rem;
+      margin-bottom: 10px;
+      color: var(--sp-emerald-deep);
+    }
+
+    html[lang="fr"] .sp-story-title,
+    html[lang="en"] .sp-story-title {
+      font-size: 1.25rem;
+    }
+
+    .sp-story-desc {
+      color: var(--sp-muted);
+      font-size: 0.93rem;
+      line-height: 1.68;
+      margin-bottom: 20px;
+      flex: 1;
+    }
+
+    .sp-story-footer {
+      padding-top: 16px;
+      border-top: 1px solid var(--sp-border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .sp-story-price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .sp-price {
+      font-size: 1.42rem;
+      font-weight: 800;
+      color: var(--sp-emerald-deep);
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5px;
+    }
+
+    .sp-price small {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--sp-gold-hover);
+    }
+
+    .sp-story-format {
+      font-size: 0.78rem;
+      color: var(--sp-subtle);
+      font-weight: 600;
+    }
+
+    .sp-story-actions {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+    }
+
+    .sp-icon-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--sp-radius-pill);
+      border: 1.5px solid var(--sp-border-strong);
+      background: var(--sp-white);
+      color: var(--sp-emerald-deep);
+      display: grid;
+      place-items: center;
+      transition: all 0.2s var(--sp-ease);
+    }
+
+    .sp-icon-btn:hover {
+      background: var(--sp-emerald-tint);
+      border-color: var(--sp-emerald);
+    }
+
+    /* Full 3-story ribbon (honest sum: 3 × 200 = 600 DA) */
+    .sp-collection-ribbon {
+      margin-top: 34px;
+      background: var(--sp-white);
+      border: 1px solid var(--sp-border-strong);
+      border-radius: var(--sp-radius-lg);
+      padding: 26px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      box-shadow: var(--sp-shadow-sm);
+    }
+
+    .sp-collection-ribbon h3 {
+      font-size: 1.45rem;
+      color: var(--sp-emerald-deep);
+      margin-bottom: 6px;
+    }
+
+    .sp-collection-ribbon p {
+      color: var(--sp-muted);
+      font-size: 0.95rem;
+    }
+
+    .sp-ribbon-cta {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-shrink: 0;
+    }
+
+    .sp-ribbon-price {
+      text-align: end;
+      line-height: 1.2;
+    }
+
+    .sp-ribbon-price strong {
+      display: block;
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--sp-emerald-deep);
+    }
+
+    .sp-ribbon-price span {
+      font-size: 0.8rem;
+      color: var(--sp-subtle);
+      font-weight: 600;
+    }
+
+    /* =====================================================================
+       FAMILY READING MOMENTS (#moments)
+       ===================================================================== */
+    .sp-moments-section {
+      background: var(--sp-sky-tint);
+      border-top: 1px solid rgba(19, 78, 74, 0.08);
+      border-bottom: 1px solid rgba(19, 78, 74, 0.08);
+    }
+
+    .sp-moments-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 20px;
+    }
+
+    .sp-moment-tile {
+      position: relative;
+      border-radius: var(--sp-radius-md);
+      overflow: hidden;
+      background: #E2D9CB;
+      box-shadow: var(--sp-shadow-sm);
+      cursor: pointer;
+      grid-column: span 4;
+      aspect-ratio: 4 / 4.4;
+      border: 4px solid var(--sp-white);
+      padding: 0;
+      text-align: start;
+      transition: transform 0.35s var(--sp-ease), box-shadow 0.35s var(--sp-ease);
+    }
+
+    .sp-moment-tile.is-wide {
+      grid-column: span 6;
+      aspect-ratio: 16 / 11;
+    }
+
+    .sp-moment-tile:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--sp-shadow-md);
+    }
+
+    .sp-moment-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      transition: transform 0.6s var(--sp-ease);
+    }
+
+    .sp-moment-tile:hover img {
+      transform: scale(1.045);
+    }
+
+    .sp-moment-caption {
+      position: absolute;
+      inset-inline: 0;
+      bottom: 0;
+      padding: 28px 18px 14px;
+      background: linear-gradient(180deg, transparent 0%, rgba(14, 42, 40, 0.78) 100%);
+      color: var(--sp-white);
+      font-size: 0.88rem;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    /* =====================================================================
+       ABOUT SEERAH PATH (#about)
+       ===================================================================== */
+    .sp-about-section {
+      background: var(--sp-cream);
+    }
+
+    .sp-about-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .sp-about-media {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .sp-about-arch {
+      width: 100%;
+      max-width: 440px;
+      aspect-ratio: 4 / 4.8;
+      border-radius: 220px 220px 28px 28px;
+      overflow: hidden;
+      border: 8px solid var(--sp-white);
+      box-shadow: var(--sp-shadow-lg);
+      background: #E8DEC9;
+    }
+
+    .sp-about-arch img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+    }
+
+    .sp-about-note {
+      position: absolute;
+      bottom: -18px;
+      inset-inline-end: 12px;
+      max-width: 240px;
+      background: var(--sp-white);
+      border: 1px solid var(--sp-border);
+      border-radius: var(--sp-radius-md);
+      padding: 16px 18px;
+      box-shadow: var(--sp-shadow-md);
+    }
+
+    .sp-about-note strong {
+      display: block;
+      font-size: 0.92rem;
+      color: var(--sp-emerald-deep);
+      margin-bottom: 4px;
+    }
+
+    .sp-about-note span {
+      font-size: 0.82rem;
+      color: var(--sp-muted);
+      line-height: 1.45;
+      display: block;
+    }
+
+    .sp-about-copy h2 {
+      font-size: clamp(2rem, 3.8vw, 2.75rem);
+      color: var(--sp-emerald-deep);
+      margin-bottom: 18px;
+    }
+
+    .sp-about-copy p {
+      color: var(--sp-muted);
+      font-size: 1.02rem;
+      line-height: 1.82;
+      margin-bottom: 16px;
+    }
+
+    .sp-values-list {
+      margin-top: 28px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .sp-value-row {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 14px 16px;
+      border-radius: var(--sp-radius-sm);
+      background: var(--sp-white);
+      border: 1px solid var(--sp-border);
+    }
+
+    .sp-value-dot {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--sp-gold-tint);
+      color: var(--sp-gold-hover);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .sp-value-row strong {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--sp-ink);
+      margin-bottom: 2px;
+    }
+
+    .sp-value-row span {
+      font-size: 0.88rem;
+      color: var(--sp-muted);
+      line-height: 1.55;
+    }
+
+    /* =====================================================================
+       DONATIONS & SUPPORT (#donate) — Dignified Deep Emerald Band
+       ===================================================================== */
+    .sp-donate-section {
+      padding: 96px 0;
+      background:
+        radial-gradient(circle at 18% 20%, rgba(201, 148, 62, 0.16), transparent 45%),
+        radial-gradient(circle at 86% 85%, rgba(255, 255, 255, 0.06), transparent 45%),
+        var(--sp-emerald-deep);
+      color: var(--sp-white);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sp-donate-card {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .sp-donate-section .sp-ornament {
+      color: #E7BE78;
+      margin-bottom: 18px;
+    }
+
+    .sp-donate-section h2 {
+      color: var(--sp-white);
+      font-size: clamp(2rem, 4.2vw, 2.95rem);
+      margin-bottom: 18px;
+    }
+
+    .sp-root .sp-donate-lead {
+      color: rgba(255, 252, 245, 0.92);
+      font-size: 1.07rem;
+      line-height: 1.82;
+      max-width: 680px;
+      margin: 0 auto 34px;
+    }
+
+    .sp-donate-impacts {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 34px;
+    }
+
+    .sp-root .sp-impact-item {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: var(--sp-radius-md);
+      padding: 22px 18px;
+      text-align: center;
+    }
+
+    .sp-root .sp-impact-item strong {
+      display: block;
+      font-size: 1.02rem;
+      color: #F6DCAA;
+      margin-bottom: 6px;
+    }
+
+    .sp-root .sp-impact-item span {
+      font-size: 0.88rem;
+      color: rgba(255, 252, 245, 0.9);
+      line-height: 1.55;
+      display: block;
+    }
+
+    .sp-donate-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .sp-root .sp-donate-note {
+      font-size: 0.88rem;
+      color: rgba(255, 252, 245, 0.82);
+    }
+
+    /* =====================================================================
+       FAQ (#faq)
+       ===================================================================== */
+    .sp-faq-section {
+      background: var(--sp-cream);
+    }
+
+    .sp-faq-list {
+      max-width: 780px;
+      margin: 0 auto;
+      display: grid;
+      gap: 12px;
+    }
+
+    .sp-faq-item {
+      background: var(--sp-white);
+      border: 1px solid var(--sp-border);
+      border-radius: var(--sp-radius-md);
+      overflow: hidden;
+      transition: border-color 0.22s var(--sp-ease), box-shadow 0.22s var(--sp-ease);
+    }
+
+    .sp-faq-item.is-open {
+      border-color: var(--sp-border-strong);
+      box-shadow: var(--sp-shadow-sm);
+    }
+
+    .sp-faq-trigger {
+      width: 100%;
+      border: 0;
+      background: transparent;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: start;
+      color: var(--sp-ink);
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.45;
+    }
+
+    .sp-faq-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--sp-cream-alt);
+      color: var(--sp-emerald);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: transform 0.28s var(--sp-ease), background-color 0.28s var(--sp-ease), color 0.28s var(--sp-ease);
+    }
+
+    .sp-faq-item.is-open .sp-faq-icon {
+      transform: rotate(45deg);
+      background: var(--sp-emerald);
+      color: var(--sp-white);
+    }
+
+    .sp-faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s var(--sp-ease);
+    }
+
+    .sp-faq-item.is-open .sp-faq-panel {
+      grid-template-rows: 1fr;
+    }
+
+    .sp-faq-panel-inner {
+      overflow: hidden;
+    }
+
+    .sp-faq-panel p {
+      padding: 0 24px 22px;
+      color: var(--sp-muted);
+      font-size: 0.95rem;
+      line-height: 1.75;
+    }
+
+    /* =====================================================================
+       CONTACT & FOOTER (#contact)
+       ===================================================================== */
+    .sp-contact-section {
+      background: var(--sp-white);
+      border-top: 1px solid var(--sp-border);
+      padding: 80px 0 64px;
+    }
+
+    .sp-contact-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .sp-contact-card {
+      background: var(--sp-cream);
+      border: 1px solid var(--sp-border);
+      border-radius: var(--sp-radius-md);
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      transition: transform 0.25s var(--sp-ease), border-color 0.25s var(--sp-ease), box-shadow 0.25s var(--sp-ease);
+    }
+
+    .sp-contact-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--sp-emerald);
+      box-shadow: var(--sp-shadow-sm);
+    }
+
+    .sp-contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: var(--sp-white);
+      color: var(--sp-emerald);
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--sp-border);
+    }
+
+    .sp-contact-card strong {
+      font-size: 0.96rem;
+      color: var(--sp-emerald-deep);
+    }
+
+    .sp-contact-value {
+      font-size: 0.87rem;
+      color: var(--sp-muted);
+      word-break: break-word;
+      direction: ltr;
+      text-align: start;
+    }
+
+    .sp-contact-copy {
+      border: 0;
+      background: transparent;
+      padding: 0;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--sp-gold-hover);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .sp-footer {
+      background: var(--sp-emerald-deep);
+      color: rgba(246, 239, 226, 0.82);
+      padding: 36px 0;
+    }
+
+    .sp-footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .sp-footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--sp-white);
+      font-family: var(--sp-font-serif-lat);
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+
+    .sp-footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .sp-footer-links a:hover {
+      color: #F4D8A3;
+    }
+
+    .sp-footer-copy {
+      font-size: 0.82rem;
+      opacity: 0.72;
+    }
+
+    /* =====================================================================
+       DRAWER (ORDER BAG), STORY MODAL & LIGHTBOX
+       ===================================================================== */
+    .sp-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 150;
+      background: rgba(14, 34, 32, 0.56);
+      backdrop-filter: blur(4px);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.28s var(--sp-ease), visibility 0.28s var(--sp-ease);
+    }
+
+    .sp-backdrop.is-open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .sp-drawer {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      inset-inline-end: 0;
+      z-index: 160;
+      width: 100%;
+      max-width: 430px;
+      background: var(--sp-white);
+      box-shadow: var(--sp-shadow-lg);
+      display: flex;
+      flex-direction: column;
+      transform: translateX(-104%);
+      transition: transform 0.36s var(--sp-ease);
+    }
+
+    html[dir="ltr"] .sp-drawer {
+      transform: translateX(104%);
+    }
+
+    .sp-drawer.is-open,
+    html[dir="ltr"] .sp-drawer.is-open {
+      transform: translateX(0);
+    }
+
+    .sp-drawer-head {
+      padding: 20px 22px;
+      border-bottom: 1px solid var(--sp-border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .sp-drawer-head h3 {
+      font-size: 1.35rem;
+      color: var(--sp-emerald-deep);
+    }
+
+    .sp-close-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--sp-border);
+      background: var(--sp-cream);
+      color: var(--sp-ink);
+      display: grid;
+      place-items: center;
+      transition: background-color 0.2s, border-color 0.2s;
+    }
+
+    .sp-close-btn:hover {
+      background: var(--sp-emerald-tint);
+      border-color: var(--sp-emerald);
+    }
+
+    .sp-drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .sp-empty-cart {
+      text-align: center;
+      padding: 46px 18px;
+      color: var(--sp-muted);
+    }
+
+    .sp-empty-cart svg {
+      color: var(--sp-border-strong);
+      margin: 0 auto 14px;
+    }
+
+    .sp-cart-item {
+      display: grid;
+      grid-template-columns: 68px 1fr;
+      gap: 14px;
+      padding: 12px;
+      background: var(--sp-cream);
+      border: 1px solid var(--sp-border);
+      border-radius: var(--sp-radius-sm);
+    }
+
+    .sp-cart-item img {
+      width: 68px;
+      height: 86px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .sp-cart-item-info {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .sp-cart-item-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--sp-emerald-deep);
+      line-height: 1.35;
+    }
+
+    .sp-cart-item-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .sp-qty {
+      display: inline-flex;
+      align-items: center;
+      background: var(--sp-white);
+      border: 1px solid var(--sp-border);
+      border-radius: var(--sp-radius-pill);
+      height: 30px;
+    }
+
+    .sp-qty button {
+      border: 0;
+      background: transparent;
+      width: 28px;
+      height: 100%;
+      font-weight: 800;
+      color: var(--sp-emerald-deep);
+    }
+
+    .sp-qty span {
+      min-width: 22px;
+      text-align: center;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .sp-cart-remove {
+      border: 0;
+      background: transparent;
+      color: var(--sp-subtle);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px;
+    }
+
+    .sp-cart-remove:hover {
+      color: #B42318;
+    }
+
+    .sp-cart-item-price {
+      font-weight: 800;
+      font-size: 0.92rem;
+      color: var(--sp-emerald);
+    }
+
+    .sp-order-note {
+      margin-top: 6px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--sp-border-strong);
+      display: grid;
+      gap: 10px;
+    }
+
+    .sp-order-note label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--sp-ink);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .sp-order-note input,
+    .sp-order-note select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--sp-border-strong);
+      background: var(--sp-white);
+      color: var(--sp-ink);
+      font-size: 0.9rem;
+    }
+
+    .sp-drawer-foot {
+      padding: 18px 22px 22px;
+      border-top: 1px solid var(--sp-border);
+      background: var(--sp-cream);
+      display: grid;
+      gap: 10px;
+    }
+
+    .sp-total-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      font-size: 0.96rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .sp-total-row strong {
+      font-size: 1.45rem;
+      color: var(--sp-emerald-deep);
+    }
+
+    .sp-drawer-subactions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    /* Story Preview Modal */
+    .sp-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 170;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.25s var(--sp-ease), visibility 0.25s var(--sp-ease);
+    }
+
+    .sp-modal.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .sp-modal-dialog {
+      width: 100%;
+      max-width: 820px;
+      max-height: 90vh;
+      overflow-y: auto;
+      background: var(--sp-white);
+      border-radius: var(--sp-radius-lg);
+      box-shadow: var(--sp-shadow-lg);
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      transform: translateY(16px) scale(0.98);
+      transition: transform 0.3s var(--sp-ease);
+    }
+
+    .sp-modal.is-open .sp-modal-dialog {
+      transform: translateY(0) scale(1);
+    }
+
+    .sp-modal-close {
+      position: absolute;
+      top: 14px;
+      inset-inline-end: 14px;
+      z-index: 5;
+    }
+
+    .sp-modal-media {
+      background: var(--sp-sky-tint);
+      display: flex;
+      flex-direction: column;
+      padding: 18px;
+      gap: 10px;
+    }
+
+    .sp-modal-main-img {
+      aspect-ratio: 3 / 3.9;
+      border-radius: var(--sp-radius-md);
+      overflow: hidden;
+      background: var(--sp-white);
+    }
+
+    .sp-modal-main-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .sp-modal-thumbs {
+      display: flex;
+      gap: 8px;
+    }
+
+    .sp-modal-thumbs button {
+      border: 2px solid transparent;
+      padding: 0;
+      border-radius: 10px;
+      overflow: hidden;
+      width: 58px;
+      height: 72px;
+      background: var(--sp-white);
+    }
+
+    .sp-modal-thumbs button.is-active {
+      border-color: var(--sp-emerald);
+    }
+
+    .sp-modal-thumbs img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .sp-modal-content {
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      justify-content: center;
+    }
+
+    .sp-modal-content h3 {
+      font-size: 1.7rem;
+      color: var(--sp-emerald-deep);
+    }
+
+    .sp-modal-content p {
+      color: var(--sp-muted);
+      font-size: 0.96rem;
+      line-height: 1.78;
+    }
+
+    .sp-modal-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 4px 0;
+    }
+
+    .sp-chip {
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: var(--sp-radius-pill);
+      background: var(--sp-cream);
+      border: 1px solid var(--sp-border);
+      color: var(--sp-emerald-deep);
+    }
+
+    /* Lightbox */
+    .sp-lightbox-dialog {
+      position: relative;
+      max-width: 720px;
+      width: 100%;
+      background: var(--sp-white);
+      border-radius: var(--sp-radius-lg);
+      overflow: hidden;
+      box-shadow: var(--sp-shadow-lg);
+      transform: scale(0.96);
+      transition: transform 0.28s var(--sp-ease);
+    }
+
+    .sp-modal.is-open .sp-lightbox-dialog {
+      transform: scale(1);
+    }
+
+    .sp-lightbox-dialog img {
+      width: 100%;
+      max-height: 72vh;
+      object-fit: cover;
+      background: var(--sp-cream);
+    }
+
+    .sp-lightbox-cap {
+      padding: 16px 22px;
+      font-weight: 600;
+      color: var(--sp-emerald-deep);
+      font-size: 0.95rem;
+      text-align: center;
+    }
+
+    /* Toast */
+    .sp-toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translate(-50%, 24px);
+      z-index: 220;
+      background: var(--sp-emerald-deep);
+      color: var(--sp-white);
+      padding: 12px 22px;
+      border-radius: var(--sp-radius-pill);
+      font-size: 0.9rem;
+      font-weight: 700;
+      box-shadow: var(--sp-shadow-lg);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s var(--sp-ease), transform 0.28s var(--sp-ease);
+      white-space: nowrap;
+      max-width: calc(100vw - 32px);
+      text-overflow: ellipsis;
+      overflow: hidden;
+    }
+
+    .sp-toast.is-show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    /* Reveal animation */
+    .sp-reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s var(--sp-ease), transform 0.65s var(--sp-ease);
+    }
+
+    .sp-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .sp-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    /* =====================================================================
+       RESPONSIVE BREAKPOINTS
+       ===================================================================== */
+    @media (max-width: 1024px) {
+      .sp-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      .sp-hero-copy {
+        max-width: 680px;
+      }
+      .sp-stories-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .sp-about-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+      .sp-about-note {
+        inset-inline-end: 8%;
+      }
+      .sp-contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .sp-collection-ribbon {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .sp-nav {
+        display: none;
+      }
+      .sp-menu-btn {
+        display: grid;
+      }
+      .sp-promise-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+      .sp-donate-impacts {
+        grid-template-columns: 1fr;
+      }
+      .sp-modal-dialog {
+        grid-template-columns: 1fr;
+      }
+      .sp-modal-main-img {
+        aspect-ratio: 4 / 3.6;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .sp-section {
+        padding: 64px 0;
+      }
+      .sp-container {
+        padding: 0 14px;
+      }
+      .sp-header {
+        --sp-header-h: 66px;
+      }
+      .sp-header-inner {
+        gap: 8px;
+      }
+      .sp-brand {
+        gap: 8px;
+        min-width: 0;
+      }
+      .sp-brand-mark {
+        width: 36px;
+        height: 36px;
+      }
+      .sp-brand-mark svg {
+        width: 22px;
+        height: 22px;
+      }
+      .sp-brand-name {
+        font-size: 1rem;
+        white-space: nowrap;
+      }
+      .sp-brand-sub {
+        display: none;
+      }
+      .sp-header-actions {
+        gap: 6px;
+      }
+      .sp-lang-btn {
+        font-size: 0.68rem;
+        padding: 5px 7px;
+      }
+      .sp-cart-btn,
+      .sp-menu-btn {
+        width: 36px;
+        height: 36px;
+      }
+      .sp-cart-badge {
+        top: -3px;
+        inset-inline-end: -3px;
+        min-width: 17px;
+        height: 17px;
+        font-size: 0.64rem;
+        padding: 0 4px;
+      }
+      .sp-stories-grid {
+        grid-template-columns: 1fr;
+      }
+      .sp-moments-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+      .sp-moment-tile,
+      .sp-moment-tile.is-wide {
+        grid-column: span 1;
+        aspect-ratio: 3 / 3.6;
+      }
+      .sp-moment-tile.is-wide:first-child {
+        grid-column: span 2;
+        aspect-ratio: 16 / 10;
+      }
+      .sp-contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .sp-ribbon-cta {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .sp-ribbon-price {
+        text-align: start;
+      }
+      .sp-about-note {
+        position: static;
+        max-width: none;
+        margin-top: 14px;
+      }
+      .sp-about-media {
+        flex-direction: column;
+        align-items: center;
+      }
+      .sp-hero-cta .sp-btn {
+        flex: 1;
+        min-width: 160px;
+      }
+      .sp-hero-caption {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="sp-root" id="sp-app">
+
+    <!-- Top Announcement Bar -->
+    <div class="sp-announcement" id="sp-announcement" data-i18n="announcement">
+      قصص السيرة النبوية للأطفال والناشئة (من 2 إلى 20 سنة) — <span>200 دج</span> فقط للقصة الواحدة
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="sp-header" id="sp-header">
+      <div class="sp-container sp-header-inner">
+        <a href="#sp-top" class="sp-brand" aria-label="Seerah Path">
+          <span class="sp-brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 32 32" fill="none">
+              <path d="M23.5 23.5A11.5 11.5 0 1 1 20.4 5.4a9.2 9.2 0 1 0 3.1 18.1Z" fill="#E7BE78" />
+              <path d="M9.5 24.5h13v-4.2c0-3.2-2.7-5.5-6.5-8.1-3.8 2.6-6.5 4.9-6.5 8.1v4.2Z" fill="#FAF6EF" />
+              <circle cx="16" cy="9.5" r="1.4" fill="#FAF6EF" />
+              <path d="M16 10.9v1.8" stroke="#FAF6EF" stroke-width="1.3" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="sp-brand-text">
+            <span class="sp-brand-name">Seerah Path</span>
+            <span class="sp-brand-sub" data-i18n="brandSub">خطى في درب السيرة</span>
+          </span>
+        </a>
+
+        <nav class="sp-nav" aria-label="Primary navigation">
+          <a href="#sp-stories" data-i18n="navStories">القصص</a>
+          <a href="#sp-moments" data-i18n="navMoments">لحظات القراءة</a>
+          <a href="#sp-about" data-i18n="navAbout">عن المشروع</a>
+          <a href="#sp-donate" data-i18n="navDonate">الدعم والتبرع</a>
+          <a href="#sp-contact" data-i18n="navContact">تواصل معنا</a>
+        </nav>
+
+        <div class="sp-header-actions">
+          <div class="sp-lang-switch" role="group" aria-label="Language switcher">
+            <button type="button" class="sp-lang-btn is-active" data-lang="ar" aria-pressed="true">AR</button>
+            <button type="button" class="sp-lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+            <button type="button" class="sp-lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+
+          <button type="button" class="sp-cart-btn" id="sp-cart-open" aria-label="Order bag">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+              <path d="M3 6h18" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <span class="sp-cart-badge" id="sp-cart-count">0</span>
+          </button>
+
+          <button type="button" class="sp-menu-btn" id="sp-menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="sp-mobile-nav">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="sp-mobile-nav" id="sp-mobile-nav">
+        <div class="sp-mobile-nav-inner">
+          <a href="#sp-stories" data-i18n="navStories">القصص</a>
+          <a href="#sp-moments" data-i18n="navMoments">لحظات القراءة</a>
+          <a href="#sp-about" data-i18n="navAbout">عن المشروع</a>
+          <a href="#sp-donate" data-i18n="navDonate">الدعم والتبرع</a>
+          <a href="#sp-faq" data-i18n="navFaq">الأسئلة الشائعة</a>
+          <a href="#sp-contact" data-i18n="navContact">تواصل معنا</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="sp-top">
+      <!-- Hero Section -->
+      <section class="sp-hero">
+        <div class="sp-container sp-hero-grid">
+          <div class="sp-hero-copy sp-reveal">
+            <div class="sp-hero-eyebrow" data-i18n="heroEyebrow">قصص مصوّرة · برفقة آدم وأنس</div>
+            <h1 class="sp-hero-title" data-i18n="heroTitle">رحلة دافئة في سيرة النبي محمد ﷺ لكل قلبٍ صغيرٍ وناشئ</h1>
+            <p class="sp-hero-lead" data-i18n="heroLead">
+              نقدّم قصصاً تربوية راقية ومحبّبة للطفل، تزرع محبة رسول الله ﷺ في قلوب الأبناء بهدوء وجمال — مصمّمة لتناسب العائلة كلها من عمر سنتين إلى 20 سنة، قراءةً رقميةً أو مطبوعة.
+            </p>
+            <div class="sp-hero-cta">
+              <a href="#sp-stories" class="sp-btn sp-btn-primary" data-i18n="heroCtaPrimary">تصفّح القصص</a>
+              <a href="#sp-donate" class="sp-btn sp-btn-outline" data-i18n="heroCtaSecondary">ادعم المشروع</a>
+            </div>
+            <div class="sp-hero-facts">
+              <span class="sp-hero-fact">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                <span data-i18n="factStories">3 قصص متوفرة</span>
+              </span>
+              <span class="sp-hero-fact">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                <span data-i18n="factAge">من 2 إلى 20 سنة</span>
+              </span>
+              <span class="sp-hero-fact">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 14.9 8.6 22 9.3l-5.3 4.7 1.6 7L12 17.3 5.7 21l1.6-7L2 9.3l7.1-.7L12 2z"/></svg>
+                <span data-i18n="factPrice">200 دج / قصة</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="sp-hero-visual sp-reveal">
+            <div class="sp-hero-frame">
+              <img data-img="heroMakkah" src="https://raw.githubusercontent.com/senademart/seerah-path/main/assets/hero-makkah.jpg" alt="Adam and Anes looking toward Makkah at golden hour" />
+              <div class="sp-hero-caption">
+                <span class="sp-hero-caption-text" data-i18n="heroCaption">آدم وأنس يتأملان طريق النور في رحلة السيرة</span>
+                <div class="sp-hero-price-tag">
+                  <strong><span data-price-unit>200</span> <span data-currency>دج</span></strong>
+                  <span data-i18n="perStory">للقصة</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Promise Strip -->
+      <div class="sp-promise-strip">
+        <div class="sp-container sp-promise-grid">
+          <div class="sp-promise-item">
+            <span class="sp-promise-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <div>
+              <h3 data-i18n="prom1Title">محتوى موثوق وآمن</h3>
+              <p data-i18n="prom1Desc">صياغة محترمة ومناسبة للأطفال واليافعين بعيداً عن التهويل أو التعقيد.</p>
+            </div>
+          </div>
+          <div class="sp-promise-item">
+            <span class="sp-promise-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </span>
+            <div>
+              <h3 data-i18n="prom2Title">جاهزة للقراءة العائلية</h3>
+              <p data-i18n="prom2Desc">تصميم هادئ ورسومات دافئة مريحة على الهاتف، التابلت، الحاسوب، والطباعة.</p>
+            </div>
+          </div>
+          <div class="sp-promise-item">
+            <span class="sp-promise-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </span>
+            <div>
+              <h3 data-i18n="prom3Title">سعر رمزي لكل بيت</h3>
+              <p data-i18n="prom3Desc">200 دج فقط للقصة الواحدة لتكون السيرة النبوية في متناول كل أسرة.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stories Catalog -->
+      <section class="sp-section sp-stories-section" id="sp-stories">
+        <div class="sp-container">
+          <div class="sp-section-head sp-reveal">
+            <div class="sp-eyebrow" data-i18n="storiesEyebrow">مكتبة القصص</div>
+            <h2 data-i18n="storiesTitle">مجموعة قصص السيرة النبوية</h2>
+            <p data-i18n="storiesLead">اختر القصة التي تود قراءتها مع أطفالك، وأضفها إلى حقيبة الطلب لإتمامها مباشرة عبر واتساب أو البريد الإلكتروني.</p>
+          </div>
+
+          <div class="sp-stories-grid" id="sp-stories-grid"></div>
+
+          <div class="sp-collection-ribbon sp-reveal">
+            <div>
+              <h3 data-i18n="bundleTitle">المجموعة الكاملة (3 قصص معاً)</h3>
+              <p data-i18n="bundleDesc">ابدأ رحلة السيرة كاملةً من المولد الشريف إلى نزول الوحي (3 × 200 دج).</p>
+            </div>
+            <div class="sp-ribbon-cta">
+              <div class="sp-ribbon-price">
+                <strong>600 <span data-currency>دج</span></strong>
+                <span data-i18n="bundleMath">3 قصص · 200 دج / قصة</span>
+              </div>
+              <button type="button" class="sp-btn sp-btn-gold" id="sp-add-all-btn" data-i18n="bundleCta">أضف المجموعة كاملة</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Family Reading Moments -->
+      <section class="sp-section sp-moments-section" id="sp-moments">
+        <div class="sp-container">
+          <div class="sp-section-head sp-reveal">
+            <div class="sp-eyebrow" data-i18n="momentsEyebrow">دفء القراءة المشتركة</div>
+            <h2 data-i18n="momentsTitle">لحظات تجمع العائلة حول السيرة</h2>
+            <p data-i18n="momentsLead">قبل النوم، في عطلة نهاية الأسبوع، أو على الشاشة والورق — كل قصة صُمّمت لتخلق حواراً هادئاً وذكرى جميلة بين الأهل وأبنائهم.</p>
+          </div>
+
+          <div class="sp-moments-grid" id="sp-moments-grid"></div>
+        </div>
+      </section>
+
+      <!-- About Seerah Path -->
+      <section class="sp-section sp-about-section" id="sp-about">
+        <div class="sp-container sp-about-grid">
+          <div class="sp-about-media sp-reveal">
+            <div class="sp-about-arch">
+              <img data-img="momentMomBoys" src="https://raw.githubusercontent.com/senademart/seerah-path/main/assets/moment-mom-boys.jpg" alt="Mother reading Seerah Path story with her two young sons" />
+            </div>
+            <div class="sp-about-note">
+              <strong data-i18n="aboutNoteTitle">من 2 إلى 20 سنة</strong>
+              <span data-i18n="aboutNoteText">أسلوب بسيط دافئ للصغار، ومعانٍ عميقة تلهم الناشئة والشباب.</span>
+            </div>
+          </div>
+
+          <div class="sp-about-copy sp-reveal">
+            <div class="sp-eyebrow" data-i18n="aboutEyebrow">عن Seerah Path</div>
+            <h2 data-i18n="aboutTitle">نروي السيرة بحبٍّ يليق بجمالها وبعقول أطفالنا</h2>
+            <p data-i18n="aboutP1">
+              وُلد مشروع Seerah Path من رغبة صادقة في تقديم سيرة النبي محمد ﷺ بلغة رقيقة وأسلوب راقٍ يجمع بين البساطة والجمال، بعيداً عن الأسلوب المملّ أو الألوان الصاخبة.
+            </p>
+            <p data-i18n="aboutP2">
+              من خلال رحلة الأخوين آدم وأنس مع والدتهما، يعيش الطفل والقارئ الناشئ محطات السيرة خطوةً بخطوة، ويتعلّم قيم الرحمة، الأمانة، الصدق، والتفكّر — بهدوء يلمس القلب ويبقى في الذاكرة.
+            </p>
+
+            <div class="sp-values-list">
+              <div class="sp-value-row">
+                <span class="sp-value-dot" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 14.5 9.2 22 12l-7.5 2.8L12 22l-2.5-7.2L2 12l7.5-2.8L12 2z"/></svg>
+                </span>
+                <div>
+                  <strong data-i18n="val1Title">هوية راقية ومحبّبة للطفل</strong>
+                  <span data-i18n="val1Desc">رسومات ناعمة مريحة للعين، تناسب الأطفال دون أن تفقد رقيّها أمام الأهل والناشئة.</span>
+                </div>
+              </div>
+              <div class="sp-value-row">
+                <span class="sp-value-dot" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-9-9.5C1.5 7.5 4.2 4 8 4c2 0 3.4 1.1 4 2.3C12.6 5.1 14 4 16 4c3.8 0 6.5 3.5 5 7.5-2 5-9 9.5-9 9.5Z"/></svg>
+                </span>
+                <div>
+                  <strong data-i18n="val2Title">تربية على المحبة والقدوة</strong>
+                  <span data-i18n="val2Desc">تركّز كل قصة على الدروس القلبية والسلوكية التي يحتاجها الأبناء في يومهم.</span>
+                </div>
+              </div>
+              <div class="sp-value-row">
+                <span class="sp-value-dot" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M2 12h20"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>
+                </span>
+                <div>
+                  <strong data-i18n="val3Title">قريبون من العائلات بثلاث لغات</strong>
+                  <span data-i18n="val3Desc">نتواصل معكم بالعربية والفرنسية والإنجليزية، ونستمر بإثراء السلسلة بدعمكم.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Support & Donations Section -->
+      <section class="sp-donate-section" id="sp-donate">
+        <div class="sp-container">
+          <div class="sp-donate-card sp-reveal">
+            <div class="sp-ornament" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 14.3 9.7 22 12l-7.7 2.3L12 22l-2.3-7.7L2 12l7.7-2.3L12 2z"/></svg>
+            </div>
+            <h2 data-i18n="donateTitle">ساهم في نشر درب السيرة</h2>
+            <p class="sp-donate-lead" data-i18n="donateLead">
+              مساهمتكم — مهما كانت بسيطة — تساعدنا على إعداد أجزاء جديدة مصوّرة، وتطوير النسخ العربية والفرنسية والإنجليزية، وإبقاء السعر رمزياً (200 دج) ليصل النور إلى أكبر عدد من البيوت.
+            </p>
+
+            <div class="sp-donate-impacts">
+              <div class="sp-impact-item">
+                <strong data-i18n="imp1Title">قصص ورسومات جديدة</strong>
+                <span data-i18n="imp1Desc">دعم إنتاج المحطات القادمة من السيرة النبوية بجودة فنية هادئة ومحبّبة.</span>
+              </div>
+              <div class="sp-impact-item">
+                <strong data-i18n="imp2Title">توسيع اللغات والترجمة</strong>
+                <span data-i18n="imp2Desc">توفير السلسلة بالعربية والفرنسية والإنجليزية لأبنائنا في كل مكان.</span>
+              </div>
+              <div class="sp-impact-item">
+                <strong data-i18n="imp3Title">إتاحة القراءة للجميع</strong>
+                <span data-i18n="imp3Desc">الحفاظ على سعر ميسّر لكل عائلة ومساندة إهداء القصص لمن يحتاجها.</span>
+              </div>
+            </div>
+
+            <div class="sp-donate-actions">
+              <a href="#" id="sp-donate-wa" class="sp-btn sp-btn-gold" target="_blank" rel="noopener noreferrer" data-i18n="donateWaBtn">التبرع عبر واتساب</a>
+              <a href="#" id="sp-donate-email" class="sp-btn sp-btn-light" data-i18n="donateEmailBtn">التبرع عبر البريد الإلكتروني</a>
+              <a href="https://www.instagram.com/seerah_path/" class="sp-btn sp-btn-ghost-light" target="_blank" rel="noopener noreferrer" data-i18n="donateIgBtn">تواصل عبر إنستغرام</a>
+            </div>
+
+            <p class="sp-donate-note" data-i18n="donateNote">
+              يتم التنسيق لجميع التبرعات والمساهمات مباشرةً عبر قنوات التواصل الرسمية (seerahpath@gmail.com أو واتساب).
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="sp-section sp-faq-section" id="sp-faq">
+        <div class="sp-container">
+          <div class="sp-section-head sp-reveal">
+            <div class="sp-eyebrow" data-i18n="faqEyebrow">الأسئلة الشائعة</div>
+            <h2 data-i18n="faqTitle">إجابات واضحة للأهل والقراء</h2>
+          </div>
+
+          <div class="sp-faq-list" id="sp-faq-list"></div>
+        </div>
+      </section>
+
+      <!-- Contact Cards -->
+      <section class="sp-contact-section" id="sp-contact">
+        <div class="sp-container">
+          <div class="sp-section-head sp-reveal">
+            <div class="sp-eyebrow" data-i18n="contactEyebrow">تواصل معنا</div>
+            <h2 data-i18n="contactTitle">يسعدنا استقبال طلباتكم وتساؤلاتكم ودعمكم</h2>
+            <p data-i18n="contactLead">اختر الوسيلة الأقرب إليك لطلب القصص، الاستفسار عن المشروع، أو التنسيق لمساهمة وتبرع.</p>
+          </div>
+
+          <div class="sp-contact-grid">
+            <div class="sp-contact-card">
+              <span class="sp-contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </span>
+              <strong data-i18n="cWaLabel">واتساب</strong>
+              <a href="https://wa.me/213551620055" target="_blank" rel="noopener noreferrer" class="sp-contact-value">+213 551 62 00 55</a>
+              <button type="button" class="sp-contact-copy" data-copy="+213551620055" data-i18n="copyBtn">نسخ</button>
+            </div>
+
+            <div class="sp-contact-card">
+              <span class="sp-contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </span>
+              <strong data-i18n="cEmailLabel">البريد الإلكتروني</strong>
+              <a href="mailto:seerahpath@gmail.com" class="sp-contact-value">seerahpath@gmail.com</a>
+              <button type="button" class="sp-contact-copy" data-copy="seerahpath@gmail.com" data-i18n="copyBtn">نسخ</button>
+            </div>
+
+            <a href="https://www.instagram.com/seerah_path/" target="_blank" rel="noopener noreferrer" class="sp-contact-card">
+              <span class="sp-contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>
+              </span>
+              <strong data-i18n="cIgLabel">إنستغرام</strong>
+              <span class="sp-contact-value">@seerah_path</span>
+            </a>
+
+            <a href="https://www.facebook.com/p/Seerah-Path-61572425247358/" target="_blank" rel="noopener noreferrer" class="sp-contact-card">
+              <span class="sp-contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </span>
+              <strong data-i18n="cFbLabel">فيسبوك</strong>
+              <span class="sp-contact-value">Seerah Path</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="sp-footer">
+      <div class="sp-container sp-footer-inner">
+        <div class="sp-footer-brand">
+          <svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M23.5 23.5A11.5 11.5 0 1 1 20.4 5.4a9.2 9.2 0 1 0 3.1 18.1Z" fill="#E7BE78" />
+            <path d="M9.5 24.5h13v-4.2c0-3.2-2.7-5.5-6.5-8.1-3.8 2.6-6.5 4.9-6.5 8.1v4.2Z" fill="#FAF6EF" />
+          </svg>
+          <span>Seerah Path</span>
+        </div>
+
+        <div class="sp-footer-links">
+          <a href="#sp-stories" data-i18n="navStories">القصص</a>
+          <a href="#sp-about" data-i18n="navAbout">عن المشروع</a>
+          <a href="#sp-donate" data-i18n="navDonate">الدعم والتبرع</a>
+          <a href="#sp-contact" data-i18n="navContact">تواصل معنا</a>
+        </div>
+
+        <div class="sp-footer-copy" data-i18n="footerCopy">© 2026 Seerah Path — جميع الحقوق محفوظة</div>
+      </div>
+    </footer>
+
+    <!-- Shared Backdrop -->
+    <div class="sp-backdrop" id="sp-backdrop"></div>
+
+    <!-- Slide-Over Cart / Order Drawer -->
+    <aside class="sp-drawer" id="sp-cart-drawer" aria-hidden="true" aria-label="Order bag">
+      <div class="sp-drawer-head">
+        <h3 data-i18n="cartTitle">حقيبة القصص</h3>
+        <button type="button" class="sp-close-btn" id="sp-cart-close" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div class="sp-drawer-body" id="sp-cart-body"></div>
+
+      <div class="sp-drawer-foot" id="sp-cart-foot">
+        <div class="sp-total-row">
+          <span data-i18n="cartTotal">المجموع</span>
+          <strong><span id="sp-cart-total">0</span> <span data-currency>دج</span></strong>
+        </div>
+        <a href="#" id="sp-checkout-wa" class="sp-btn sp-btn-primary" target="_blank" rel="noopener noreferrer" data-i18n="orderWaBtn">إتمام الطلب عبر واتساب</a>
+        <div class="sp-drawer-subactions">
+          <a href="#" id="sp-checkout-email" class="sp-btn sp-btn-outline sp-btn-sm" data-i18n="orderEmailBtn">عبر البريد</a>
+          <button type="button" id="sp-copy-order" class="sp-btn sp-btn-outline sp-btn-sm" data-i18n="copyOrderBtn">نسخ الطلب</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Story Detail Modal -->
+    <div class="sp-modal" id="sp-story-modal" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="sp-modal-dialog">
+        <button type="button" class="sp-close-btn sp-modal-close" id="sp-story-modal-close" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <div class="sp-modal-media">
+          <div class="sp-modal-main-img">
+            <img id="sp-modal-img" src="https://raw.githubusercontent.com/senademart/seerah-path/main/assets/story-1-ar.jpg" alt="Seerah Path story preview" />
+          </div>
+          <div class="sp-modal-thumbs" id="sp-modal-thumbs"></div>
+        </div>
+        <div class="sp-modal-content">
+          <div class="sp-eyebrow" id="sp-modal-eyebrow"></div>
+          <h3 id="sp-modal-title"></h3>
+          <p id="sp-modal-desc"></p>
+          <div class="sp-modal-chips" id="sp-modal-chips"></div>
+          <div class="sp-price" style="margin:6px 0 8px;">
+            <span id="sp-modal-price">200</span> <small data-currency>دج</small>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <button type="button" class="sp-btn sp-btn-primary" id="sp-modal-add" data-i18n="addToBag">أضف للحقيبة</button>
+            <a href="#" class="sp-btn sp-btn-outline" id="sp-modal-wa" target="_blank" rel="noopener noreferrer" data-i18n="directWaBtn">اطلب عبر واتساب</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery Lightbox Modal -->
+    <div class="sp-modal" id="sp-lightbox-modal" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="sp-lightbox-dialog">
+        <button type="button" class="sp-close-btn sp-modal-close" id="sp-lightbox-close" aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <img id="sp-lightbox-img" src="https://raw.githubusercontent.com/senademart/seerah-path/main/assets/hero-makkah.jpg" alt="Seerah Path reading moment" />
+        <div class="sp-lightbox-cap" id="sp-lightbox-cap"></div>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="sp-toast" id="sp-toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script>
+    /* =====================================================================
+       SEERAH PATH — Editable Config (Update image URLs here for Systeme.io)
+       ===================================================================== */
+    window.SEERAH_CONFIG = {
+      defaultLang: 'ar',
+      pricePerStory: 200,
+      currencyCode: 'DZD',
+      whatsappNumber: '213551620055',
+      email: 'seerahpath@gmail.com',
+      instagramUrl: 'https://www.instagram.com/seerah_path/',
+      facebookUrl: 'https://www.facebook.com/p/Seerah-Path-61572425247358/',
+      // Optional: paste your deployed Apps Script Web App URL (ends with /exec) for "seerah path sysio orders"
+      orderWebhookUrl: '',
+      images: {
+        heroMakkah: 'https://raw.githubusercontent.com/senademart/seerah-path/main/assets/hero-makkah.jpg',
+        story1Ar: 'https://raw.githubusercontent.com/senademart/seerah-path/main/assets/story-1-ar.jpg',
+        story1En: 'https://raw.githubusercontent.com/senademart/seerah-path/main/assets/story-1-en.jpg',
+        story1Print: 'https://raw.githubusercontent.com/senademart/seerah-path/main/assets/story-1-print.jpg',
+        story2Ar: 'https://raw.githubusercontent.com/senademart/seerah-path/main/assets/story-2-ar.jpg',
+        story3Ar: 'https://raw.githubusercontent.com/senademart/seerah-path/main/assets/story-3-ar.jpg',
+        momentBoyMulti: 'https://raw.githubusercontent.com/senademart/seerah-path/main/assets/moment-boy-multi.jpg',
+        momentBedtime: 'https://raw.githubusercontent.com/senademart/seerah-path/main/assets/moment-bedtime.jpg',
+        momentBrothers: 'https://raw.githubusercontent.com/senademart/seerah-path/main/assets/moment-brothers.jpg',
+        momentDad: 'https://raw.githubusercontent.com/senademart/seerah-path/main/assets/moment-dad.jpg',
+        momentMomBoys: 'https://raw.githubusercontent.com/senademart/seerah-path/main/assets/moment-mom-boys.jpg',
+        momentBoysTablet: 'https://raw.githubusercontent.com/senademart/seerah-path/main/assets/moment-boys-tablet.jpg'
+      }
+    };
+
+    const SP_STORIES = [
+      {
+        id: 'story-1',
+        num: { ar: 'القصة 01', fr: 'Histoire 01', en: 'Story 01' },
+        langBadge: { ar: 'عربي · إنجليزي', fr: 'AR · EN', en: 'AR · EN' },
+        title: {
+          ar: 'في رعاية الله: مولد النبي محمد ﷺ',
+          fr: "Sous la protection d'Allah : La naissance du Prophète Muhammad (paix et bénédictions sur lui)",
+          en: "Under Allah's Care: The Birth of Prophet Muhammad (PBUH)"
+        },
+        desc: {
+          ar: 'قصة دافئة تأخذ أطفالكم إلى لحظة مولد النور في مكة المكرمة، بأسلوب هادئ ورسومات ناعمة تعرّفهم بعناية الله وبركة النبي الكريم ﷺ.',
+          fr: 'Un récit tendre qui plonge vos enfants au moment béni de la naissance du Prophète Muhammad à La Mecque, avec des illustrations douces et apaisantes.',
+          en: "A gentle, beautifully illustrated story introducing children to the blessed birth of Prophet Muhammad (PBUH) in Makkah and Allah's loving care."
+        },
+        fullDesc: {
+          ar: 'في رحلة هادئة ومحبّبة برفقة آدم وأنس ووالدتهما، يكتشف الأطفال قصة مولد النبي محمد ﷺ في عام الفيل، وكيف أحاطه الله برعايته منذ لحظاته الأولى. متوفرة بغلافين عربي وإنجليزي، ومناسبة للقراءة الرقمية أو المطبوعة.',
+          fr: "Accompagnés d'Adam, d'Anes et de leur maman, les jeunes lecteurs découvrent la naissance du Prophète Muhammad et la protection divine dès ses premiers instants. Disponible en arabe et en anglais, en lecture numérique ou imprimée.",
+          en: "Joined by Adam, Anes, and their mother, young readers explore the story of the Prophet's birth (PBUH) and how Allah protected him from his very first moments. Available in both Arabic and English editions, ideal on screen or in print."
+        },
+        price: 200,
+        hasLangCoverToggle: true,
+        coverByLang: {
+          ar: 'story1Ar',
+          en: 'story1En'
+        },
+        gallery: ['story1Ar', 'story1En', 'story1Print']
+      },
+      {
+        id: 'story-2',
+        num: { ar: 'القصة 02', fr: 'Histoire 02', en: 'Story 02' },
+        langBadge: { ar: 'العربية', fr: 'Arabe', en: 'Arabic' },
+        title: {
+          ar: 'طفولة في رعاية الله: سنوات النشأة',
+          fr: "Une enfance sous la protection d'Allah : Les années de jeunesse",
+          en: "A Childhood Under Allah's Care: The Growing Years"
+        },
+        desc: {
+          ar: 'نتابع سنوات طفولة النبي ﷺ بين البادية ومكة، ونتعلّم معه معاني الصبر، اللطف، الأمانة، والثقة برعاية الله في كل خطوة.',
+          fr: "Suivez l'enfance du Prophète Muhammad entre le désert et La Mecque, en découvrant la patience, la douceur, l'honnêteté et la confiance en Allah.",
+          en: "Follow the childhood years of the Prophet (PBUH) between the desert and Makkah, discovering patience, kindness, honesty, and trust in Allah."
+        },
+        fullDesc: {
+          ar: 'استكمالاً للرحلة الإيمانية الأولى، يتعرّف الأطفال والناشئة على سنوات نشأة النبي ﷺ وأخلاقه الرفيعة التي ميّزته منذ صغره، بأسلوب قصصي دافئ يساعد الأهل على فتح حوارات تربوية جميلة مع أبنائهم.',
+          fr: "Dans la continuité du premier volume, ce récit raconte les années de formation du Prophète Muhammad et les nobles qualités qui l'ont distingué dès son plus jeune âge, idéal pour partager des échanges précieux en famille.",
+          en: "Continuing the journey from Book 1, this warm story shares the formative childhood years of the Prophet (PBUH) and the noble character that shone from his youth—crafted to spark meaningful family conversations."
+        },
+        price: 200,
+        hasLangCoverToggle: false,
+        coverByLang: { ar: 'story2Ar' },
+        gallery: ['story2Ar']
+      },
+      {
+        id: 'story-3',
+        num: { ar: 'القصة 03', fr: 'Histoire 03', en: 'Story 03' },
+        langBadge: { ar: 'العربية', fr: 'Arabe', en: 'Arabic' },
+        title: {
+          ar: 'رحلة البحث عن الحقيقة: نزول الوحي',
+          fr: 'La quête de la vérité : La révélation',
+          en: 'Journey in Search of Truth: The First Revelation'
+        },
+        desc: {
+          ar: 'حكاية مؤثرة عن تأمّل النبي ﷺ في غار حراء ونزول أول آية «اقرأ باسم ربك»، تفتح في قلب الطفل حبّ القراءة والتفكّر والبحث عن الحق.',
+          fr: "Un récit lumineux sur la méditation à la grotte de Hira et le premier verset « Lis au nom de ton Seigneur », inspirant l'amour du savoir et de la vérité.",
+          en: "A moving story about reflection in the Cave of Hira and the very first revelation—'Read in the name of your Lord'—nurturing curiosity and a love of truth."
+        },
+        fullDesc: {
+          ar: 'تأخذ هذه القصة القارئ في أجواء مكة وجبل النور، ليشهد لحظة نزول الوحي الأولى وما حملته من سكينة وهداية للعالمين، بأسلوب يجمع بين الجمال الأدبي والسهولة المناسبة للأطفال والناشئة من 2 إلى 20 سنة.',
+          fr: "Plongez dans l'atmosphère de La Mecque et du mont de la Lumière pour vivre le moment fondateur de la première révélation, raconté avec justesse et sensibilité pour les 2 à 20 ans.",
+          en: "Step into the serene atmosphere of Makkah and the Mount of Light to experience the first revelation and its timeless message of guidance, thoughtfully written for ages 2 to 20."
+        },
+        price: 200,
+        hasLangCoverToggle: false,
+        coverByLang: { ar: 'story3Ar' },
+        gallery: ['story3Ar']
+      }
+    ];
+
+    const SP_MOMENTS = [
+      {
+        img: 'momentBoyMulti',
+        wide: true,
+        caption: {
+          ar: 'على الكتاب المطبوع، التابلت، الهاتف أو الحاسوب — أينما كنتم',
+          fr: 'En version imprimée, sur tablette, téléphone ou ordinateur',
+          en: 'In print, on tablet, phone, or laptop — wherever you read'
+        }
+      },
+      {
+        img: 'momentBedtime',
+        wide: true,
+        caption: {
+          ar: 'حكاية ما قبل النوم التي تبعث السكينة في قلب الطفل',
+          fr: "L'histoire du soir qui apaise le cœur des enfants",
+          en: 'A gentle bedtime story that brings calm to little hearts'
+        }
+      },
+      {
+        img: 'momentBrothers',
+        wide: false,
+        caption: {
+          ar: 'الأخوة يتشاركون القراءة والابتسامة',
+          fr: 'Des frères réunis autour de la lecture',
+          en: 'Brothers sharing smiles over every page'
+        }
+      },
+      {
+        img: 'momentDad',
+        wide: false,
+        caption: {
+          ar: 'وقت جميل مع الأب لاكتشاف السيرة معاً',
+          fr: 'Un moment complice avec papa pour découvrir la Sîra',
+          en: 'Quality time exploring the Seerah with Dad'
+        }
+      },
+      {
+        img: 'momentBoysTablet',
+        wide: false,
+        caption: {
+          ar: 'قصص تجذب الأطفال بهدوء بعيداً عن الضوضاء',
+          fr: 'Des histoires calmes qui captivent naturellement',
+          en: 'Calm, thoughtful storytelling kids genuinely enjoy'
+        }
+      }
+    ];
+
+    const SP_I18N = {
+      ar: {
+        pageTitle: 'Seerah Path | قصص السيرة النبوية للأطفال والناشئة',
+        metaDesc: 'Seerah Path — قصص السيرة النبوية بأسلوب تربوي دافئ وراقٍ للأطفال والناشئة من عمر 2 إلى 20 سنة. 200 دج للقصة الواحدة.',
+        announcement: 'قصص السيرة النبوية للأطفال والناشئة (من 2 إلى 20 سنة) — <span>200 دج</span> فقط للقصة الواحدة',
+        brandSub: 'خطى في درب السيرة',
+        navStories: 'القصص',
+        navMoments: 'لحظات القراءة',
+        navAbout: 'عن المشروع',
+        navDonate: 'الدعم والتبرع',
+        navFaq: 'الأسئلة الشائعة',
+        navContact: 'تواصل معنا',
+        heroEyebrow: 'قصص مصوّرة · برفقة آدم وأنس',
+        heroTitle: 'رحلة دافئة في سيرة النبي محمد ﷺ لكل قلبٍ صغيرٍ وناشئ',
+        heroLead: 'نقدّم قصصاً تربوية راقية ومحبّبة للطفل، تزرع محبة رسول الله ﷺ في قلوب الأبناء بهدوء وجمال — مصمّمة لتناسب العائلة كلها من عمر سنتين إلى 20 سنة، قراءةً رقميةً أو مطبوعة.',
+        heroCtaPrimary: 'تصفّح القصص',
+        heroCtaSecondary: 'ادعم المشروع',
+        factStories: '3 قصص متوفرة',
+        factAge: 'من 2 إلى 20 سنة',
+        factPrice: '200 دج / قصة',
+        heroCaption: 'آدم وأنس يتأملان طريق النور في رحلة السيرة',
+        perStory: 'للقصة',
+        currency: 'دج',
+        prom1Title: 'محتوى موثوق وآمن',
+        prom1Desc: 'صياغة محترمة ومناسبة للأطفال واليافعين بعيداً عن التهويل أو التعقيد.',
+        prom2Title: 'جاهزة للقراءة العائلية',
+        prom2Desc: 'تصميم هادئ ورسومات دافئة مريحة على الهاتف، التابلت، الحاسوب، والطباعة.',
+        prom3Title: 'سعر رمزي لكل بيت',
+        prom3Desc: '200 دج فقط للقصة الواحدة لتكون السيرة النبوية في متناول كل أسرة.',
+        storiesEyebrow: 'مكتبة القصص',
+        storiesTitle: 'مجموعة قصص السيرة النبوية',
+        storiesLead: 'اختر القصة التي تود قراءتها مع أطفالك، وأضفها إلى حقيبة الطلب لإتمامها مباشرة عبر واتساب أو البريد الإلكتروني.',
+        ageTag: '2–20 سنة',
+        formatLabel: 'رقمي / قابل للطباعة',
+        addToBag: 'أضف للحقيبة',
+        previewLabel: 'عرض التفاصيل',
+        bundleTitle: 'المجموعة الكاملة (3 قصص معاً)',
+        bundleDesc: 'ابدأ رحلة السيرة كاملةً من المولد الشريف إلى نزول الوحي (3 × 200 دج).',
+        bundleMath: '3 قصص · 200 دج / قصة',
+        bundleCta: 'أضف المجموعة كاملة',
+        momentsEyebrow: 'دفء القراءة المشتركة',
+        momentsTitle: 'لحظات تجمع العائلة حول السيرة',
+        momentsLead: 'قبل النوم، في عطلة نهاية الأسبوع، أو على الشاشة والورق — كل قصة صُمّمت لتخلق حواراً هادئاً وذكرى جميلة بين الأهل وأبنائهم.',
+        aboutEyebrow: 'عن Seerah Path',
+        aboutTitle: 'نروي السيرة بحبٍّ يليق بجمالها وبعقول أطفالنا',
+        aboutP1: 'وُلد مشروع Seerah Path من رغبة صادقة في تقديم سيرة النبي محمد ﷺ بلغة رقيقة وأسلوب راقٍ يجمع بين البساطة والجمال، بعيداً عن الأسلوب المملّ أو الألوان الصاخبة.',
+        aboutP2: 'من خلال رحلة الأخوين آدم وأنس مع والدتهما، يعيش الطفل والقارئ الناشئ محطات السيرة خطوةً بخطوة، ويتعلّم قيم الرحمة، الأمانة، الصدق، والتفكّر — بهدوء يلمس القلب ويبقى في الذاكرة.',
+        aboutNoteTitle: 'من 2 إلى 20 سنة',
+        aboutNoteText: 'أسلوب بسيط دافئ للصغار، ومعانٍ عميقة تلهم الناشئة والشباب.',
+        val1Title: 'هوية راقية ومحبّبة للطفل',
+        val1Desc: 'رسومات ناعمة مريحة للعين، تناسب الأطفال دون أن تفقد رقيّها أمام الأهل والناشئة.',
+        val2Title: 'تربية على المحبة والقدوة',
+        val2Desc: 'تركّز كل قصة على الدروس القلبية والسلوكية التي يحتاجها الأبناء في يومهم.',
+        val3Title: 'قريبون من العائلات بثلاث لغات',
+        val3Desc: 'نتواصل معكم بالعربية والفرنسية والإنجليزية، ونستمر بإثراء السلسلة بدعمكم.',
+        donateTitle: 'ساهم في نشر درب السيرة',
+        donateLead: 'مساهمتكم — مهما كانت بسيطة — تساعدنا على إعداد أجزاء جديدة مصوّرة، وتطوير النسخ العربية والفرنسية والإنجليزية، وإبقاء السعر رمزياً (200 دج) ليصل النور إلى أكبر عدد من البيوت.',
+        imp1Title: 'قصص ورسومات جديدة',
+        imp1Desc: 'دعم إنتاج المحطات القادمة من السيرة النبوية بجودة فنية هادئة ومحبّبة.',
+        imp2Title: 'توسيع اللغات والترجمة',
+        imp2Desc: 'توفير السلسلة بالعربية والفرنسية والإنجليزية لأبنائنا في كل مكان.',
+        imp3Title: 'إتاحة القراءة للجميع',
+        imp3Desc: 'الحفاظ على سعر ميسّر لكل عائلة ومساندة إهداء القصص لمن يحتاجها.',
+        donateWaBtn: 'التبرع عبر واتساب',
+        donateEmailBtn: 'التبرع عبر البريد الإلكتروني',
+        donateIgBtn: 'تواصل عبر إنستغرام',
+        donateNote: 'يتم التنسيق لجميع التبرعات والمساهمات مباشرةً عبر قنوات التواصل الرسمية (seerahpath@gmail.com أو واتساب).',
+        faqEyebrow: 'الأسئلة الشائعة',
+        faqTitle: 'إجابات واضحة للأهل والقراء',
+        contactEyebrow: 'تواصل معنا',
+        contactTitle: 'يسعدنا استقبال طلباتكم وتساؤلاتكم ودعمكم',
+        contactLead: 'اختر الوسيلة الأقرب إليك لطلب القصص، الاستفسار عن المشروع، أو التنسيق لمساهمة وتبرع.',
+        cWaLabel: 'واتساب',
+        cEmailLabel: 'البريد الإلكتروني',
+        cIgLabel: 'إنستغرام',
+        cFbLabel: 'فيسبوك',
+        copyBtn: 'نسخ',
+        footerCopy: '© 2026 Seerah Path — جميع الحقوق محفوظة',
+        cartTitle: 'حقيبة القصص',
+        cartEmpty: 'حقيبتك فارغة حالياً. أضف قصة أو أكثر للبدء.',
+        cartTotal: 'المجموع',
+        orderWaBtn: 'إتمام الطلب عبر واتساب',
+        orderEmailBtn: 'عبر البريد',
+        copyOrderBtn: 'نسخ الطلب',
+        directWaBtn: 'اطلب عبر واتساب',
+        noteNameLabel: 'الاسم (اختياري)',
+        noteNamePh: 'مثال: أم آدم',
+        notePrefLabel: 'اللغة / الملاحظات (اختياري)',
+        notePrefPh: 'عربي / إنجليزي / استفسار...',
+        removeLabel: 'حذف',
+        toastAdded: 'تمت إضافة القصة إلى الحقيبة',
+        toastBundleAdded: 'تمت إضافة القصص الثلاث (600 دج)',
+        toastCopied: 'تم النسخ بنجاح',
+        toastEmptyCart: 'أضف قصة واحدة على الأقل أولاً',
+        faqs: [
+          {
+            q: 'ما هو العمر المناسب لقصص Seerah Path؟',
+            a: 'صُمّمت القصص لتناسب الأطفال والناشئة من عمر سنتين إلى 20 سنة: الصغار يستمتعون بالقراءة مع الأهل والرسومات الدافئة، والناشئة يتعمّقون في معاني السيرة ودروسها القيّمة.'
+          },
+          {
+            q: 'كم سعر القصة الواحدة وكيف أطلبها؟',
+            a: 'سعر كل قصة هو 200 دج فقط (أو 600 دج للمجموعة الكاملة المكوّنة من 3 قصص). يمكنك إضافتها إلى الحقيبة وإرسال طلبك مباشرةً عبر واتساب أو البريد الإلكتروني seerahpath@gmail.com.'
+          },
+          {
+            q: 'هل يمكن قراءة القصص على الهاتف والتابلت أم طباعتها؟',
+            a: 'نعم، القصص مصمّمة لتكون مريحة وواضحة على الهاتف، الجهاز اللوحي (التابلت)، الحاسوب، كما أنها مناسبة للطباعة المنزلية أو القراءة الورقية.'
+          },
+          {
+            q: 'كيف يمكنني التبرع أو دعم مشروع Seerah Path؟',
+            a: 'كل تبرع أو دعم يتم بالتواصل المباشر معنا عبر واتساب (+213 551 62 00 55)، البريد الإلكتروني (seerahpath@gmail.com)، إنستغرام، أو فيسبوك وسنرد عليك بكل التفاصيل بكل امتنان.'
+          }
+        ]
+      },
+      fr: {
+        pageTitle: 'Seerah Path | Histoires de la Sîra pour enfants et jeunes',
+        metaDesc: 'Seerah Path — Histoires de la Sîra du Prophète Muhammad (PBSL) pour enfants et jeunes de 2 à 20 ans. 200 DA par histoire.',
+        announcement: 'Histoires de la Sîra pour enfants et jeunes (2 à 20 ans) — <span>200 DA</span> seulement par histoire',
+        brandSub: 'Sur le chemin de la Sîra',
+        navStories: 'Histoires',
+        navMoments: 'Moments de lecture',
+        navAbout: 'À propos',
+        navDonate: 'Soutenir',
+        navFaq: 'FAQ',
+        navContact: 'Contact',
+        heroEyebrow: 'Histoires illustrées · Avec Adam & Anes',
+        heroTitle: 'Un doux voyage dans la vie du Prophète Muhammad (PBSL)',
+        heroLead: "Des récits éducatifs, raffinés et chaleureux qui font aimer le Prophète (PBSL) aux plus jeunes comme aux ados — pensés pour toute la famille de 2 à 20 ans, en lecture numérique ou imprimée.",
+        heroCtaPrimary: 'Découvrir les histoires',
+        heroCtaSecondary: 'Faire un don',
+        factStories: '3 histoires disponibles',
+        factAge: 'De 2 à 20 ans',
+        factPrice: '200 DA / histoire',
+        heroCaption: 'Adam et Anes contemplent le chemin de lumière',
+        perStory: "l'histoire",
+        currency: 'DA',
+        prom1Title: 'Contenu authentique & doux',
+        prom1Desc: 'Un récit respectueux, fidèle et adapté aux enfants comme aux jeunes.',
+        prom2Title: 'Pensé pour la famille',
+        prom2Desc: 'Agréable à lire sur téléphone, tablette, ordinateur ou sur papier.',
+        prom3Title: 'Prix accessible à tous',
+        prom3Desc: '200 DA seulement par histoire pour entrer dans chaque foyer.',
+        storiesEyebrow: 'Bibliothèque',
+        storiesTitle: 'Notre collection de la Sîra',
+        storiesLead: 'Choisissez les histoires à partager avec vos enfants et finalisez votre commande directement par WhatsApp ou e-mail.',
+        ageTag: '2–20 ans',
+        formatLabel: 'Numérique / Imprimable',
+        addToBag: 'Ajouter au panier',
+        previewLabel: 'Voir les détails',
+        bundleTitle: 'Collection complète (3 histoires)',
+        bundleDesc: 'Toute la série, de la naissance bénie à la première révélation (3 × 200 DA).',
+        bundleMath: '3 histoires · 200 DA / unité',
+        bundleCta: 'Ajouter les 3 histoires',
+        momentsEyebrow: 'Lecture en famille',
+        momentsTitle: 'Des instants précieux autour de la Sîra',
+        momentsLead: "Avant de dormir, le week-end ou sur l'écran — chaque histoire crée un dialogue apaisant et de beaux souvenirs entre parents et enfants.",
+        aboutEyebrow: 'À propos de Seerah Path',
+        aboutTitle: 'Raconter la Sîra avec douceur, élégance et amour',
+        aboutP1: "Seerah Path est né d'une envie sincère : transmettre la vie du Prophète Muhammad (PBSL) dans une langue simple, élégante et chaleureuse, loin des styles bruyants ou ennuyeux.",
+        aboutP2: "Aux côtés d'Adam, d'Anes et de leur maman, chaque jeune lecteur découvre pas à pas les valeurs de miséricorde, d'honnêteté, de patience et de réflexion.",
+        aboutNoteTitle: 'De 2 à 20 ans',
+        aboutNoteText: 'Doux et accessible pour les tout-petits, profond et inspirant pour les jeunes.',
+        val1Title: 'Un univers raffiné et enfantin',
+        val1Desc: 'Des illustrations tendres et apaisantes qui plaisent autant aux enfants qu’aux parents.',
+        val2Title: 'Éduquer par l’amour et l’exemple',
+        val2Desc: 'Chaque histoire met en lumière des valeurs concrètes pour le quotidien.',
+        val3Title: 'Présent en trois langues',
+        val3Desc: 'À votre écoute en arabe, français et anglais pour accompagner chaque famille.',
+        donateTitle: 'Soutenez le chemin de la Sîra',
+        donateLead: 'Votre soutien — même modeste — nous aide à créer de nouvelles histoires illustrées, enrichir les éditions AR / FR / EN et garder un prix accessible (200 DA).',
+        imp1Title: 'Nouvelles histoires illustrées',
+        imp1Desc: 'Produire les prochains chapitres de la Sîra avec la même exigence artistique.',
+        imp2Title: 'Traductions AR / FR / EN',
+        imp2Desc: 'Rendre ces récits accessibles aux familles arabophones, francophones et anglophones.',
+        imp3Title: 'Accessible à chaque foyer',
+        imp3Desc: 'Maintenir un tarif solidaire de 200 DA et offrir des histoires à ceux qui en ont besoin.',
+        donateWaBtn: 'Soutenir via WhatsApp',
+        donateEmailBtn: 'Soutenir par e-mail',
+        donateIgBtn: 'Écrire sur Instagram',
+        donateNote: 'Tous les dons sont organisés directement via nos contacts officiels (seerahpath@gmail.com ou WhatsApp).',
+        faqEyebrow: 'Questions fréquentes',
+        faqTitle: 'Tout savoir avant de commander',
+        contactEyebrow: 'Contact',
+        contactTitle: 'Une commande, une question ou un don ?',
+        contactLead: 'Écrivez-nous directement via le canal qui vous convient le mieux.',
+        cWaLabel: 'WhatsApp',
+        cEmailLabel: 'E-mail',
+        cIgLabel: 'Instagram',
+        cFbLabel: 'Facebook',
+        copyBtn: 'Copier',
+        footerCopy: '© 2026 Seerah Path — Tous droits réservés',
+        cartTitle: 'Votre panier',
+        cartEmpty: 'Votre panier est vide. Ajoutez une histoire pour commencer.',
+        cartTotal: 'Total',
+        orderWaBtn: 'Commander sur WhatsApp',
+        orderEmailBtn: 'Par e-mail',
+        copyOrderBtn: 'Copier',
+        directWaBtn: 'Commander sur WhatsApp',
+        noteNameLabel: 'Votre nom (optionnel)',
+        noteNamePh: 'Ex. : Oum Adam',
+        notePrefLabel: 'Langue / note (optionnel)',
+        notePrefPh: 'Arabe / Anglais / question...',
+        removeLabel: 'Retirer',
+        toastAdded: 'Histoire ajoutée au panier',
+        toastBundleAdded: 'Les 3 histoires ont été ajoutées (600 DA)',
+        toastCopied: 'Copié avec succès',
+        toastEmptyCart: "Ajoutez d'abord au moins une histoire",
+        faqs: [
+          {
+            q: 'À quel âge s’adressent les histoires Seerah Path ?',
+            a: 'De 2 à 20 ans : les plus petits profitent des illustrations douces avec leurs parents, tandis que les plus grands approfondissent les leçons et les valeurs de la Sîra.'
+          },
+          {
+            q: 'Quel est le prix et comment commander ?',
+            a: 'Chaque histoire coûte 200 DA (600 DA pour les 3 histoires). Ajoutez-les au panier puis envoyez votre commande en un clic via WhatsApp ou par e-mail (seerahpath@gmail.com).'
+          },
+          {
+            q: 'Peut-on lire sur téléphone, tablette ou imprimer ?',
+            a: 'Oui, la mise en page est conçue pour une lecture confortable sur smartphone, tablette, ordinateur, et se prête également très bien à l’impression.'
+          },
+          {
+            q: 'Comment faire un don pour soutenir le projet ?',
+            a: 'Les dons se font directement en nous contactant par WhatsApp (+213 551 62 00 55), par e-mail (seerahpath@gmail.com), sur Instagram ou sur Facebook.'
+          }
+        ]
+      },
+      en: {
+        pageTitle: 'Seerah Path | Classy Seerah Stories for Kids & Youth',
+        metaDesc: 'Seerah Path — Warm, classy stories about Prophet Muhammad (PBUH) for children and youth aged 2 to 20. 200 DA per story.',
+        announcement: 'Seerah stories for kids & youth (ages 2 to 20) • Only <span>200 DA</span> per story',
+        brandSub: 'Walking the Seerah',
+        navStories: 'Stories',
+        navMoments: 'Reading Moments',
+        navAbout: 'About',
+        navDonate: 'Donate',
+        navFaq: 'FAQ',
+        navContact: 'Contact',
+        heroEyebrow: 'Illustrated Stories · With Adam & Anes',
+        heroTitle: 'A gentle journey through the life of Prophet Muhammad (PBUH)',
+        heroLead: 'Warm, classy storytelling crafted to nurture love for the Prophet (PBUH) in young hearts — thoughtfully made for the whole family from ages 2 to 20, on screen or in print.',
+        heroCtaPrimary: 'Explore Stories',
+        heroCtaSecondary: 'Support Our Mission',
+        factStories: '3 stories available',
+        factAge: 'Ages 2 to 20',
+        factPrice: '200 DA / story',
+        heroCaption: 'Adam & Anes looking toward the path of light',
+        perStory: 'per story',
+        currency: 'DA',
+        prom1Title: 'Authentic & gentle',
+        prom1Desc: 'Respectful, child-safe storytelling faithful to the beauty of the Seerah.',
+        prom2Title: 'Made for family time',
+        prom2Desc: 'Comfortable to read on phone, tablet, laptop, or printed at home.',
+        prom3Title: 'Accessible to every home',
+        prom3Desc: 'Just 200 DA per story so every family can share the Seerah.',
+        storiesEyebrow: 'Story Library',
+        storiesTitle: 'The Seerah Story Collection',
+        storiesLead: 'Choose the stories you would like to share with your children and complete your order directly via WhatsApp or email.',
+        ageTag: 'Ages 2–20',
+        formatLabel: 'Digital / Printable',
+        addToBag: 'Add to Bag',
+        previewLabel: 'View details',
+        bundleTitle: 'Complete 3-Story Collection',
+        bundleDesc: 'Start the whole journey from the blessed birth to the first revelation (3 × 200 DA).',
+        bundleMath: '3 stories · 200 DA each',
+        bundleCta: 'Add All 3 Stories',
+        momentsEyebrow: 'Shared Reading',
+        momentsTitle: 'Warm moments that bring families closer',
+        momentsLead: 'At bedtime, on weekends, or curled up together — every story invites calm conversation and lasting memories.',
+        aboutEyebrow: 'About Seerah Path',
+        aboutTitle: 'Sharing the Seerah with warmth, grace, and wonder',
+        aboutP1: 'Seerah Path began with a heartfelt wish: to introduce the life of Prophet Muhammad (PBUH) in gentle, classy storytelling that feels calm and inviting for children and parents alike.',
+        aboutP2: 'Through the eyes of brothers Adam and Anes with their mother, young readers experience key moments of the Seerah step by step—learning mercy, honesty, patience, and reflection.',
+        aboutNoteTitle: 'Ages 2 to 20',
+        aboutNoteText: 'Gentle enough for toddlers, thoughtful enough to inspire youth.',
+        val1Title: 'Kid-friendly yet refined',
+        val1Desc: 'Soft, calming artwork designed to delight children while pleasing parents’ eyes.',
+        val2Title: 'Built on love & character',
+        val2Desc: 'Each story gently highlights timeless values kids can live by every day.',
+        val3Title: 'Here for you in 3 languages',
+        val3Desc: 'We support families in Arabic, French, and English as the series continues to grow.',
+        donateTitle: 'Help us keep the Seerah shining',
+        donateLead: 'Every contribution—big or small—helps us create new illustrated chapters, expand AR / FR / EN editions, and keep prices gentle (200 DA) for every family.',
+        imp1Title: 'New illustrated chapters',
+        imp1Desc: 'Fund upcoming stories from the Seerah crafted with calm, high-quality art.',
+        imp2Title: 'AR / FR / EN editions',
+        imp2Desc: 'Grow multilingual stories so more children worldwide can read along.',
+        imp3Title: 'Accessible for every home',
+        imp3Desc: 'Keep each story affordable at 200 DA and help gift stories to families in need.',
+        donateWaBtn: 'Donate via WhatsApp',
+        donateEmailBtn: 'Donate via Email',
+        donateIgBtn: 'Message on Instagram',
+        donateNote: 'All donations are arranged directly through our official contacts (seerahpath@gmail.com or WhatsApp).',
+        faqEyebrow: 'FAQ',
+        faqTitle: 'Helpful answers for parents & readers',
+        contactEyebrow: 'Contact',
+        contactTitle: 'Orders, questions, or donations — reach out anytime',
+        contactLead: 'Choose whichever channel works best for you and we will reply warmly.',
+        cWaLabel: 'WhatsApp',
+        cEmailLabel: 'Email',
+        cIgLabel: 'Instagram',
+        cFbLabel: 'Facebook',
+        copyBtn: 'Copy',
+        footerCopy: '© 2026 Seerah Path — All rights reserved',
+        cartTitle: 'Your Story Bag',
+        cartEmpty: 'Your bag is empty. Add a story to get started.',
+        cartTotal: 'Total',
+        orderWaBtn: 'Order via WhatsApp',
+        orderEmailBtn: 'Via Email',
+        copyOrderBtn: 'Copy order',
+        directWaBtn: 'Order on WhatsApp',
+        noteNameLabel: 'Your name (optional)',
+        noteNamePh: 'e.g. Umm Adam',
+        notePrefLabel: 'Language / note (optional)',
+        notePrefPh: 'Arabic / English / question...',
+        removeLabel: 'Remove',
+        toastAdded: 'Story added to your bag',
+        toastBundleAdded: 'All 3 stories added (600 DA)',
+        toastCopied: 'Copied to clipboard',
+        toastEmptyCart: 'Please add at least one story first',
+        faqs: [
+          {
+            q: 'What ages are Seerah Path stories made for?',
+            a: 'They are designed for ages 2 to 20: younger children love the gentle artwork during parent read-alouds, while older kids and youth appreciate the deeper reflections and values.'
+          },
+          {
+            q: 'How much is each story and how do I order?',
+            a: 'Each story is 200 DA (600 DA for all 3 stories). Simply add your picks to the bag and send your order directly via WhatsApp or email (seerahpath@gmail.com).'
+          },
+          {
+            q: 'Can we read on a phone, tablet, or printed copy?',
+            a: 'Yes! Every story is styled cleanly for phones, tablets, laptops, and also works wonderfully for printed reading.'
+          },
+          {
+            q: 'How can I donate to support Seerah Path?',
+            a: 'All donations are coordinated directly via our official contacts: WhatsApp (+213 551 62 00 55), email (seerahpath@gmail.com), Instagram, or Facebook.'
+          }
+        ]
+      }
+    };
+
+    /* State */
+    const state = {
+      lang: (() => {
+        try {
+          const saved = localStorage.getItem('sp_lang');
+          return (saved && SP_I18N[saved]) ? saved : window.SEERAH_CONFIG.defaultLang;
+        } catch (e) {
+          return window.SEERAH_CONFIG.defaultLang;
+        }
+      })(),
+      cart: (() => {
+        try {
+          return JSON.parse(localStorage.getItem('sp_cart') || '[]');
+        } catch (e) {
+          return [];
+        }
+      })(),
+      story1Cover: 'ar',
+      activeModalStory: null,
+      openFaq: 0
+    };
+
+    const $ = (sel) => document.querySelector(sel);
+    const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+    const imgSrc = (key) => window.SEERAH_CONFIG.images[key] || '';
+    const t = (key) => (SP_I18N[state.lang] && SP_I18N[state.lang][key]) || SP_I18N.ar[key] || '';
+
+    function saveCart() {
+      try { localStorage.setItem('sp_cart', JSON.stringify(state.cart)); } catch (e) {}
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const el = $('#sp-toast');
+      el.textContent = msg;
+      el.classList.add('is-show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('is-show'), 2500);
+    }
+
+    function copyText(value) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(value).then(() => showToast(t('toastCopied'))).catch(() => fallbackCopy(value));
+      } else {
+        fallbackCopy(value);
+      }
+    }
+
+    function fallbackCopy(value) {
+      const ta = document.createElement('textarea');
+      ta.value = value;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      showToast(t('toastCopied'));
+    }
+
+    /* Bind configured images */
+    function bindStaticImages() {
+      $$('[data-img]').forEach((img) => {
+        const key = img.getAttribute('data-img');
+        if (imgSrc(key)) img.src = imgSrc(key);
+      });
+    }
+
+    /* Render Stories */
+    function renderStories() {
+      const grid = $('#sp-stories-grid');
+      const cur = t('currency');
+      grid.innerHTML = SP_STORIES.map((s) => {
+        const coverKey = s.hasLangCoverToggle
+          ? (state.story1Cover === 'en' ? s.coverByLang.en : s.coverByLang.ar)
+          : s.coverByLang.ar;
+        const coverToggleHtml = s.hasLangCoverToggle ? `
+          <div class="sp-cover-toggle" role="group" aria-label="Cover language">
+            <button type="button" data-cover-lang="ar" class="${state.story1Cover === 'ar' ? 'is-active' : ''}">AR</button>
+            <button type="button" data-cover-lang="en" class="${state.story1Cover === 'en' ? 'is-active' : ''}">EN</button>
+          </div>` : '';
+
+        return `
+          <article class="sp-story-card sp-reveal is-visible">
+            <div class="sp-story-media" data-open-story="${s.id}">
+              <span class="sp-story-num">${s.num[state.lang]}</span>
+              <img src="${imgSrc(coverKey)}" alt="${s.title[state.lang].replace(/<[^>]+>/g,'')}" />
+              ${coverToggleHtml}
+            </div>
+            <div class="sp-story-body">
+              <div class="sp-story-meta">
+                <span>${t('ageTag')}</span>
+                <span class="sp-story-lang-tag">${s.langBadge[state.lang]}</span>
+              </div>
+              <h3 class="sp-story-title">${s.title[state.lang]}</h3>
+              <p class="sp-story-desc">${s.desc[state.lang]}</p>
+              <div class="sp-story-footer">
+                <div class="sp-story-price-row">
+                  <span class="sp-price">${s.price} <small>${cur}</small></span>
+                  <span class="sp-story-format">${t('formatLabel')}</span>
+                </div>
+                <div class="sp-story-actions">
+                  <button type="button" class="sp-btn sp-btn-primary sp-btn-sm" data-add-story="${s.id}">${t('addToBag')}</button>
+                  <button type="button" class="sp-icon-btn" data-open-story="${s.id}" aria-label="${t('previewLabel')}">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('[data-cover-lang]').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          state.story1Cover = btn.getAttribute('data-cover-lang');
+          renderStories();
+        });
+      });
+
+      grid.querySelectorAll('[data-add-story]').forEach((btn) => {
+        btn.addEventListener('click', () => addToCart(btn.getAttribute('data-add-story')));
+      });
+
+      grid.querySelectorAll('[data-open-story]').forEach((el) => {
+        el.addEventListener('click', () => openStoryModal(el.getAttribute('data-open-story')));
+      });
+    }
+
+    /* Render Reading Moments */
+    function renderMoments() {
+      const grid = $('#sp-moments-grid');
+      grid.innerHTML = SP_MOMENTS.map((m, idx) => `
+        <button type="button" class="sp-moment-tile ${m.wide ? 'is-wide' : ''} sp-reveal is-visible" data-moment="${idx}">
+          <img src="${imgSrc(m.img)}" alt="${m.caption[state.lang]}" />
+          <span class="sp-moment-caption">${m.caption[state.lang]}</span>
+        </button>
+      `).join('');
+
+      grid.querySelectorAll('[data-moment]').forEach((btn) => {
+        btn.addEventListener('click', () => openLightbox(Number(btn.getAttribute('data-moment'))));
+      });
+    }
+
+    /* Render FAQ */
+    function renderFaq() {
+      const list = $('#sp-faq-list');
+      const items = SP_I18N[state.lang].faqs;
+      list.innerHTML = items.map((item, idx) => `
+        <div class="sp-faq-item ${state.openFaq === idx ? 'is-open' : ''}">
+          <button type="button" class="sp-faq-trigger" data-faq="${idx}" aria-expanded="${state.openFaq === idx}">
+            <span>${item.q}</span>
+            <span class="sp-faq-icon" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </button>
+          <div class="sp-faq-panel">
+            <div class="sp-faq-panel-inner">
+              <p>${item.a}</p>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      list.querySelectorAll('[data-faq]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const i = Number(btn.getAttribute('data-faq'));
+          state.openFaq = state.openFaq === i ? -1 : i;
+          renderFaq();
+        });
+      });
+    }
+
+    /* Cart logic */
+    function getCartCount() {
+      return state.cart.reduce((sum, item) => sum + item.qty, 0);
+    }
+
+    function getCartTotal() {
+      return state.cart.reduce((sum, item) => {
+        const story = SP_STORIES.find((s) => s.id === item.id);
+        return sum + (story ? story.price * item.qty : 0);
+      }, 0);
+    }
+
+    function bumpBadge() {
+      const badge = $('#sp-cart-count');
+      badge.classList.remove('is-bump');
+      void badge.offsetWidth;
+      badge.classList.add('is-bump');
+      setTimeout(() => badge.classList.remove('is-bump'), 250);
+    }
+
+    function addToCart(storyId, silent = false) {
+      const existing = state.cart.find((i) => i.id === storyId);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        state.cart.push({ id: storyId, qty: 1 });
+      }
+      saveCart();
+      renderCart();
+      bumpBadge();
+      if (!silent) showToast(t('toastAdded'));
+    }
+
+    function addAllStories() {
+      SP_STORIES.forEach((s) => {
+        if (!state.cart.find((i) => i.id === s.id)) {
+          state.cart.push({ id: s.id, qty: 1 });
+        }
+      });
+      saveCart();
+      renderCart();
+      bumpBadge();
+      showToast(t('toastBundleAdded'));
+      openDrawer();
+    }
+
+    function buildOrderSummary() {
+      const cur = t('currency');
+      const nameVal = ($('#sp-note-name') && $('#sp-note-name').value.trim()) || '';
+      const prefVal = ($('#sp-note-pref') && $('#sp-note-pref').value.trim()) || '';
+      const lines = state.cart.map((item) => {
+        const s = SP_STORIES.find((x) => x.id === item.id);
+        return s ? `• ${s.title[state.lang]} × ${item.qty} = ${s.price * item.qty} ${cur}` : '';
+      }).filter(Boolean);
+      const total = getCartTotal();
+
+      const header = {
+        ar: 'السلام عليكم، أود طلب قصص Seerah Path:',
+        fr: 'Bonjour, je souhaite commander les histoires Seerah Path :',
+        en: 'Hello, I would like to order these Seerah Path stories:'
+      }[state.lang];
+
+      const totalLine = `${t('cartTotal')}: ${total} ${cur}`;
+      let msg = `${header}\n${lines.join('\n')}\n\n${totalLine}`;
+      if (nameVal) msg += `\n${t('noteNameLabel').replace(/\s*\(.*\)/, '')}: ${nameVal}`;
+      if (prefVal) msg += `\n${t('notePrefLabel').replace(/\s*\(.*\)/, '')}: ${prefVal}`;
+      return msg;
+    }
+
+    function logToSheet(channel) {
+      const url = (window.SEERAH_CONFIG && window.SEERAH_CONFIG.orderWebhookUrl || '').trim();
+      if (!url || !state.cart.length) return;
+      const nameVal = ($('#sp-note-name') && $('#sp-note-name').value.trim()) || '';
+      const prefVal = ($('#sp-note-pref') && $('#sp-note-pref').value.trim()) || '';
+      const storiesText = state.cart.map((item) => {
+        const s = SP_STORIES.find((x) => x.id === item.id);
+        return s ? `${s.title.en} x${item.qty}` : '';
+      }).filter(Boolean).join(' | ');
+      const payload = {
+        type: 'order',
+        ref: 'SP-' + Date.now().toString(36).toUpperCase(),
+        name: nameVal,
+        contact: '',
+        stories: storiesText,
+        qty: getCartCount(),
+        total: getCartTotal(),
+        prefLang: state.lang.toUpperCase(),
+        notes: prefVal,
+        channel: channel,
+        status: 'New'
+      };
+      try {
+        fetch(url, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        }).catch(() => {});
+      } catch (e) {}
+    }
+
+    function syncCheckoutLinks() {
+      const waBtn = $('#sp-checkout-wa');
+      const emBtn = $('#sp-checkout-email');
+      const msg = buildOrderSummary();
+      const hasItems = state.cart.length > 0;
+      waBtn.href = hasItems
+        ? `https://wa.me/${window.SEERAH_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`
+        : '#';
+      const subj = {
+        ar: 'طلب قصص Seerah Path',
+        fr: 'Commande Seerah Path',
+        en: 'Seerah Path Story Order'
+      }[state.lang];
+      emBtn.href = hasItems
+        ? `mailto:${window.SEERAH_CONFIG.email}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(msg)}`
+        : '#';
+    }
+
+    function renderCart() {
+      $('#sp-cart-count').textContent = getCartCount();
+      $('#sp-cart-total').textContent = getCartTotal();
+      const body = $('#sp-cart-body');
+      const cur = t('currency');
+
+      if (!state.cart.length) {
+        body.innerHTML = `
+          <div class="sp-empty-cart">
+            <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <p>${t('cartEmpty')}</p>
+          </div>`;
+        syncCheckoutLinks();
+        return;
+      }
+
+      const prevName = $('#sp-note-name') ? $('#sp-note-name').value : '';
+      const prevPref = $('#sp-note-pref') ? $('#sp-note-pref').value : '';
+
+      const itemsHtml = state.cart.map((item) => {
+        const s = SP_STORIES.find((x) => x.id === item.id);
+        if (!s) return '';
+        const imgKey = s.hasLangCoverToggle && state.story1Cover === 'en' ? s.coverByLang.en : s.coverByLang.ar;
+        return `
+          <div class="sp-cart-item">
+            <img src="${imgSrc(imgKey)}" alt="${s.title[state.lang].replace(/<[^>]+>/g,'')}" />
+            <div class="sp-cart-item-info">
+              <div style="display:flex; justify-content:space-between; gap:6px; align-items:flex-start;">
+                <span class="sp-cart-item-title">${s.title[state.lang]}</span>
+                <button type="button" class="sp-cart-remove" data-remove="${s.id}" aria-label="${t('removeLabel')}">✕</button>
+              </div>
+              <div class="sp-cart-item-bottom">
+                <div class="sp-qty">
+                  <button type="button" data-qty-dec="${s.id}" aria-label="Decrease">−</button>
+                  <span>${item.qty}</span>
+                  <button type="button" data-qty-inc="${s.id}" aria-label="Increase">+</button>
+                </div>
+                <span class="sp-cart-item-price">${s.price * item.qty} ${cur}</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      body.innerHTML = `${itemsHtml}
+        <div class="sp-order-note">
+          <div>
+            <label for="sp-note-name">${t('noteNameLabel')}</label>
+            <input type="text" id="sp-note-name" placeholder="${t('noteNamePh')}" value="${prevName.replace(/"/g, '&quot;')}" />
+          </div>
+          <div>
+            <label for="sp-note-pref">${t('notePrefLabel')}</label>
+            <input type="text" id="sp-note-pref" placeholder="${t('notePrefPh')}" value="${prevPref.replace(/"/g, '&quot;')}" />
+          </div>
+        </div>
+      `;
+
+      body.querySelectorAll('[data-qty-inc]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = state.cart.find((i) => i.id === btn.getAttribute('data-qty-inc'));
+          if (item) { item.qty += 1; saveCart(); renderCart(); }
+        });
+      });
+      body.querySelectorAll('[data-qty-dec]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-qty-dec');
+          const item = state.cart.find((i) => i.id === id);
+          if (!item) return;
+          if (item.qty > 1) item.qty -= 1;
+          else state.cart = state.cart.filter((i) => i.id !== id);
+          saveCart();
+          renderCart();
+        });
+      });
+      body.querySelectorAll('[data-remove]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.cart = state.cart.filter((i) => i.id !== btn.getAttribute('data-remove'));
+          saveCart();
+          renderCart();
+        });
+      });
+
+      const nInput = $('#sp-note-name');
+      const pInput = $('#sp-note-pref');
+      if (nInput) nInput.addEventListener('input', syncCheckoutLinks);
+      if (pInput) pInput.addEventListener('input', syncCheckoutLinks);
+      syncCheckoutLinks();
+    }
+
+    /* Donation links */
+    function updateDonationLinks() {
+      const msg = {
+        ar: 'السلام عليكم، أود المساهمة والتبرع لدعم مشروع Seerah Path لقصص السيرة النبوية للأطفال. بارك الله فيكم.',
+        fr: 'Bonjour, je souhaite faire un don pour soutenir le projet Seerah Path. Merci !',
+        en: 'Hello, I would like to make a donation to support the Seerah Path project. Thank you!'
+      }[state.lang];
+      const subj = {
+        ar: 'مساهمة لدعم Seerah Path',
+        fr: 'Don pour soutenir Seerah Path',
+        en: 'Donation to support Seerah Path'
+      }[state.lang];
+      $('#sp-donate-wa').href = `https://wa.me/${window.SEERAH_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+      $('#sp-donate-email').href = `mailto:${window.SEERAH_CONFIG.email}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(msg)}`;
+    }
+
+    /* Drawers & Modals */
+    function openBackdrop() { $('#sp-backdrop').classList.add('is-open'); document.body.style.overflow = 'hidden'; }
+    function closeAllOverlays() {
+      $('#sp-backdrop').classList.remove('is-open');
+      $('#sp-cart-drawer').classList.remove('is-open');
+      $('#sp-cart-drawer').setAttribute('aria-hidden', 'true');
+      $('#sp-story-modal').classList.remove('is-open');
+      $('#sp-story-modal').setAttribute('aria-hidden', 'true');
+      $('#sp-lightbox-modal').classList.remove('is-open');
+      $('#sp-lightbox-modal').setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    function openDrawer() {
+      closeAllOverlays();
+      renderCart();
+      openBackdrop();
+      $('#sp-cart-drawer').classList.add('is-open');
+      $('#sp-cart-drawer').setAttribute('aria-hidden', 'false');
+    }
+
+    function openStoryModal(id) {
+      const s = SP_STORIES.find((x) => x.id === id);
+      if (!s) return;
+      state.activeModalStory = s;
+      closeAllOverlays();
+      $('#sp-modal-eyebrow').textContent = s.num[state.lang];
+      $('#sp-modal-title').textContent = s.title[state.lang];
+      $('#sp-modal-desc').textContent = s.fullDesc[state.lang];
+      $('#sp-modal-price').textContent = s.price;
+      $('#sp-modal-chips').innerHTML = `
+        <span class="sp-chip">${t('ageTag')}</span>
+        <span class="sp-chip">${s.langBadge[state.lang]}</span>
+        <span class="sp-chip">${t('formatLabel')}</span>
+      `;
+      const initialKey = (s.hasLangCoverToggle && state.story1Cover === 'en') ? 'story1En' : s.gallery[0];
+      $('#sp-modal-img').src = imgSrc(initialKey);
+      $('#sp-modal-img').alt = s.title[state.lang];
+
+      const thumbsEl = $('#sp-modal-thumbs');
+      if (s.gallery.length > 1) {
+        thumbsEl.innerHTML = s.gallery.map((gKey) => `
+          <button type="button" class="${gKey === initialKey ? 'is-active' : ''}" data-thumb="${gKey}">
+            <img src="${imgSrc(gKey)}" alt="" />
+          </button>
+        `).join('');
+        thumbsEl.querySelectorAll('[data-thumb]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            thumbsEl.querySelectorAll('button').forEach((b) => b.classList.remove('is-active'));
+            btn.classList.add('is-active');
+            $('#sp-modal-img').src = imgSrc(btn.getAttribute('data-thumb'));
+          });
+        });
+      } else {
+        thumbsEl.innerHTML = '';
+      }
+
+      const directMsg = {
+        ar: `السلام عليكم، أود طلب قصة: ${s.title.ar} (${s.price} دج)`,
+        fr: `Bonjour, je souhaite commander : ${s.title.fr} (${s.price} DA)`,
+        en: `Hello, I would like to order: ${s.title.en} (${s.price} DA)`
+      }[state.lang];
+      $('#sp-modal-wa').href = `https://wa.me/${window.SEERAH_CONFIG.whatsappNumber}?text=${encodeURIComponent(directMsg)}`;
+
+      openBackdrop();
+      $('#sp-story-modal').classList.add('is-open');
+      $('#sp-story-modal').setAttribute('aria-hidden', 'false');
+    }
+
+    function openLightbox(idx) {
+      const m = SP_MOMENTS[idx];
+      if (!m) return;
+      closeAllOverlays();
+      $('#sp-lightbox-img').src = imgSrc(m.img);
+      $('#sp-lightbox-img').alt = m.caption[state.lang];
+      $('#sp-lightbox-cap').textContent = m.caption[state.lang];
+      openBackdrop();
+      $('#sp-lightbox-modal').classList.add('is-open');
+      $('#sp-lightbox-modal').setAttribute('aria-hidden', 'false');
+    }
+
+    /* Apply language */
+    function setLanguage(lang) {
+      if (!SP_I18N[lang]) return;
+      state.lang = lang;
+      try { localStorage.setItem('sp_lang', lang); } catch (e) {}
+
+      const html = document.documentElement;
+      html.setAttribute('lang', lang);
+      html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+
+      document.title = t('pageTitle');
+      const desc = $('#sp-meta-desc');
+      if (desc) desc.setAttribute('content', t('metaDesc'));
+
+      $$('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        const val = t(key);
+        if (val) {
+          if (val.includes('<span')) el.innerHTML = val;
+          else el.textContent = val;
+        }
+      });
+
+      $$('[data-currency]').forEach((el) => { el.textContent = t('currency'); });
+      $$('.sp-lang-btn').forEach((btn) => {
+        const active = btn.getAttribute('data-lang') === lang;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+
+      renderStories();
+      renderMoments();
+      renderFaq();
+      renderCart();
+      updateDonationLinks();
+    }
+
+    /* Init */
+    function init() {
+      bindStaticImages();
+      setLanguage(state.lang);
+
+      // Language buttons
+      $$('.sp-lang-btn').forEach((btn) => {
+        btn.addEventListener('click', () => setLanguage(btn.getAttribute('data-lang')));
+      });
+
+      // Sticky header shadow
+      const header = $('#sp-header');
+      window.addEventListener('scroll', () => {
+        header.classList.toggle('is-scrolled', window.scrollY > 24);
+      }, { passive: true });
+
+      // Mobile menu
+      const menuBtn = $('#sp-menu-toggle');
+      const mobileNav = $('#sp-mobile-nav');
+      menuBtn.addEventListener('click', () => {
+        const open = mobileNav.classList.toggle('is-open');
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      mobileNav.querySelectorAll('a').forEach((a) => {
+        a.addEventListener('click', () => {
+          mobileNav.classList.remove('is-open');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Cart drawer & controls
+      $('#sp-cart-open').addEventListener('click', openDrawer);
+      $('#sp-cart-close').addEventListener('click', closeAllOverlays);
+      $('#sp-backdrop').addEventListener('click', closeAllOverlays);
+      $('#sp-story-modal-close').addEventListener('click', closeAllOverlays);
+      $('#sp-lightbox-close').addEventListener('click', closeAllOverlays);
+      $('#sp-add-all-btn').addEventListener('click', addAllStories);
+
+      $('#sp-modal-add').addEventListener('click', () => {
+        if (state.activeModalStory) {
+          addToCart(state.activeModalStory.id);
+          closeAllOverlays();
+          openDrawer();
+        }
+      });
+
+      $('#sp-checkout-wa').addEventListener('click', (e) => {
+        if (!state.cart.length) { e.preventDefault(); showToast(t('toastEmptyCart')); return; }
+        logToSheet('WhatsApp');
+      });
+      $('#sp-checkout-email').addEventListener('click', (e) => {
+        if (!state.cart.length) { e.preventDefault(); showToast(t('toastEmptyCart')); return; }
+        logToSheet('Email');
+      });
+      $('#sp-copy-order').addEventListener('click', () => {
+        if (!state.cart.length) { showToast(t('toastEmptyCart')); return; }
+        logToSheet('Copy');
+        copyText(buildOrderSummary());
+      });
+
+      // Copy contact buttons
+      $$('[data-copy]').forEach((btn) => {
+        btn.addEventListener('click', () => copyText(btn.getAttribute('data-copy')));
+      });
+
+      // Close with ESC
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeAllOverlays();
+      });
+
+      // Scroll reveal
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        $$('.sp-reveal').forEach((el) => io.observe(el));
+      } else {
+        $$('.sp-reveal').forEach((el) => el.classList.add('is-visible'));
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  </script>
+</body>
+</html>
